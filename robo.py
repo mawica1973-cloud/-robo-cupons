@@ -1,0 +1,174 @@
+"""Robô de cupons: lê canais públicos do Telegram, separa ofertas do
+Mercado Livre e da Amazon e manda as novas para o seu chat no Telegram.
+Roda sozinho no GitHub Actions; não usa o Claude."""
+import json
+import os
+import re
+import time
+from urllib.parse import urlparse
+
+import requests
+from bs4 import BeautifulSoup
+
+PASTA = os.path.dirname(os.path.abspath(__file__))
+ARQ_CANAIS = os.path.join(PASTA, "canais.txt")
+ARQ_ESTADO = os.path.join(PASTA, "estado.json")
+
+TOKEN = os.environ["TELEGRAM_TOKEN"]
+CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+
+# Só links que levam ao site oficial de cada loja
+DOMINIOS = {
+    "Mercado Livre": ("meli.la", "mercadolivre.com.br", "mercadolivre.com", "mercadolibre.com"),
+    "Amazon": ("amazon.com.br", "amzn.to", "link.amazon", "a.co", "amazon.com"),
+}
+RE_CUPOM = re.compile(r"(?i:cupom)[^A-Za-z0-9]{0,15}([A-Z0-9]{4,20})\b")
+MAX_POR_RODADA = 25
+
+
+def loja_do_link(url):
+    host = (urlparse(url).hostname or "").lower()
+    for loja, doms in DOMINIOS.items():
+        if any(host == d or host.endswith("." + d) for d in doms):
+            return loja
+    return None
+
+
+def ler_canais():
+    canais = []
+    with open(ARQ_CANAIS, encoding="utf-8") as f:
+        for linha in f:
+            linha = linha.split("#")[0].strip().lstrip("@")
+            if linha:
+                canais.append(linha)
+    return canais
+
+
+def ler_canal(canal):
+    r = requests.get(f"https://t.me/s/{canal}", timeout=30,
+                     headers={"User-Agent": "Mozilla/5.0"})
+    r.raise_for_status()
+    sopa = BeautifulSoup(r.text, "html.parser")
+    titulo = sopa.select_one(".tgme_channel_info_header_title")
+    titulo = titulo.get_text(" ", strip=True) if titulo else canal
+    posts = []
+    for msg in sopa.select(".tgme_widget_message[data-post]"):
+        corpo = msg.select_one(".tgme_widget_message_text")
+        if not corpo:
+            continue
+        texto = corpo.get_text("\n", strip=True)
+        links = [a["href"] for a in msg.select("a[href]")]
+        achados = [(loja_do_link(u), u) for u in links]
+        achados = [(l, u) for l, u in achados if l]
+        if not achados:
+            continue
+        loja, link = achados[0]
+        cupom = RE_CUPOM.search(texto)
+        posts.append({
+            "id": msg["data-post"],
+            "canal": titulo,
+            "loja": loja,
+            "link": link,
+            "cupom": cupom.group(1) if cupom else "",
+            "texto": texto,
+        })
+    return posts
+
+
+def chave_oferta(p):
+    """Mesma oferta repostada por canais diferentes = mesma chave."""
+    primeira = p["texto"].split("\n")[0].lower()
+    primeira = re.sub(r"[^a-z0-9à-ú ]", "", primeira)[:60]
+    return f"{p['loja']}|{primeira}|{p['cupom']}"
+
+
+def enviar(texto):
+    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", timeout=30, data={
+        "chat_id": CHAT_ID, "text": texto, "disable_web_page_preview": "false"})
+    if r.status_code == 429:
+        time.sleep(r.json().get("parameters", {}).get("retry_after", 5) + 1)
+        return enviar(texto)
+    r.raise_for_status()
+    time.sleep(1.2)
+
+
+def achar_chat_id(estado):
+    global CHAT_ID
+    if CHAT_ID:
+        return True
+    if estado.get("chat_id"):
+        CHAT_ID = estado["chat_id"]
+        return True
+    r = requests.get(f"https://api.telegram.org/bot{TOKEN}/getUpdates", timeout=30).json()
+    for u in r.get("result", []):
+        m = u.get("message") or {}
+        if m.get("chat", {}).get("type") == "private":
+            CHAT_ID = str(m["chat"]["id"])
+            estado["chat_id"] = CHAT_ID
+            return True
+    print("Ainda sem chat: mande /start para o seu robô no Telegram.")
+    return False
+
+
+def formatar(p):
+    resumo = p["texto"]
+    if len(resumo) > 700:
+        resumo = resumo[:700] + "…"
+    icone = "🟡" if p["loja"] == "Mercado Livre" else "🟠"
+    partes = [f"{icone} {p['loja']} · {p['canal']}"]
+    if p["cupom"]:
+        partes.append(f"🎟 CUPOM: {p['cupom']}")
+    partes += ["", resumo, "", f"👉 {p['link']}"]
+    return "\n".join(partes)
+
+
+def main():
+    estado = {"vistos": [], "chaves": []}
+    if os.path.exists(ARQ_ESTADO):
+        with open(ARQ_ESTADO, encoding="utf-8") as f:
+            estado.update(json.load(f))
+    primeira_vez = not estado["vistos"]
+    vistos, chaves = set(estado["vistos"]), set(estado["chaves"])
+
+    if not achar_chat_id(estado):
+        salvar(estado, vistos, chaves)
+        return
+
+    novos, falhas = [], []
+    for canal in ler_canais():
+        try:
+            for p in ler_canal(canal):
+                if p["id"] in vistos:
+                    continue
+                vistos.add(p["id"])
+                ch = chave_oferta(p)
+                if ch in chaves:
+                    continue
+                chaves.add(ch)
+                novos.append(p)
+        except Exception as e:  # um canal com problema não para os outros
+            falhas.append(f"{canal}: {e}")
+
+    if primeira_vez:
+        enviar(f"✅ Robô de cupons ligado. Lendo {len(ler_canais())} canais de hora em hora. "
+               "A partir da próxima rodada chegam só as ofertas novas de Mercado Livre e Amazon.")
+    else:
+        for p in novos[-MAX_POR_RODADA:]:
+            enviar(formatar(p))
+        if len(novos) > MAX_POR_RODADA:
+            enviar(f"(+{len(novos) - MAX_POR_RODADA} ofertas nesta hora ficaram de fora para não lotar o chat)")
+    for f in falhas:
+        print("Falha:", f)
+    print(f"{len(novos)} ofertas novas; {len(falhas)} canais com falha.")
+    salvar(estado, vistos, chaves)
+
+
+def salvar(estado, vistos, chaves):
+    estado["vistos"] = sorted(vistos)[-5000:]
+    estado["chaves"] = sorted(chaves)[-5000:]
+    with open(ARQ_ESTADO, "w", encoding="utf-8") as f:
+        json.dump(estado, f, ensure_ascii=False)
+
+
+if __name__ == "__main__":
+    main()
