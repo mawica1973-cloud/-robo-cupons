@@ -96,13 +96,18 @@ def macro():
     ano = AGORA.year + 1
     f_ipca, f_data = focus("IPCA", ano)
     f_selic, _ = focus("Selic", ano)
+    try:
+        f_cambio, _ = focus("Câmbio", ano)
+    except Exception as e:
+        log("Focus câmbio falhou —", str(e)[:100])
+        f_cambio = None
     mudou = [d for d, v in selic if v != selic[-1][1]]
     return {
         "selic": {"valor": selic[-1][1], "desde": next((d for d, v in reversed(selic) if v != selic[-1][1]), selic[0][0])},
         "ipca12m": {"valor": ipca[-1][1], "mes": ipca[-1][0][3:], "serie": [v for _, v in ipca]},
         "dolar": {"valor": dolar[-1][1], "data": dolar[-1][0], "serie": [v for _, v in dolar[-22:]],
                   "datas": [d[:5] for d, _ in dolar[-22:]]},
-        "focus": {"ano": ano, "ipca": f_ipca, "selic": f_selic, "data": f_data},
+        "focus": {"ano": ano, "ipca": f_ipca, "selic": f_selic, "cambio": f_cambio, "data": f_data},
         "_mudancas_selic": len(mudou),
     }
 
@@ -132,72 +137,135 @@ def tesouro():
     return {"data": ultima.strftime("%d/%m/%Y"), "titulos": titulos}
 
 
-# ---------------- 4. Insumos ----------------
+# ---------------- 4. Insumos do sorvete ----------------
+MESES = {"jan": 1, "fev": 2, "mar": 3, "abr": 4, "mai": 5, "jun": 6, "jul": 7, "ago": 8, "set": 9,
+         "out": 10, "nov": 11, "dez": 12}
+ESTAVEL = 3.0  # % — dentro de ±3% a estimativa é "estável"
+
+
 def cepea(pagina):
     html = get(f"https://www.cepea.esalq.usp.br/br/indicador/{pagina}.aspx").text
     linhas = re.findall(r"<tr[^>]*>\s*<td[^>]*>([\d/]+)</td>\s*<td[^>]*>([\d.,]+)</td>", html)
     if not linhas:
-        raise ValueError("tabela não encontrada (site pode ter bloqueado o robô)")
+        raise ValueError("tabela não encontrada")
     return [(d, num(v)) for d, v in linhas[:15]]
 
 
-MESES = {"jan": 1, "fev": 2, "mar": 3, "abr": 4, "mai": 5, "jun": 6, "jul": 7, "ago": 8, "set": 9,
-         "out": 10, "nov": 11, "dez": 12}
+def yahoo(simbolo, faixa="3mo"):
+    r = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{simbolo}?range={faixa}&interval=1d").json()
+    res = r["chart"]["result"][0]
+    pares = [(datetime.fromtimestamp(t, BR).strftime("%d/%m"), c)
+             for t, c in zip(res.get("timestamp", []), res["indicators"]["quote"][0]["close"]) if c]
+    if not pares:
+        raise ValueError("sem cotação")
+    return pares
 
 
-def leite():
-    """CEPEA: preço do leite ao produtor por estado; usa a linha BRASIL (e SP ao lado)."""
+def curva(raiz, bolsa, meses_contrato):
+    """Contrato futuro com vencimento ~12 meses à frente (o que o mercado já precifica)."""
+    alvo = AGORA.year * 12 + AGORA.month - 1 + 12
+    candidatos = []
+    for ano in (AGORA.year + 1, AGORA.year + 2):
+        for letra, mes in meses_contrato:
+            n = ano * 12 + mes - 1
+            if n >= alvo:
+                candidatos.append((n, f"{raiz}{letra}{str(ano)[2:]}.{bolsa}", f"{mes:02d}/{ano}"))
+    for _, simb, venc in sorted(candidatos)[:3]:
+        try:
+            return yahoo(simb, "5d")[-1][1], venc
+        except Exception as e:
+            log(f"Contrato {simb} sem cotação —", str(e)[:80])
+    raise ValueError("nenhum contrato futuro respondeu")
+
+
+def var(a, b):
+    return (b - a) / a * 100
+
+
+def leite_cepea():
     html = get("https://www.cepea.esalq.usp.br/br/indicador/leite.aspx").text
     tab = re.search(r'id="imagenet-indicador1".*?</table>', html, re.S)
-    if not tab:
-        raise ValueError("tabela não encontrada")
-    linhas = re.findall(r"<td>\s*([a-z]{3})/(\d{2})\s*</td>\s*<td>\s*([A-Z]+)\s*</td>\s*<td>\s*([\d.,]+)\s*</td>", tab.group(0))
-    brasil = [(f"{m}/{a}", num(v)) for m, a, uf, v in linhas if uf == "BRASIL"]
-    sp = [num(v) for m, a, uf, v in linhas if uf == "SP"]
+    linhas = re.findall(r"<td>\s*([a-z]{3}/\d{2})\s*</td>\s*<td>\s*([A-Z]+)\s*</td>\s*<td>\s*([\d.,]+)\s*</td>",
+                        tab.group(0) if tab else "")
+    brasil = [(d, num(v)) for d, uf, v in linhas if uf == "BRASIL"]
     if not brasil:
         raise ValueError("linha BRASIL não encontrada")
-    return {"nome": "Leite ao produtor", "valor": brasil[0][1], "data": brasil[0][0], "unidade": "R$/litro, média Brasil",
-            "extra": f"SP: R$ {br(sp[0], 4)}" if sp else "", "fonte": "CEPEA",
-            "serie": [v for _, v in reversed(brasil)], "ok": True, "casas": 4}
+    return brasil
 
 
-def cacau():
-    """Cacau na bolsa de Nova York (ICE, contrato futuro, US$/tonelada) pelo Yahoo Finance;
-    se falhar, preço médio mensal do FMI via FRED."""
-    try:
-        r = get("https://query1.finance.yahoo.com/v8/finance/chart/CC=F?range=1mo&interval=1d").json()
-        res = r["chart"]["result"][0]
-        pares = [(t, c) for t, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]) if c]
-        t, c = pares[-1]
-        dia = datetime.fromtimestamp(t, BR).strftime("%d/%m/%Y")
-        return {"nome": "Cacau (bolsa de Nova York)", "valor": c, "data": dia, "unidade": "US$/tonelada, contrato futuro",
-                "fonte": "ICE via Yahoo Finance", "serie": [x for _, x in pares][-22:], "ok": True, "casas": 0, "moeda": "US$"}
-    except Exception as e:
-        log("Cacau no Yahoo falhou, tentando FRED —", str(e)[:120])
-    txt = requests.get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOCOUSDM", headers=UA, timeout=90).text
-    linhas = [l.split(",") for l in txt.strip().splitlines()[1:] if l.split(",")[1] not in ("", ".")]
-    d, v = linhas[-1]
-    return {"nome": "Cacau (mercado internacional)", "valor": float(v), "data": datetime.strptime(d, "%Y-%m-%d").strftime("%m/%Y"),
-            "unidade": "US$/tonelada, média do mês", "fonte": "FMI via FRED",
-            "serie": [float(x) for _, x in linhas[-12:]], "ok": True, "casas": 0, "moeda": "US$"}
+def cacau_bahia():
+    html = get("https://precodocacau.com.br/").text
+    linhas = re.findall(r"<td[^>]*>\s*(\d{2}/\d{2})\s*</td>\s*<td[^>]*>\s*([\d.,]+)\s*</td>", html)
+    if not linhas:
+        raise ValueError("tabela não encontrada")
+    return [(d, num(v)) for d, v in linhas[:15]]
 
 
-def insumos():
-    itens = []
-    try:
-        s = cepea("acucar")
-        itens.append({"nome": "Açúcar cristal", "valor": s[0][1], "data": s[0][0], "unidade": "R$/saca 50 kg",
-                      "fonte": "CEPEA", "serie": [v for _, v in reversed(s)], "ok": True, "casas": 2})
-    except Exception as e:
-        log("Insumo Açúcar: sem leitura —", str(e)[:150])
-        itens.append({"nome": "Açúcar cristal", "ok": False, "fonte": "CEPEA", "erro": "sem leitura"})
-    for nome, fonte, f in (("Leite ao produtor", "CEPEA", leite), ("Cacau", "ICE / FMI", cacau)):
+# id, nome, nacional (função, unidade, fonte), internacional (símbolo, raiz, bolsa, meses, conversão p/ US$/t, unidade)
+INSUMOS = [
+    {"id": "soja", "nome": "Soja", "icone": "ti-plant-2",
+     "nac": (lambda: cepea("soja"), "R$/saca 60 kg, Paranaguá", "CEPEA"),
+     "int": ("ZS=F", "ZS", "CBT", [("F", 1), ("H", 3), ("K", 5), ("N", 7), ("Q", 8), ("U", 9), ("X", 11)],
+             lambda c: c / 100 * 36.7437, "US$ cents/bushel", "Bolsa de Chicago (CBOT)")},
+    {"id": "acucar", "nome": "Açúcar", "icone": "ti-cube",
+     "nac": (lambda: cepea("acucar"), "R$/saca 50 kg, cristal SP", "CEPEA"),
+     "int": ("SB=F", "SB", "NYB", [("H", 3), ("K", 5), ("N", 7), ("V", 10)],
+             lambda c: c / 100 * 2204.62, "US$ cents/libra-peso", "Bolsa de Nova York (ICE nº 11)")},
+    {"id": "cacau", "nome": "Cacau", "icone": "ti-candy",
+     "nac": (cacau_bahia, "R$/arroba 15 kg, Bahia", "precodocacau.com.br"),
+     "int": ("CC=F", "CC", "NYB", [("H", 3), ("K", 5), ("N", 7), ("U", 9), ("Z", 12)],
+             lambda c: c, "US$/tonelada", "Bolsa de Nova York (ICE)")},
+    {"id": "leite", "nome": "Leite", "icone": "ti-milk",
+     "nac": (leite_cepea, "R$/litro ao produtor, média Brasil", "CEPEA"), "int": None},
+]
+
+
+def insumos(macro_d):
+    dolar = macro_d["dolar"]["valor"] if macro_d else None
+    dolar_fut = macro_d["focus"].get("cambio") if macro_d else None
+    d_dolar = var(dolar, dolar_fut) if dolar and dolar_fut else None
+    saida = []
+    for cfg in INSUMOS:
+        it = {"id": cfg["id"], "nome": cfg["nome"], "icone": cfg["icone"]}
+        f, unid, fonte = cfg["nac"]
         try:
-            itens.append(f())
+            s = f()
+            it["nac"] = {"valor": s[0][1], "data": s[0][0], "unidade": unid, "fonte": fonte,
+                         "serie": [v for _, v in reversed(s)], "ok": True}
         except Exception as e:
-            log(f"Insumo {nome}: sem leitura —", str(e)[:150])
-            itens.append({"nome": nome, "ok": False, "fonte": fonte, "erro": "sem leitura"})
-    return itens
+            log(f"Insumo {cfg['nome']} nacional: sem leitura —", str(e)[:150])
+            it["nac"] = {"ok": False, "fonte": fonte, "unidade": unid}
+        if cfg["int"]:
+            simb, raiz, bolsa, meses, conv, iunid, ifonte = cfg["int"]
+            try:
+                p = yahoo(simb)
+                atual = p[-1][1]
+                it["int"] = {"valor": atual, "data": p[-1][0], "unidade": iunid, "fonte": ifonte, "ok": True,
+                             "serie": [v for _, v in p][-60:], "datas": [d for d, _ in p][-60:],
+                             "var30": var(p[-22][1], atual) if len(p) > 22 else None}
+                if dolar:
+                    it["paridade"] = conv(atual) * dolar / 1000  # R$/kg
+                try:
+                    fut, venc = curva(raiz, bolsa, meses)
+                    d_curva = var(atual, fut)
+                    total = ((1 + d_curva / 100) * (1 + (d_dolar or 0) / 100) - 1) * 100
+                    it["prev"] = {"pct": total, "curva": d_curva, "dolar": d_dolar, "venc": venc,
+                                  "metodo": "contrato futuro de " + venc + " × dólar esperado no Focus"}
+                except Exception as e:
+                    log(f"Insumo {cfg['nome']}: sem curva futura —", str(e)[:120])
+                    if it["int"]["var30"] is not None:
+                        it["prev"] = {"pct": it["int"]["var30"], "metodo": "só a tendência dos últimos 30 dias (sem contrato futuro)"}
+            except Exception as e:
+                log(f"Insumo {cfg['nome']} internacional: sem leitura —", str(e)[:150])
+                it["int"] = {"ok": False, "fonte": ifonte, "unidade": iunid}
+        elif it["nac"]["ok"] and len(it["nac"]["serie"]) >= 2:
+            sr = it["nac"]["serie"]
+            it["prev"] = {"pct": var(sr[-2], sr[-1]), "metodo": "só a variação do último mês (o leite não tem bolsa)"}
+        if "prev" in it:
+            p = it["prev"]["pct"]
+            it["prev"]["direcao"] = "sobe" if p > ESTAVEL else "cai" if p < -ESTAVEL else "estavel"
+        saida.append(it)
+    return saida
 
 
 # ---------------- 5. Concorrentes ----------------
@@ -291,11 +359,18 @@ def comparar(estado, primeira, clima_d, macro_d, tes_d, ins_d, conc_d):
             if a is not None:
                 avisar(estado, f"💰 Tesouro {t['id']}", f"Taxa {br(t['taxa'])}% (antes {br(a)}%).")
     for i in ins_d or []:
-        if i["ok"]:
-            a = mudou("ins " + i["nome"], i["valor"], INSUMO_VAR, pct=True)
+        n = i.get("nac", {})
+        if n.get("ok"):
+            a = mudou("ins " + i["nome"], n["valor"], INSUMO_VAR, pct=True)
             if a is not None:
-                avisar(estado, f"🥛 {i['nome']} " + ("subiu" if i["valor"] > a else "caiu"),
-                       f"{br(i['valor'])} {i['unidade']} (antes {br(a)}, {br((i['valor'] - a) / a * 100, 1)}%).")
+                avisar(estado, f"🥛 {i['nome']} " + ("subiu" if n["valor"] > a else "caiu"),
+                       f"{br(n['valor'])} {n['unidade']} (antes {br(a)}, {br(var(a, n['valor']), 1)}%).")
+        if i.get("prev"):
+            a = mudou("prev " + i["nome"], i["prev"]["direcao"])
+            if a is not None:
+                txt = {"sobe": "deve subir", "cai": "deve cair", "estavel": "deve ficar estável"}[i["prev"]["direcao"]]
+                avisar(estado, f"📊 {i['nome']}: estimativa mudou",
+                       f"{i['nome']} {txt} ({br(i['prev']['pct'], 1)}%). Antes: {a}. Estimativa, não é certeza.")
     for c in conc_d or []:
         if c.get("novidades"):
             avisar(estado, f"🔍 Novidade: {c['nome']}", " · ".join(c["novidades"])[:180])
@@ -324,7 +399,7 @@ def main():
     c = tentar("Clima", clima)
     m = tentar("Macro", macro)
     t = tentar("Tesouro", tesouro)
-    i = tentar("Insumos", insumos)
+    i = tentar("Insumos", insumos, m)
     k = tentar("Concorrentes", concorrentes, estado)
     anteriores = {}
     if os.path.exists(ARQ_DADOS):

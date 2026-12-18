@@ -110,6 +110,21 @@ function linha(valores, rotulos, cor, fmt) {
   return s + "</svg>";
 }
 
+function previsao(itens) {
+  const W = 340, lin = 52, H = itens.length * lin + 6, meio = 170, max = Math.max(...itens.map(x => Math.abs(x.prev.pct)), 5);
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img"><line x1="${meio}" x2="${meio}" y1="0" y2="${H}" stroke="${css('--line')}"/>`;
+  itens.forEach((x, k) => {
+    const p = x.prev.pct, w = Math.abs(p) / max * 100, y = k * lin + 10;
+    const cor = x.prev.direcao === "sobe" ? css('--vermelho') : x.prev.direcao === "cai" ? css('--verde') : css('--cinza');
+    const x0 = p >= 0 ? meio : meio - w;
+    s += `<text x="4" y="${y + 6}" font-size="14" font-weight="700" fill="${css('--ink')}">${esc(x.nome)}</text>`;
+    s += `<rect x="${x0}" y="${y + 14}" width="${Math.max(w, 3)}" height="22" rx="4" fill="${cor}"/>`;
+    const tx = p >= 0 ? meio + w + 6 : meio - w - 6;
+    s += `<text x="${tx}" y="${y + 30}" text-anchor="${p >= 0 ? "start" : "end"}" font-size="14" font-weight="700" fill="${css('--ink')}">${p > 0 ? "+" : ""}${br(p, 1)}%</text>`;
+  });
+  return s + "</svg>";
+}
+
 const legLinha = (cor, nome) => `<div class="leg"><span><b style="background:${cor}"></b>${nome}</span><span><b style="background:${css('--vermelho')}"></b>Maior</span><span><b style="background:${css('--verde')}"></b>Menor</span></div>`;
 
 function montar(d) {
@@ -159,13 +174,30 @@ function montar(d) {
     h += `${legLinha(css('--azul'), "Taxa")}<p class="nota">Aviso quando a taxa anda ${br(g.tesouro)} ponto ou mais. Os seus valores de gatilho ainda vão ser definidos.</p></section>`;
   }
 
-  if (d.insumos) {
-    h += `<section><h2><i class="ti ti-milk"></i>Insumos</h2><div class="grid2">`;
-    for (const x of d.insumos) {
-      h += x.ok ? `<div class="mini"><div class="n">${esc(x.nome)}</div><div class="v">${x.moeda || "R$"} ${br(x.valor, x.casas ?? 2)}</div><div class="q">${esc(x.unidade)} · ${esc(x.data)}</div>${x.extra ? `<div class="q">${esc(x.extra)}</div>` : ""}<div class="q">${SELO.c} ${esc(x.fonte)}</div></div>`
-        : `<div class="mini"><div class="n">${esc(x.nome)}</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(x.fonte)} não respondeu nesta rodada</div></div>`;
+  if (d.insumos && d.insumos.length && d.insumos[0].id) {
+    const DIR = {sobe: ["🔺 Deve subir", "var(--vermelho)"], cai: ["🔻 Deve cair", "var(--verde)"], estavel: ["➖ Estável", "var(--cinza)"]};
+    const comPrev = d.insumos.filter(x => x.prev);
+    h += `<section><h2><i class="ti ti-ice-cream"></i>Insumos do sorvete</h2>`;
+    if (comPrev.length) {
+      h += `<div class="cab">${SELO.e}<span class="nota">Estimativa de subida ou queda do custo em reais</span></div>` + previsao(comPrev) +
+        `<div class="leg"><span><b style="background:${css('--vermelho')}"></b>Sobe (custo maior)</span><span><b style="background:${css('--cinza')}"></b>Estável (±3%)</span><span><b style="background:${css('--verde')}"></b>Cai (custo menor)</span></div>`;
     }
-    h += `</div><p class="nota">Aviso quando o preço anda ${br(g.insumo, 1)}% ou mais.</p></section>`;
+    for (const x of d.insumos) {
+      const n = x.nac || {}, i = x.int, p = x.prev;
+      h += `<div class="mini" style="margin-top:12px"><div style="display:flex;align-items:center;gap:8px;font-size:18px;font-weight:800"><i class="ti ${esc(x.icone)}" style="color:var(--azul2);font-size:24px"></i>${esc(x.nome)}</div>`;
+      if (p) h += `<div class="frase" style="background:transparent;border:2px solid ${DIR[p.direcao][1]};color:var(--ink)">${DIR[p.direcao][0]} ${p.pct > 0 ? "+" : ""}${br(p.pct, 1)}% ${p.venc ? "até " + esc(p.venc) : ""} ${SELO.e}<div class="q" style="font-weight:400">${esc(p.metodo)}${p.curva != null ? ` · bolsa ${p.curva > 0 ? "+" : ""}${br(p.curva, 1)}%` : ""}${p.dolar != null ? ` · dólar ${p.dolar > 0 ? "+" : ""}${br(p.dolar, 1)}%` : ""}</div></div>`;
+      h += `<div class="grid2">`;
+      h += n.ok ? `<div><div class="n">🇧🇷 Brasil</div><div class="v">R$ ${br(n.valor, n.valor < 10 ? 4 : 2)}</div><div class="q">${esc(n.unidade)} · ${esc(n.data)}</div><div class="q">${SELO.c} ${esc(n.fonte)}</div></div>`
+        : `<div><div class="n">🇧🇷 Brasil</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(n.fonte)} não respondeu</div></div>`;
+      if (i) h += i.ok ? `<div><div class="n">🌎 Exterior</div><div class="v">${br(i.valor, i.valor > 1000 ? 0 : 2)}</div><div class="q">${esc(i.unidade)} · ${esc(i.data)}</div><div class="q">${SELO.c} ${esc(i.fonte)}</div>${i.var30 != null ? `<div class="q">30 dias: ${i.var30 > 0 ? "+" : ""}${br(i.var30, 1)}% ${SELO.d}</div>` : ""}</div>`
+        : `<div><div class="n">🌎 Exterior</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(i.fonte)}</div></div>`;
+      else h += `<div><div class="n">🌎 Exterior</div><div class="q">Leite não tem bolsa internacional que sirva de referência</div></div>`;
+      h += `</div>`;
+      if (x.paridade) h += `<div class="q" style="margin-top:6px">Paridade do exterior em reais: <b>R$ ${br(x.paridade)}/kg</b> ${SELO.d}</div>`;
+      if (i && i.ok && i.serie.length > 5) h += linha(i.serie, i.datas, css('--azul2'), v => br(v, v > 1000 ? 0 : 1)) + legLinha(css('--azul2'), "Bolsa, últimos 3 meses");
+      h += `</div>`;
+    }
+    h += `<p class="nota">Estimativa: o que o contrato futuro de 12 meses já paga na bolsa, corrigido pelo dólar que o mercado espera no Focus. É uma expectativa do mercado, não uma certeza. Aviso quando o preço no Brasil anda ${br(g.insumo, 1)}% ou mais, ou quando a estimativa muda de direção.</p></section>`;
   }
 
   h += `<section><h2><i class="ti ti-radar-2"></i>Concorrentes</h2>`;
