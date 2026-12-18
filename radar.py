@@ -51,8 +51,9 @@ def br(v, casas=2):
     return f"{v:,.{casas}f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def sgs(codigo, n=40):
-    dados = get(f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados/ultimos/{n}?formato=json").json()
+def sgs(codigo, dias=60):
+    ini = (AGORA - timedelta(days=dias)).strftime("%d/%m/%Y")
+    dados = get(f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados?formato=json&dataInicial={ini}").json()
     return [(d["data"], float(d["valor"])) for d in dados]
 
 
@@ -89,9 +90,9 @@ def focus(indicador, ano):
 
 
 def macro():
-    selic = sgs(432, 400)
-    ipca = sgs(13522, 13)
-    dolar = sgs(1, 30)
+    selic = sgs(432, 1500)
+    ipca = sgs(13522, 420)
+    dolar = sgs(1, 45)
     ano = AGORA.year + 1
     f_ipca, f_data = focus("IPCA", ano)
     f_selic, _ = focus("Selic", ano)
