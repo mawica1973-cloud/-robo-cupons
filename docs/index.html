@@ -244,7 +244,7 @@ $("#sino").addEventListener("click", async () => {
     passos(`<p>Os avisos só funcionam com o app aberto pelo <b>ícone da tela de início</b> (iPhone com iOS 16.4 ou mais novo).</p>
       <p>Abra o Meus Cupons pelo ícone amarelo e toque no 🔔 de novo.</p>`); return;
   }
-  passos(`<p><b>Passo 1 de 2</b>: permitir avisos.</p><button class="grande" id="permitir">Permitir avisos</button>`);
+  passos(`<p>Toque abaixo para o app poder te avisar das ofertas e dos alertas de preço.</p><button class="grande" id="permitir">Permitir avisos</button>`);
   $("#permitir").onclick = async () => {
     try {
       const perm = await Notification.requestPermission();
@@ -255,13 +255,12 @@ $("#sino").addEventListener("click", async () => {
       let sub = await reg.pushManager.getSubscription();
       if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: B64(chave) });
       const msg = "AVISOS " + JSON.stringify(sub.toJSON());
-      try { await navigator.clipboard.writeText(msg); } catch (e) {}
-      passos(`<p class="ok">✔ Avisos permitidos.</p>
-        <p><b>Passo 2 de 2</b>: avisar o robô. O código já foi copiado.</p>
-        <button class="grande" id="abrirbot">Abrir o robô no Telegram</button>
-        <p>Lá, toque no campo de mensagem, <b>cole</b> e <b>envie</b>. Em até 1 hora chega a confirmação.</p>
-        <textarea readonly style="width:100%;height:70px;font-size:11px">${esc(msg)}</textarea>`);
-      $("#abrirbot").onclick = () => { location.href = "https://t.me/marcelocupons_bot"; };
+      const resp = await fetch("https://ntfy.sh/meuscupons-avisos-7f3a9c2e51d84b06", { method: "POST", body: msg });
+      if (!resp.ok) throw new Error("não consegui falar com o robô (" + resp.status + ")");
+      try { localStorage.setItem("avisosLigados", "1"); } catch (e) {}
+      passos(`<p class="ok">✔ Avisos ligados neste celular.</p>
+        <p>Pronto, não precisa fazer mais nada. Os avisos chegam <b>só por este app</b> (o Telegram foi desligado).</p>
+        <p>Em até 1 hora chega um aviso de confirmação: <b>✅ Avisos ligados</b>.</p>`);
     } catch (e) { passos(`<p>Não deu para ligar os avisos: ${esc(e.message || e)}</p>`); }
   };
 });

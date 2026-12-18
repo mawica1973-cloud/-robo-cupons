@@ -1,6 +1,6 @@
-"""Avisos no próprio app (Web Push do iPhone).
-A chave dos avisos é derivada da chave do robô do Telegram (TELEGRAM_TOKEN),
-então não precisa de nenhum segredo novo no GitHub."""
+"""Avisos no próprio app (Web Push do iPhone), sem Telegram.
+A chave dos avisos é derivada do segredo TELEGRAM_TOKEN que já está no GitHub
+(só como semente da chave; nada é enviado ao Telegram)."""
 import base64
 import hashlib
 import json
@@ -30,24 +30,28 @@ def publicar_chave(token):
         json.dump({"chave": base64.urlsafe_b64encode(pub).rstrip(b"=").decode()}, f)
 
 
-def receber_inscricoes(token, estado, responder):
-    """Lê no Telegram as mensagens 'AVISOS {…}' que o app mandou e guarda a inscrição."""
-    r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=30).json()
+TOPICO = "meuscupons-avisos-7f3a9c2e51d84b06"  # caixa de recados entre o app e o robô (ntfy.sh); sem Telegram
+SERVIDORES_PUSH = ("push.apple.com", "fcm.googleapis.com", "push.services.mozilla.com",
+                   "notify.windows.com", "web.push.apple.com")
+
+
+def receber_inscricoes(token, estado):
+    """Lê as inscrições que o app (sininho 🔔) deixou na caixa de recados e guarda."""
+    r = requests.get(f"https://ntfy.sh/{TOPICO}/json?poll=1&since=all", timeout=30)
     inscricoes = estado.setdefault("avisos_app", [])
-    for u in r.get("result", []):
-        texto = ((u.get("message") or {}).get("text") or "").strip()
-        if not texto.upper().startswith("AVISOS"):
-            continue
+    for linha in r.text.splitlines():
         try:
+            texto = json.loads(linha).get("message", "")
             sub = json.loads(texto[texto.index("{"):])
+            host = sub["endpoint"].split("/")[2]
             assert sub["endpoint"].startswith("https://") and sub["keys"]["p256dh"]
+            assert any(host == s or host.endswith("." + s) for s in SERVIDORES_PUSH)
         except Exception:
             continue
         if all(s["endpoint"] != sub["endpoint"] for s in inscricoes):
             inscricoes.append(sub)
-            responder("✅ Avisos do app Meus Cupons ligados neste celular. "
-                      "Quando uma placa bater o preço, o app vai apitar.")
-            enviar(token, estado, "✅ Avisos ligados", "Teste: o app Meus Cupons já consegue te avisar.", "./")
+            enviar(token, estado, "✅ Avisos ligados",
+                   "O app Meus Cupons já consegue te avisar. Telegram desligado.", "./")
 
 
 def enviar(token, estado, titulo, corpo, link):

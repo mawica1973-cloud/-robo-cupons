@@ -1,5 +1,6 @@
 """Robô de cupons: lê canais públicos do Telegram, separa ofertas do
-Mercado Livre e da Amazon e manda as novas para o seu chat no Telegram.
+Mercado Livre, Amazon, Shopee e Kabum, põe no app Meus Cupons e avisa pelo sininho do app
+(o envio para o chat do Telegram foi desligado em 17/12/2026).
 Roda sozinho no GitHub Actions; não usa o Claude."""
 import json
 import os
@@ -49,7 +50,6 @@ def checar_alertas(posts, estado):
                 if chave not in ja:
                     ja.add(chave)
                     valor = f"{preco:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
-                    enviar(f"🚨🚨 ALERTA DE PREÇO: {a['nome']}\n💰 Achei por R$ {valor}\n\n" + formatar(p))
                     try:
                         import avisos
                         avisos.enviar(TOKEN, estado, f"🚨 {a['nome']}", f"R$ {valor} · {p['texto'].splitlines()[0][:90]}", p["link"])
@@ -164,12 +164,12 @@ def chave_oferta(p):
     return f"{p['loja']}|{p['link']}"  # sem texto útil: usa o link
 
 
-def enviar(texto):
+def enviar_telegram(texto):  # desligado em 17/12/2026: avisos só pelo app
     r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", timeout=30, data={
         "chat_id": CHAT_ID, "text": texto, "disable_web_page_preview": "false"})
     if r.status_code == 429:
         time.sleep(r.json().get("parameters", {}).get("retry_after", 5) + 1)
-        return enviar(texto)
+        return enviar_telegram(texto)
     r.raise_for_status()
     time.sleep(1.2)
 
@@ -199,6 +199,21 @@ def achar_chat_id(estado):
     return False
 
 
+def titulo(p):
+    for linha in p["texto"].split("\n"):
+        if len(re.sub(r"[^A-Za-zÀ-ú]", "", linha)) >= 8:
+            return linha.strip()[:70]
+    return p["loja"]
+
+
+def aviso_app(estado, titulo_aviso, corpo, link):
+    try:
+        import avisos
+        avisos.enviar(TOKEN, estado, titulo_aviso, corpo, link)
+    except Exception as e:
+        print("Aviso do app não saiu:", e)
+
+
 def formatar(p):
     resumo = p["texto"]
     if len(resumo) > 700:
@@ -220,14 +235,10 @@ def main():
     vistos, chaves = set(estado["vistos"]), set(estado["chaves"])
     VISTOS.update(vistos)
 
-    if not achar_chat_id(estado):
-        salvar(estado, vistos, chaves)
-        return
-
     try:
         import avisos
         avisos.publicar_chave(TOKEN)
-        avisos.receber_inscricoes(TOKEN, estado, enviar)
+        avisos.receber_inscricoes(TOKEN, estado)
     except Exception as e:
         print("Avisos do app:", e)
     novos, falhas, todos, todos_ofertas = [], [], [], []
@@ -254,18 +265,14 @@ def main():
         except Exception as e:  # um canal com problema não para os outros
             falhas.append(f"{canal}: {e}")
 
-    if primeira_vez:
-        enviar(f"✅ Robô de cupons ligado. Lendo {len(ler_canais())} canais de hora em hora. "
-               "A partir da próxima rodada chegam só as ofertas novas de Mercado Livre e Amazon.")
-    else:
-        for p in novos[-MAX_POR_RODADA:]:
-            enviar(formatar(p))
-        if len(novos) > MAX_POR_RODADA:
-            enviar(f"(+{len(novos) - MAX_POR_RODADA} ofertas nesta hora ficaram de fora para não lotar o chat)")
+    # aviso no app (sininho): um resumo por rodada com as ofertas novas
+    if novos and not primeira_vez:
+        aviso_app(estado, f"🛒 {len(novos)} oferta(s) nova(s)",
+                  " · ".join(titulo(p) for p in novos[-3:])[:180], "./")
     if os.environ.get("TESTE") == "sim":
-        enviar(f"🧪 TESTE: última oferta de ML/Amazon de {min(3, len(todos))} canais")
-        for p in todos[-3:]:
-            enviar(formatar(p))
+        p = todos[-1] if todos else None
+        aviso_app(estado, "🧪 Teste do Meus Cupons",
+                  titulo(p)[:150] if p else "Os avisos do app estão funcionando.", "./")
     checar_alertas(todos_ofertas, estado)
     # pesquisa direta nas lojas, só para os alertas de preço
     try:
