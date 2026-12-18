@@ -146,7 +146,10 @@ def main():
     novos, falhas = [], []
     for canal in ler_canais():
         try:
-            for p in ler_canal(canal):
+            posts = ler_canal(canal)
+            # canal recém-adicionado: só registra o que já existia, sem enviar
+            canal_novo = posts and not any(v.split("/")[0] == posts[0]["id"].split("/")[0] for v in vistos)
+            for p in posts:
                 if p["id"] in vistos:
                     continue
                 vistos.add(p["id"])
@@ -154,7 +157,8 @@ def main():
                 if ch in chaves:
                     continue
                 chaves.add(ch)
-                novos.append(p)
+                if not canal_novo:
+                    novos.append(p)
         except Exception as e:  # um canal com problema não para os outros
             falhas.append(f"{canal}: {e}")
 

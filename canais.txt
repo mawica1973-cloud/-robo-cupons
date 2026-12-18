@@ -1,5 +1,5 @@
 # Um canal por linha (o nome que vem depois de t.me/)
-# Conferidos em 17/12/2026: são públicos e abrem fora do app
+# Conferidos em 17/12/2026 no Telegram do Marcelo
 cupomonline
 promotom
 cuponsdomelhor
@@ -8,6 +8,14 @@ ninjaofertas
 precinhodoscrias
 gtofertas
 ofertanasho
-# Faltam confirmar o nome: Terabyte Ofertas, Urubu das Promoções,
-# promoções para..., TechTudo Ofertas, Caça Preço, Rabonete Ofertas,
-# Ofertas - TO SE..., Wolf Ofertas, Ofertas Adrenaline, Canaltech Ofertas
+urubupromo
+techtudoofertas
+HardTecPromocoes
+terabyteshopoficial
+pobres
+raboneteofertas
+tosemkit
+wolf_ofertas
+ofertasadrenaline
+ctofertas
+# Fora de propósito (outras lojas): Cupons Kabum, Quero Placa de Vídeo
