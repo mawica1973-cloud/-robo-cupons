@@ -23,7 +23,26 @@ DOMINIOS = {
     "Mercado Livre": ("meli.la", "mercadolivre.com.br", "mercadolivre.com", "mercadolibre.com"),
     "Amazon": ("amazon.com.br", "amzn.to", "link.amazon", "a.co", "amazon.com"),
     "Shopee": ("shopee.com.br", "shope.ee"),
+    "Kabum": ("kabum.com.br",),
 }
+# encurtadores: o robô abre o link e só aceita se cair no site oficial da loja
+ENCURTADORES = ("ofertou.ai", "bit.ly", "tidd.ly", "cutt.ly", "tinyurl.com", "encurtador.com.br", "is.gd")
+VISTOS = set()
+_resolvidos = {}
+
+
+def resolver(url):
+    if url not in _resolvidos:
+        try:
+            r = requests.get(url, timeout=15, allow_redirects=True, stream=True,
+                             headers={"User-Agent": "Mozilla/5.0"})
+            _resolvidos[url] = r.url
+            r.close()
+        except Exception:
+            _resolvidos[url] = url
+    return _resolvidos[url]
+
+
 RE_CUPOM = re.compile(r"(?i:cupom)[^A-Za-z0-9]{0,15}([A-Z0-9]{4,20})\b")
 MAX_POR_RODADA = 25
 
@@ -62,6 +81,14 @@ def ler_canal(canal):
         links = [a["href"] for a in msg.select("a[href]")]
         achados = [(loja_do_link(u), u) for u in links]
         achados = [(l, u) for l, u in achados if l]
+        if not achados and msg["data-post"] not in VISTOS:
+            for u in links:
+                host = (urlparse(u).hostname or "").lower()
+                if any(host == d or host.endswith("." + d) for d in ENCURTADORES):
+                    final = resolver(u)
+                    if loja_do_link(final):
+                        achados = [(loja_do_link(final), u)]
+                        break
         if not achados:
             continue
         loja, link = achados[0]
@@ -133,7 +160,7 @@ def formatar(p):
     resumo = p["texto"]
     if len(resumo) > 700:
         resumo = resumo[:700] + "…"
-    icone = {"Mercado Livre": "🟡", "Amazon": "🟠", "Shopee": "🔴"}.get(p["loja"], "🛒")
+    icone = {"Mercado Livre": "🟡", "Amazon": "🟠", "Shopee": "🔴", "Kabum": "🔵"}.get(p["loja"], "🛒")
     partes = [f"{icone} {p['loja']} · {p['canal']}"]
     if p["cupom"]:
         partes.append(f"🎟 CUPOM: {p['cupom']}")
@@ -148,6 +175,7 @@ def main():
             estado.update(json.load(f))
     primeira_vez = not estado["vistos"]
     vistos, chaves = set(estado["vistos"]), set(estado["chaves"])
+    VISTOS.update(vistos)
 
     if not achar_chat_id(estado):
         salvar(estado, vistos, chaves)
