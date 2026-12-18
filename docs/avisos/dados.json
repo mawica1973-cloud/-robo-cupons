@@ -1,17 +1,12 @@
 {
- "atualizado": "17/12/2026 23:59",
+ "atualizado": "18/12/2026 00:04",
  "clima": {
   "status": "quente",
-  "frase": "Semana quente: 4 dias com máxima de 32 °C ou mais. Reforçar estoque.",
+  "frase": "Semana quente: 5 dias com máxima de 32 °C ou mais. Reforçar estoque.",
   "cidades": [
    {
     "nome": "Bebedouro",
     "dias": [
-     {
-      "dia": "17/12",
-      "max": 31,
-      "chuva": 83
-     },
      {
       "dia": "18/12",
       "max": 29,
@@ -41,19 +36,19 @@
       "dia": "23/12",
       "max": 34,
       "chuva": 35
+     },
+     {
+      "dia": "24/12",
+      "max": 33,
+      "chuva": 53
      }
     ],
-    "quentes": 4,
+    "quentes": 5,
     "frios": 0
    },
    {
     "nome": "Ribeirão Preto",
     "dias": [
-     {
-      "dia": "17/12",
-      "max": 31,
-      "chuva": 98
-     },
      {
       "dia": "18/12",
       "max": 29,
@@ -83,9 +78,14 @@
       "dia": "23/12",
       "max": 34,
       "chuva": 39
+     },
+     {
+      "dia": "24/12",
+      "max": 33,
+      "chuva": 55
      }
     ],
-    "quentes": 4,
+    "quentes": 5,
     "frios": 0
    }
   ]
@@ -290,18 +290,27 @@
     137.2,
     137.7
    ],
-   "ok": true
+   "ok": true,
+   "casas": 2
   },
   {
    "nome": "Leite ao produtor",
-   "ok": false,
+   "valor": 2.6227,
+   "data": "out/26",
+   "unidade": "R$/litro, média Brasil",
+   "extra": "SP: R$ 2,7303",
    "fonte": "CEPEA",
-   "erro": "sem leitura"
+   "serie": [
+    2.765,
+    2.6227
+   ],
+   "ok": true,
+   "casas": 4
   },
   {
-   "nome": "Cacau",
+   "nome": "Cacau (mercado internacional)",
    "ok": false,
-   "fonte": "Notícias Agrícolas",
+   "fonte": "FMI via FRED",
    "erro": "sem leitura"
   }
  ],
