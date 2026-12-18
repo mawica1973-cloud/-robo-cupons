@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meus Cupons</title>
+<meta name="theme-color" content="#ffe600">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Meus Cupons">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<style>
+  :root{
+    --bg:#f4f4f6; --card:#fff; --ink:#1a1a1f; --muted:#6b6b76; --line:#e6e6ea;
+    --ml:#ffe600; --ml-ink:#2d3277; --amz:#ff9900; --amz-ink:#131921;
+    --ok:#00a650; --accent:#3483fa;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#111114; --card:#1c1c21; --ink:#f2f2f5; --muted:#9a9aa6; --line:#2c2c33; }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  header{position:sticky;top:0;z-index:5;background:var(--ml);color:var(--ml-ink);
+    padding:calc(env(safe-area-inset-top) + 12px) 16px 10px}
+  .topo{display:flex;align-items:center;gap:10px}
+  .topo h1{font-size:22px;margin:0;flex:1;font-weight:800;letter-spacing:-.3px}
+  .topo button{border:0;background:rgba(45,50,119,.12);color:var(--ml-ink);
+    font-size:15px;font-weight:700;padding:9px 14px;border-radius:999px}
+  .sub{font-size:13px;opacity:.75;margin-top:2px}
+  .filtros{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none;
+    background:var(--bg);position:sticky;top:calc(env(safe-area-inset-top) + 74px);z-index:4}
+  .filtros::-webkit-scrollbar{display:none}
+  .chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+    padding:9px 14px;border-radius:999px;font-size:15px;font-weight:600}
+  .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .busca{margin:0 16px 4px;display:block;width:calc(100% - 32px);padding:11px 14px;
+    border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px}
+  main{padding:8px 16px calc(env(safe-area-inset-bottom) + 24px);display:grid;gap:12px;
+    max-width:720px;margin:0 auto}
+  .card{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);
+    display:grid;grid-template-columns:112px 1fr}
+  .foto{background:#fff center/contain no-repeat;min-height:112px;position:relative}
+  .foto.sem::after{content:"🛍️";position:absolute;inset:0;display:grid;place-items:center;font-size:40px;opacity:.5}
+  .foto .loja{position:absolute;left:6px;top:6px;font-size:11px;font-weight:800;
+    padding:3px 7px;border-radius:6px}
+  .loja.ml{background:var(--ml);color:var(--ml-ink)}
+  .loja.amz{background:var(--amz);color:var(--amz-ink)}
+  .info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+  .titulo{font-weight:650;font-size:15px;display:-webkit-box;-webkit-line-clamp:3;
+    -webkit-box-orient:vertical;overflow:hidden}
+  .precos{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .preco{font-size:20px;font-weight:800}
+  .de{font-size:13px;color:var(--muted);text-decoration:line-through}
+  .off{font-size:13px;font-weight:800;color:var(--ok)}
+  .cupom{display:flex;align-items:center;gap:8px;border:2px dashed var(--accent);
+    border-radius:10px;padding:6px 6px 6px 10px}
+  .cupom code{flex:1;font:800 15px ui-monospace,Menlo,monospace;color:var(--accent);
+    overflow:hidden;text-overflow:ellipsis}
+  .cupom button{border:0;background:var(--accent);color:#fff;font-weight:700;
+    padding:7px 12px;border-radius:8px;font-size:14px}
+  .rodape{display:flex;align-items:center;gap:8px;margin-top:auto}
+  .meta{flex:1;font-size:12px;color:var(--muted);min-width:0;white-space:nowrap;
+    overflow:hidden;text-overflow:ellipsis}
+  .abrir{border:0;background:var(--accent);color:#fff;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:10px;text-decoration:none}
+  .vazio{text-align:center;color:var(--muted);padding:48px 16px}
+  .toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 20px);
+    transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;
+    border-radius:999px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none}
+  .toast.on{opacity:1}
+  .novo{display:inline-block;background:#e0004d;color:#fff;font-size:11px;font-weight:800;
+    padding:2px 6px;border-radius:5px;margin-right:4px;vertical-align:2px}
+</style>
+</head>
+<body>
+<header>
+  <div class="topo">
+    <h1>🎟️ Meus Cupons</h1>
+    <button id="atualizar">↻ Atualizar</button>
+  </div>
+  <div class="sub" id="status">Carregando…</div>
+</header>
+<nav class="filtros" id="filtros">
+  <button class="chip on" data-f="todas">Todas</button>
+  <button class="chip" data-f="ml">🟡 Mercado Livre</button>
+  <button class="chip" data-f="amz">🟠 Amazon</button>
+  <button class="chip" data-f="cupom">🎟️ Com cupom</button>
+  <button class="chip" data-f="off40">🔥 40%+ OFF</button>
+</nav>
+<input class="busca" id="busca" type="search" placeholder="Buscar produto ou canal…">
+<main id="lista"></main>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+let ofertas = [], filtro = "todas", termo = "";
+let vistoAte = "";
+try { vistoAte = localStorage.getItem("vistoAte") || ""; } catch (e) {}
+
+const PRECO = /R\$\s?(\d[\d.]*(?:,\d{2})?)/g;
+function num(v){ return parseFloat(v.replace(/\./g,"").replace(",", ".")); }
+function brl(n){ return n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}); }
+
+function analisar(o){
+  const linhas = o.texto.split("\n").map(l => l.trim()).filter(Boolean);
+  const titulo = linhas.find(l => (l.match(/[A-Za-zÀ-ú]/g)||[]).length >= 8
+      && !/^(de|por|cupom|link|loja|pegar|compre|🔗|👉)/i.test(l.replace(/^\W+/,""))) || linhas[0] || "Oferta";
+  const precos = [...o.texto.matchAll(PRECO)].map(m => num(m[1]));
+  const porM = o.texto.match(/por[:\s]*R\$\s?(\d[\d.]*(?:,\d{2})?)/i);
+  const deM  = o.texto.match(/\bde[:\s]*R\$\s?(\d[\d.]*(?:,\d{2})?)/i);
+  let por = porM ? num(porM[1]) : (precos.length ? Math.min(...precos) : null);
+  let de  = deM ? num(deM[1]) : (precos.length > 1 ? Math.max(...precos) : null);
+  if (de && por && de <= por) de = null;
+  let off = (o.texto.match(/(\d{1,2})\s?%\s?(de desconto|off)/i) || [])[1];
+  off = off ? +off : (de && por ? Math.round((1 - por/de) * 100) : null);
+  return { ...o, titulo: titulo.replace(/^[^\wÀ-ú]+/,""), por, de, off };
+}
+
+function quando(iso){
+  if (!iso) return "";
+  const min = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (min < 1) return "agora";
+  if (min < 60) return `há ${min} min`;
+  const h = Math.round(min / 60);
+  if (h < 24) return `há ${h} h`;
+  return `há ${Math.round(h/24)} d`;
+}
+
+function passa(o){
+  if (filtro === "ml" && o.loja !== "Mercado Livre") return false;
+  if (filtro === "amz" && o.loja !== "Amazon") return false;
+  if (filtro === "cupom" && !o.cupom) return false;
+  if (filtro === "off40" && !(o.off >= 40)) return false;
+  if (termo && !(o.titulo + " " + o.canal + " " + o.texto).toLowerCase().includes(termo)) return false;
+  return true;
+}
+
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+function desenhar(){
+  const vis = ofertas.filter(passa);
+  if (!vis.length){
+    $("#lista").innerHTML = `<div class="vazio">Nenhuma oferta com esse filtro agora.</div>`;
+    return;
+  }
+  $("#lista").innerHTML = vis.map((o, i) => {
+    const ml = o.loja === "Mercado Livre";
+    const novo = vistoAte && o.quando > vistoAte;
+    return `<article class="card">
+      <div class="foto${o.img ? "" : " sem"}" style="${o.img ? `background-image:url('${esc(o.img)}')` : ""}">
+        <span class="loja ${ml ? "ml" : "amz"}">${ml ? "Mercado Livre" : "Amazon"}</span>
+      </div>
+      <div class="info">
+        <div class="titulo">${novo ? '<span class="novo">NOVO</span>' : ""}${esc(o.titulo)}</div>
+        ${o.por ? `<div class="precos"><span class="preco">${brl(o.por)}</span>
+          ${o.de ? `<span class="de">${brl(o.de)}</span>` : ""}
+          ${o.off ? `<span class="off">${o.off}% OFF</span>` : ""}</div>` : ""}
+        ${o.cupom ? `<div class="cupom"><code>${esc(o.cupom)}</code>
+          <button data-copiar="${esc(o.cupom)}">Copiar</button></div>` : ""}
+        <div class="rodape">
+          <span class="meta">${quando(o.quando)} · ${esc(o.canal)}</span>
+          <a class="abrir" href="${esc(o.link)}" target="_blank" rel="noopener">Abrir</a>
+        </div>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+async function carregar(){
+  $("#status").textContent = "Atualizando…";
+  try {
+    const r = await fetch("ofertas.json?t=" + Date.now(), { cache: "no-store" });
+    const d = await r.json();
+    ofertas = (d.ofertas || []).map(analisar);
+    const n = ofertas.length;
+    $("#status").textContent = `${n} ofertas · robô rodou ${quando(d.atualizado)}`;
+    desenhar();
+    const maisNova = ofertas[0] && ofertas[0].quando;
+    if (maisNova) setTimeout(() => { try { localStorage.setItem("vistoAte", maisNova); } catch (e) {} }, 3000);
+  } catch (e) {
+    $("#status").textContent = "Sem conexão. Toque em Atualizar.";
+  }
+}
+
+$("#filtros").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  document.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c === b));
+  filtro = b.dataset.f; desenhar();
+});
+$("#busca").addEventListener("input", e => { termo = e.target.value.trim().toLowerCase(); desenhar(); });
+$("#atualizar").addEventListener("click", carregar);
+$("#lista").addEventListener("click", async e => {
+  const b = e.target.closest("[data-copiar]"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copiar); aviso("Cupom copiado: " + b.dataset.copiar); }
+  catch (err) { aviso("Segure o código para copiar"); }
+});
+function aviso(t){ const el = $("#toast"); el.textContent = t; el.classList.add("on");
+  setTimeout(() => el.classList.remove("on"), 1800); }
+document.addEventListener("visibilitychange", () => { if (!document.hidden) carregar(); });
+carregar();
+</script>
+</body>
+</html>
