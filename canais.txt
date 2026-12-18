@@ -18,4 +18,5 @@ tosemkit
 wolf_ofertas
 ofertasadrenaline
 ctofertas
-# Fora de propósito (outras lojas): Cupons Kabum, Quero Placa de Vídeo
+ofertagpu
+CupomKabum
