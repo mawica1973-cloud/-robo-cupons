@@ -256,6 +256,18 @@ def main():
         for p in todos[-3:]:
             enviar(formatar(p))
     checar_alertas(todos_ofertas, estado)
+    # pesquisa direta nas lojas, só para os alertas de preço
+    try:
+        import lojas
+        with open(ARQ_ALERTAS, encoding="utf-8") as f:
+            termos = json.load(f).get("buscar_nas_lojas", [])
+        if termos:
+            diretas, relatorio = lojas.buscar(termos)
+            print("Busca direta:", *relatorio, sep="\n  ")
+            checar_alertas(diretas, estado)
+            todos_ofertas += [p for p in diretas if p.get("alerta")]
+    except Exception as e:
+        print("Busca direta falhou:", e)
     atualizar_app(novos if not primeira_vez else [], todos_ofertas)
     for f in falhas:
         print("Falha:", f)
