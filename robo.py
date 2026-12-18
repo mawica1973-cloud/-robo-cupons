@@ -143,10 +143,11 @@ def main():
         salvar(estado, vistos, chaves)
         return
 
-    novos, falhas = [], []
+    novos, falhas, todos = [], [], []
     for canal in ler_canais():
         try:
             posts = ler_canal(canal)
+            todos += posts[-1:]
             # canal recém-adicionado: só registra o que já existia, sem enviar
             canal_novo = posts and not any(v.split("/")[0] == posts[0]["id"].split("/")[0] for v in vistos)
             for p in posts:
@@ -170,6 +171,10 @@ def main():
             enviar(formatar(p))
         if len(novos) > MAX_POR_RODADA:
             enviar(f"(+{len(novos) - MAX_POR_RODADA} ofertas nesta hora ficaram de fora para não lotar o chat)")
+    if os.environ.get("TESTE") == "sim":
+        enviar(f"🧪 TESTE: última oferta de ML/Amazon de {min(3, len(todos))} canais")
+        for p in todos[-3:]:
+            enviar(formatar(p))
     for f in falhas:
         print("Falha:", f)
     print(f"{len(novos)} ofertas novas; {len(falhas)} canais com falha.")
