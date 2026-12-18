@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar Granpalatto</title>
+<meta name="theme-color" content="#0c447c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Radar">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" href="icone-192.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+:root{--bg:#f1f3f6;--card:#fff;--ink:#14171c;--muted:#5f6673;--line:#e3e6eb;--azul:#185fa5;--azul2:#378add;
+ --laranja:#e0791a;--verde:#2e8540;--vermelho:#c93a3a;--cinza:#9aa1ab;--top:#0c447c}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#1a1e24;--ink:#eef1f5;--muted:#9aa3af;--line:#2a3038;--cinza:#6b737e}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--top);color:#fff;padding:calc(env(safe-area-inset-top) + 12px) 16px 12px}
+.topo{display:flex;align-items:center;gap:10px}
+.topo h1{flex:1;margin:0;font-size:22px;font-weight:800}
+.topo button{border:0;background:rgba(255,255,255,.16);color:#fff;font-size:22px;width:46px;height:46px;border-radius:50%}
+.sub{font-size:13px;opacity:.85;margin-top:2px}
+main{padding:12px 12px 40px;max-width:760px;margin:0 auto}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.kpi .r{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.kpi .v{font-size:28px;font-weight:800;margin-top:2px;letter-spacing:-.5px}
+.kpi .d{font-size:13px;color:var(--muted)}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+section h2{margin:0 0 4px;font-size:19px;display:flex;align-items:center;gap:8px}
+section h2 i{font-size:24px;color:var(--azul2)}
+.cab{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.nota{font-size:13px;color:var(--muted);margin:6px 0 0}
+.frase{font-size:16px;font-weight:700;padding:10px 12px;border-radius:12px;margin:8px 0}
+.frase.quente{background:#fdeedd;color:#8a4405}.frase.frio{background:#e3effb;color:#0c447c}.frase.normal{background:#e8f4ea;color:#1f5f2c}
+@media (prefers-color-scheme:dark){.frase.quente{background:#3a2410;color:#ffc58a}.frase.frio{background:#10263d;color:#9cc9f3}.frase.normal{background:#13301a;color:#9fdcaa}}
+.cid{font-size:15px;font-weight:700;margin:12px 0 2px}
+.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted);margin-top:6px}
+.leg span{display:flex;align-items:center;gap:5px}.leg b{width:12px;height:12px;border-radius:3px;display:inline-block}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mini{border:1px solid var(--line);border-radius:12px;padding:10px}
+.mini .n{font-size:14px;color:var(--muted)}.mini .v{font-size:24px;font-weight:800}.mini .q{font-size:12px;color:var(--muted)}
+.selo{font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.selo.c{color:#5fd07a;background:#123d1e;border:1px solid #2e8540}
+.selo.d{color:#e255c3;background:#3a1233;border:1px solid #b1349a}
+.selo.e{color:#f19a3e;background:#3a2410;border:1px dashed #f19a3e}
+.sem{color:#f19a3e;font-weight:700;font-size:14px}
+.hist{list-style:none;padding:0;margin:0}.hist li{padding:10px 0;border-top:1px solid var(--line)}
+.hist li:first-child{border-top:0}.hist .t{font-weight:700}.hist .q{font-size:12px;color:var(--muted)}
+.vazio{color:var(--muted);font-size:15px}
+svg text{font-family:inherit}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;z-index:9}
+#modal[hidden]{display:none}
+#modal .caixa{background:var(--card);width:100%;border-radius:18px 18px 0 0;padding:18px 18px calc(env(safe-area-inset-bottom) + 18px)}
+.grande{width:100%;border:0;background:var(--azul);color:#fff;font-size:18px;font-weight:700;padding:14px;border-radius:12px;margin-top:8px}
+#fechar{background:var(--line);color:var(--ink)}
+.ok{color:var(--verde);font-weight:700}
+.erro{background:#fdeedd;color:#8a4405;padding:10px 12px;border-radius:12px;font-size:14px;margin-bottom:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="topo"><h1>Radar Granpalatto</h1><button id="sino" aria-label="Ligar avisos"><i class="ti ti-bell"></i></button></div>
+  <div class="sub" id="atual">Carregando…</div>
+</header>
+<main id="tela"><p class="vazio">Carregando os dados…</p></main>
+<div id="modal" hidden><div class="caixa"><div id="passos"></div><button class="grande" id="fechar">Fechar</button></div></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const br = (v, c = 2) => Number(v).toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+const SELO = {
+  c: '<span class="selo c">✔ Conferido</span>',
+  d: '<span class="selo d"><i class="ti ti-arrows-split"></i> Derivado</span>',
+  e: '<span class="selo e">? Estimado</span>'
+};
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+function barras(valores, rotulos, cor, fmt) {
+  const W = 340, H = 150, base = 120, n = valores.length, larg = W / n;
+  const max = Math.max(...valores), min = Math.min(...valores) - 4;
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img">`;
+  valores.forEach((v, i) => {
+    const h = Math.max(6, (v - min) / ((max - min) || 1) * 86);
+    const x = i * larg + larg * .18, w = larg * .64, y = base - h;
+    s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${cor(v, i)}"/>`;
+    s += `<text x="${x + w / 2}" y="${y - 6}" text-anchor="middle" font-size="14" font-weight="700" fill="${css('--ink')}">${fmt(v)}</text>`;
+    s += `<text x="${x + w / 2}" y="${base + 18}" text-anchor="middle" font-size="12" fill="${css('--muted')}">${esc(rotulos[i])}</text>`;
+  });
+  return s + `<line x1="0" x2="${W}" y1="${base}" y2="${base}" stroke="${css('--line')}"/></svg>`;
+}
+
+function linha(valores, rotulos, cor, fmt) {
+  const W = 340, H = 140, t = 22, b = 108, n = valores.length;
+  const max = Math.max(...valores), min = Math.min(...valores), y = v => b - (v - min) / ((max - min) || 1) * (b - t);
+  const x = i => 14 + i * (W - 28) / Math.max(1, n - 1);
+  const pts = valores.map((v, i) => `${x(i)},${y(v)}`).join(" ");
+  const iMax = valores.indexOf(max), iMin = valores.indexOf(min);
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img"><polyline points="${pts}" fill="none" stroke="${cor}" stroke-width="3" stroke-linejoin="round"/>`;
+  for (const [i, c] of [[iMax, css('--vermelho')], [iMin, css('--verde')], [n - 1, cor]]) {
+    s += `<circle cx="${x(i)}" cy="${y(valores[i])}" r="5" fill="${c}"/>`;
+    const anc = i > n * .8 ? "end" : i < n * .2 ? "start" : "middle";
+    s += `<text x="${x(i)}" y="${y(valores[i]) - 9}" text-anchor="${anc}" font-size="13" font-weight="700" fill="${css('--ink')}">${fmt(valores[i])}</text>`;
+  }
+  if (rotulos) s += `<text x="14" y="${H - 6}" font-size="12" fill="${css('--muted')}">${esc(rotulos[0])}</text><text x="${W - 14}" y="${H - 6}" text-anchor="end" font-size="12" fill="${css('--muted')}">${esc(rotulos[n - 1])}</text>`;
+  return s + "</svg>";
+}
+
+const legLinha = (cor, nome) => `<div class="leg"><span><b style="background:${cor}"></b>${nome}</span><span><b style="background:${css('--vermelho')}"></b>Maior</span><span><b style="background:${css('--verde')}"></b>Menor</span></div>`;
+
+function montar(d) {
+  $("#atual").textContent = `Atualizado em ${d.atualizado} · roda sozinho de hora em hora`;
+  const g = d.gatilhos || {};
+  let h = "";
+  if (d.falhas && d.falhas.length) h += `<div class="erro">⚠ Nesta rodada não deu para ler: ${esc(d.falhas.join(", "))}. Mostrando a última leitura boa.</div>`;
+  const m = d.macro, c = d.clima;
+  h += `<div class="kpis">
+    <div class="kpi"><div class="r"><i class="ti ti-temperature"></i>Semana</div><div class="v">${c ? {quente: "Quente", frio: "Fria", normal: "Normal"}[c.status] : "—"}</div><div class="d">Bebedouro e Ribeirão</div></div>
+    <div class="kpi"><div class="r"><i class="ti ti-building-bank"></i>Selic</div><div class="v">${m ? br(m.selic.valor) + "%" : "—"}</div><div class="d">ao ano</div></div>
+    <div class="kpi"><div class="r"><i class="ti ti-currency-dollar"></i>Dólar</div><div class="v">${m ? "R$ " + br(m.dolar.valor) : "—"}</div><div class="d">${m ? "PTAX " + esc(m.dolar.data) : ""}</div></div>
+    <div class="kpi"><div class="r"><i class="ti ti-chart-line"></i>IPCA 12 meses</div><div class="v">${m ? br(m.ipca12m.valor) + "%" : "—"}</div><div class="d">${m ? "até " + esc(m.ipca12m.mes) : ""}</div></div>
+  </div>`;
+
+  if (c) {
+    h += `<section><h2><i class="ti ti-sun-high"></i>Clima × vendas</h2><div class="cab">${SELO.e}<span class="nota">Previsão de 7 dias (Open-Meteo)</span></div>
+      <div class="frase ${c.status}">${esc(c.frase)}</div>`;
+    for (const cid of c.cidades) {
+      h += `<div class="cid">${esc(cid.nome)} · máxima do dia (°C)</div>` + barras(cid.dias.map(x => x.max), cid.dias.map(x => x.dia),
+        v => v >= g.quente ? css('--laranja') : v <= g.frio ? css('--azul2') : css('--cinza'), v => v + "°");
+    }
+    h += `<div class="leg"><span><b style="background:${css('--laranja')}"></b>Quente (${g.quente}° ou mais)</span><span><b style="background:${css('--cinza')}"></b>Normal</span><span><b style="background:${css('--azul2')}"></b>Fria (até ${g.frio}°)</span></div>
+      <p class="nota">Aviso quando a semana vira quente ou fria (${g.dias} dias ou mais).</p></section>`;
+  }
+
+  if (m) {
+    h += `<section><h2><i class="ti ti-chart-arrows-vertical"></i>Macro Brasil</h2><div class="cab">${SELO.c}<span class="nota">Banco Central (SGS)</span></div>
+      <div class="grid2">
+        <div class="mini"><div class="n">Selic meta</div><div class="v">${br(m.selic.valor)}%</div><div class="q">desde ${esc(m.selic.desde)}</div></div>
+        <div class="mini"><div class="n">IPCA 12 meses</div><div class="v">${br(m.ipca12m.valor)}%</div><div class="q">até ${esc(m.ipca12m.mes)}</div></div>
+        <div class="mini"><div class="n">Focus IPCA ${m.focus.ano}</div><div class="v">${br(m.focus.ipca)}%</div><div class="q">${SELO.e} ${esc(m.focus.data)}</div></div>
+        <div class="mini"><div class="n">Focus Selic ${m.focus.ano}</div><div class="v">${br(m.focus.selic)}%</div><div class="q">${SELO.e} ${esc(m.focus.data)}</div></div>
+      </div>
+      <div class="cid">Dólar PTAX venda · últimos ${m.dolar.serie.length} dias úteis (R$)</div>
+      ${linha(m.dolar.serie, m.dolar.datas, css('--azul2'), v => br(v, 3))}${legLinha(css('--azul2'), "Dólar")}
+      <p class="nota">Aviso quando a Selic, o IPCA ou o Focus mudam, e quando o dólar anda ${br(g.dolar, 1)}% ou mais.</p></section>`;
+  }
+
+  const t = d.tesouro;
+  if (t) {
+    h += `<section><h2><i class="ti ti-pig-money"></i>Investimentos</h2><div class="cab">${SELO.c}<span class="nota">Tesouro Direto, taxa de compra de ${esc(t.data)}</span></div>`;
+    for (const x of t.titulos) {
+      h += `<div class="cid">Tesouro ${esc(x.id)}: ${br(x.taxa)}% ${x.id.startsWith("IPCA") ? "+ IPCA" : x.id.startsWith("Selic") ? "+ Selic" : "ao ano"}</div>`;
+      if (x.serie.length > 2) h += linha(x.serie, null, css('--azul'), v => br(v) + "%");
+    }
+    h += `${legLinha(css('--azul'), "Taxa")}<p class="nota">Aviso quando a taxa anda ${br(g.tesouro)} ponto ou mais. Os seus valores de gatilho ainda vão ser definidos.</p></section>`;
+  }
+
+  if (d.insumos) {
+    h += `<section><h2><i class="ti ti-milk"></i>Insumos</h2><div class="grid2">`;
+    for (const x of d.insumos) {
+      h += x.ok ? `<div class="mini"><div class="n">${esc(x.nome)}</div><div class="v">R$ ${br(x.valor)}</div><div class="q">${esc(x.unidade)} · ${esc(x.data)}</div><div class="q">${SELO.c} ${esc(x.fonte)}</div></div>`
+        : `<div class="mini"><div class="n">${esc(x.nome)}</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(x.fonte)} bloqueou o robô</div></div>`;
+    }
+    h += `</div><p class="nota">Aviso quando o preço anda ${br(g.insumo, 1)}% ou mais.</p></section>`;
+  }
+
+  h += `<section><h2><i class="ti ti-radar-2"></i>Concorrentes</h2>`;
+  h += (d.concorrentes && d.concorrentes.length) ? d.concorrentes.map(x => `<div class="mini" style="margin-top:8px"><div class="n">${esc(x.nome)}</div><div>${x.ok ? (x.novidades.length ? esc(x.novidades.join(" · ")) : "Sem novidade") : '<span class="sem">🟠 Sem leitura</span>'}</div></div>`).join("")
+    : `<p class="vazio">Aguardando a lista de concorrentes para acompanhar.</p>`;
+  h += `</section>`;
+
+  h += `<section><h2><i class="ti ti-bell-ringing"></i>Últimos avisos</h2>`;
+  h += d.historico && d.historico.length ? `<ul class="hist">${d.historico.map(a => `<li><div class="t">${esc(a.titulo)}</div><div>${esc(a.texto)}</div><div class="q">${esc(a.quando)}</div></li>`).join("")}</ul>`
+    : `<p class="vazio">Nenhum aviso ainda. O primeiro aparece quando algo mudar.</p>`;
+  h += `<p class="nota">Celulares com o sininho ligado: ${d.inscritos || 0}</p></section>`;
+  $("#tela").innerHTML = h;
+}
+
+async function carregar() {
+  try { montar(await (await fetch("dados.json?t=" + Date.now(), {cache: "no-store"})).json()); }
+  catch (e) { $("#tela").innerHTML = `<p class="vazio">Não deu para carregar os dados. Puxe a tela para tentar de novo.</p>`; }
+}
+
+const B64 = s => { s = s.replace(/-/g, "+").replace(/_/g, "/"); const r = atob(s + "===".slice((s.length + 3) % 4)); return Uint8Array.from(r, c => c.charCodeAt(0)); };
+function passos(html) { $("#passos").innerHTML = html; $("#modal").hidden = false; }
+$("#fechar").addEventListener("click", () => $("#modal").hidden = true);
+$("#sino").addEventListener("click", () => {
+  const instalado = window.navigator.standalone || matchMedia("(display-mode: standalone)").matches;
+  if (!("serviceWorker" in navigator) || !("PushManager" in window) || !instalado) {
+    passos(`<p>Os avisos só funcionam com o app aberto pelo <b>ícone da tela de início</b>.</p>
+      <p>No Safari: toque em Compartilhar → <b>Adicionar à Tela de Início</b>. Depois abra o Radar pelo ícone e toque no 🔔 de novo.</p>`); return;
+  }
+  passos(`<p>Toque abaixo para o Radar poder te avisar quando algo mudar.</p><button class="grande" id="permitir">Permitir avisos</button>`);
+  $("#permitir").onclick = async () => {
+    let etapa = "1 de 4 (permissão)";
+    try {
+      if (await Notification.requestPermission() !== "granted") { passos(`<p>Os avisos foram recusados. Libere em Ajustes → Notificações → Radar.</p>`); return; }
+      etapa = "2 de 4 (preparar o app)";
+      const reg = await navigator.serviceWorker.register("sw.js");
+      await navigator.serviceWorker.ready;
+      etapa = "3 de 4 (inscrição na Apple)";
+      let sub = await reg.pushManager.getSubscription();
+      if (!sub) {
+        let chave = null;
+        for (let i = 0; i < 3 && !chave; i++) {
+          try { chave = (await (await fetch("../aviso-chave.json?t=" + Date.now(), {cache: "no-store"})).json()).chave; }
+          catch (e) { await new Promise(r => setTimeout(r, 1500)); }
+        }
+        if (!chave) throw new Error("não consegui baixar a chave dos avisos");
+        sub = await reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: B64(chave)});
+      }
+      etapa = "4 de 4 (avisar o robô)";
+      const msg = "AVISOS " + JSON.stringify(sub.toJSON()), caixa = "https://ntfy.sh/radar-granpalatto-avisos-c41e8b2d97a5";
+      let entregue = false;
+      for (let i = 0; i < 2 && !entregue; i++) {
+        try { entregue = (await fetch(caixa, {method: "POST", body: msg})).ok; } catch (e) { await new Promise(r => setTimeout(r, 1500)); }
+      }
+      if (!entregue) { try { await fetch(caixa, {method: "POST", body: msg, mode: "no-cors"}); entregue = true; } catch (e) {} }
+      if (!entregue && navigator.sendBeacon) { try { entregue = navigator.sendBeacon(caixa, msg); } catch (e) {} }
+      if (!entregue) throw new Error("não consegui falar com o robô");
+      passos(`<p class="ok">✔ Avisos ligados neste celular.</p><p>Em até 1 hora chega a confirmação <b>✅ Radar ligado</b>. Se não chegar, toque no 🔔 de novo.</p>`);
+    } catch (e) {
+      passos(`<p>Não deu para ligar os avisos na etapa <b>${esc(etapa)}</b>: ${esc(e.message || e)}</p><p>Tente trocar Wi-Fi ↔ 4G, desligar VPN ou bloqueador e tocar no 🔔 de novo.</p>`);
+    }
+  };
+});
+document.addEventListener("visibilitychange", () => { if (!document.hidden) carregar(); });
+carregar();
+</script>
+</body>
+</html>
