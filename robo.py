@@ -99,7 +99,14 @@ def achar_chat_id(estado):
     if estado.get("chat_id"):
         CHAT_ID = estado["chat_id"]
         return True
+    eu = requests.get(f"https://api.telegram.org/bot{TOKEN}/getMe", timeout=30).json()
+    if not eu.get("ok"):
+        print("CHAVE INVALIDA:", eu.get("description"))
+        return False
+    print("Robo conectado:", eu["result"].get("username"))
     r = requests.get(f"https://api.telegram.org/bot{TOKEN}/getUpdates", timeout=30).json()
+    if not r.get("ok"):
+        print("Erro ao ler mensagens:", r.get("description"))
     for u in r.get("result", []):
         m = u.get("message") or {}
         if m.get("chat", {}).get("type") == "private":
