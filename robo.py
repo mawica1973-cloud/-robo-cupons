@@ -22,6 +22,7 @@ CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 DOMINIOS = {
     "Mercado Livre": ("meli.la", "mercadolivre.com.br", "mercadolivre.com", "mercadolibre.com"),
     "Amazon": ("amazon.com.br", "amzn.to", "link.amazon", "a.co", "amazon.com"),
+    "Shopee": ("shopee.com.br", "shope.ee"),
 }
 RE_CUPOM = re.compile(r"(?i:cupom)[^A-Za-z0-9]{0,15}([A-Z0-9]{4,20})\b")
 MAX_POR_RODADA = 25
@@ -132,7 +133,7 @@ def formatar(p):
     resumo = p["texto"]
     if len(resumo) > 700:
         resumo = resumo[:700] + "…"
-    icone = "🟡" if p["loja"] == "Mercado Livre" else "🟠"
+    icone = {"Mercado Livre": "🟡", "Amazon": "🟠", "Shopee": "🔴"}.get(p["loja"], "🛒")
     partes = [f"{icone} {p['loja']} · {p['canal']}"]
     if p["cupom"]:
         partes.append(f"🎟 CUPOM: {p['cupom']}")
@@ -153,6 +154,9 @@ def main():
         return
 
     novos, falhas, todos, todos_ofertas = [], [], [], []
+    # loja recém-ativada: registra as ofertas antigas dela sem mandar no Telegram
+    lojas_conhecidas = set(estado.get("lojas", ["Mercado Livre", "Amazon"]))
+    estado["lojas"] = sorted(DOMINIOS)
     for canal in ler_canais():
         try:
             posts = ler_canal(canal)
@@ -168,7 +172,7 @@ def main():
                 if ch in chaves:
                     continue
                 chaves.add(ch)
-                if not canal_novo:
+                if not canal_novo and p["loja"] in lojas_conhecidas:
                     novos.append(p)
         except Exception as e:  # um canal com problema não para os outros
             falhas.append(f"{canal}: {e}")

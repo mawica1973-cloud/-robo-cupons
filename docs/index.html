@@ -49,6 +49,7 @@
     padding:3px 7px;border-radius:6px}
   .loja.ml{background:var(--ml);color:var(--ml-ink)}
   .loja.amz{background:var(--amz);color:var(--amz-ink)}
+  .loja.shp{background:#ee4d2d;color:#fff}
   .info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
   .titulo{font-weight:650;font-size:15px;display:-webkit-box;-webkit-line-clamp:3;
     -webkit-box-orient:vertical;overflow:hidden}
@@ -88,6 +89,7 @@
   <button class="chip on" data-f="todas">Todas</button>
   <button class="chip" data-f="ml">🟡 Mercado Livre</button>
   <button class="chip" data-f="amz">🟠 Amazon</button>
+  <button class="chip" data-f="shp">🔴 Shopee</button>
   <button class="chip" data-f="cupom">🎟️ Com cupom</button>
   <button class="chip" data-f="off40">🔥 40%+ OFF</button>
 </nav>
@@ -133,6 +135,7 @@ function quando(iso){
 function passa(o){
   if (filtro === "ml" && o.loja !== "Mercado Livre") return false;
   if (filtro === "amz" && o.loja !== "Amazon") return false;
+  if (filtro === "shp" && o.loja !== "Shopee") return false;
   if (filtro === "cupom" && !o.cupom) return false;
   if (filtro === "off40" && !(o.off >= 40)) return false;
   if (termo && !(o.titulo + " " + o.canal + " " + o.texto).toLowerCase().includes(termo)) return false;
@@ -149,10 +152,11 @@ function desenhar(){
   }
   $("#lista").innerHTML = vis.map((o, i) => {
     const ml = o.loja === "Mercado Livre";
+    const cls = ml ? "ml" : (o.loja === "Shopee" ? "shp" : "amz");
     const novo = vistoAte && o.quando > vistoAte;
     return `<article class="card">
       <div class="foto${o.img ? "" : " sem"}" style="${o.img ? `background-image:url('${esc(o.img)}')` : ""}">
-        <span class="loja ${ml ? "ml" : "amz"}">${ml ? "Mercado Livre" : "Amazon"}</span>
+        <span class="loja ${cls}">${esc(o.loja)}</span>
       </div>
       <div class="info">
         <div class="titulo">${novo ? '<span class="novo">NOVO</span>' : ""}${esc(o.titulo)}</div>
