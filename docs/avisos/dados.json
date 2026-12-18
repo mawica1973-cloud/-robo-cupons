@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 00:04",
+ "atualizado": "18/12/2026 00:07",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 5 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -308,10 +308,38 @@
    "casas": 4
   },
   {
-   "nome": "Cacau (mercado internacional)",
-   "ok": false,
-   "fonte": "FMI via FRED",
-   "erro": "sem leitura"
+   "nome": "Cacau (bolsa de Nova York)",
+   "valor": 5420.0,
+   "data": "17/12/2026",
+   "unidade": "US$/tonelada, contrato futuro",
+   "fonte": "ICE via Yahoo Finance",
+   "serie": [
+    5030.0,
+    4847.0,
+    5063.0,
+    5125.0,
+    5186.0,
+    5281.0,
+    5302.0,
+    5385.0,
+    5074.0,
+    5097.0,
+    5324.0,
+    5246.0,
+    5318.0,
+    5390.0,
+    5387.0,
+    5349.0,
+    5147.0,
+    5109.0,
+    5231.0,
+    5117.0,
+    5195.0,
+    5420.0
+   ],
+   "ok": true,
+   "casas": 0,
+   "moeda": "US$"
   }
  ],
  "concorrentes": [],
