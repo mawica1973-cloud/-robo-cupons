@@ -14,80 +14,83 @@
 <link rel="icon" href="icone-192.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <style>
-:root{--bg:#f1f3f6;--card:#fff;--ink:#14171c;--muted:#5f6673;--line:#e3e6eb;--azul:#185fa5;--azul2:#378add;
- --laranja:#e0791a;--verde:#2e8540;--vermelho:#c93a3a;--cinza:#9aa1ab;--top:#0c447c}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#1a1e24;--ink:#eef1f5;--muted:#9aa3af;--line:#2a3038;--cinza:#6b737e}}
+:root{--papel:#fbf8f1;--card:#fffdf8;--ink:#15181d;--muted:#5d6470;--line:#d9d3c5;--azul:#0c447c;--azul2:#378add;
+ --laranja:#e0791a;--verde:#2e8540;--vermelho:#c93a3a;--cinza:#9aa1ab;--serif:Georgia,"Times New Roman",serif}
+@media (prefers-color-scheme:dark){:root{--papel:#14161a;--card:#1b1e23;--ink:#efece4;--muted:#a3a9b3;--line:#34383f;--cinza:#6b737e}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-header{position:sticky;top:0;z-index:5;background:var(--top);color:#fff;padding:calc(env(safe-area-inset-top) + 12px) 16px 12px}
-.topo{display:flex;align-items:center;gap:10px}
-.topo h1{flex:1;margin:0;font-size:22px;font-weight:800}
-.topo button{border:0;background:rgba(255,255,255,.16);color:#fff;font-size:22px;width:46px;height:46px;border-radius:50%}
-.sub{font-size:13px;opacity:.85;margin-top:2px}
-main{padding:12px 12px 40px;max-width:760px;margin:0 auto}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
-.kpi .r{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center}
-.kpi .v{font-size:28px;font-weight:800;margin-top:2px;letter-spacing:-.5px}
-.kpi .d{font-size:13px;color:var(--muted)}
-section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
-section h2{margin:0 0 4px;font-size:19px;display:flex;align-items:center;gap:8px}
-section h2 i{font-size:24px;color:var(--azul2)}
-.cab{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
-.nota{font-size:13px;color:var(--muted);margin:6px 0 0}
-.frase{font-size:16px;font-weight:700;padding:10px 12px;border-radius:12px;margin:8px 0}
-.frase.quente{background:#fdeedd;color:#8a4405}.frase.frio{background:#e3effb;color:#0c447c}.frase.normal{background:#e8f4ea;color:#1f5f2c}
-@media (prefers-color-scheme:dark){.frase.quente{background:#3a2410;color:#ffc58a}.frase.frio{background:#10263d;color:#9cc9f3}.frase.normal{background:#13301a;color:#9fdcaa}}
-.cid{font-size:15px;font-weight:700;margin:12px 0 2px}
-.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted);margin-top:6px}
-.leg span{display:flex;align-items:center;gap:5px}.leg b{width:12px;height:12px;border-radius:3px;display:inline-block}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.mini{border:1px solid var(--line);border-radius:12px;padding:10px}
-.mini .n{font-size:14px;color:var(--muted)}.mini .v{font-size:24px;font-weight:800}.mini .q{font-size:12px;color:var(--muted)}
-.selo{font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+html,body{margin:0;background:var(--papel);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.barra{position:sticky;top:0;z-index:5;background:var(--azul);color:#fff;padding:calc(env(safe-area-inset-top) + 8px) 14px 8px;display:flex;align-items:center;gap:10px}
+.barra span{flex:1;font-size:14px;opacity:.9}
+.barra button{border:0;background:rgba(255,255,255,.16);color:#fff;font-size:22px;width:44px;height:44px;border-radius:50%}
+main{max-width:760px;margin:0 auto;padding:6px 14px 40px}
+.cabeca{text-align:center;border-bottom:4px double var(--ink);padding:14px 0 8px}
+.cabeca h1{font-family:var(--serif);font-size:38px;margin:0;letter-spacing:-.5px;font-weight:700}
+.cabeca .linha{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);border-top:1px solid var(--ink);margin-top:8px;padding-top:4px}
+.manchete{padding:14px 0;border-bottom:1px solid var(--line)}
+.chapeu{font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--vermelho);text-transform:uppercase}
+.manchete h2{font-family:var(--serif);font-size:30px;line-height:1.15;margin:4px 0 6px}
+.manchete .sub{font-size:16px;color:var(--muted)}
+.fonte{font-size:13px;color:var(--muted)}
+a{color:inherit}
+.secao{font-family:var(--serif);font-size:22px;font-weight:700;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:4px 0;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
+.secao i{font-size:22px;color:var(--azul2)}
+.col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:560px){.col{grid-template-columns:1fr}}
+.materia{border-bottom:1px solid var(--line);padding-bottom:12px}
+.materia h3{font-family:var(--serif);font-size:22px;margin:2px 0 6px;line-height:1.2;display:flex;align-items:center;gap:8px}
+.materia h3 i{color:var(--azul2)}
+.quadro{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0}
+.quadro .n{font-size:13px;color:var(--muted)}.quadro .v{font-size:24px;font-weight:800}.quadro .q{font-size:13px;color:var(--muted)}
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.est{font-size:17px;font-weight:800;padding:8px 10px;border-radius:10px;margin:8px 0;border:2px solid}
+.lista{list-style:none;padding:0;margin:6px 0 0}
+.lista li{padding:7px 0;border-top:1px dotted var(--line);font-family:var(--serif);font-size:16px}
+.lista li .fonte{font-family:inherit}
+.selo{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-family:-apple-system,Roboto,sans-serif;vertical-align:middle}
 .selo.c{color:#5fd07a;background:#123d1e;border:1px solid #2e8540}
 .selo.d{color:#e255c3;background:#3a1233;border:1px solid #b1349a}
 .selo.e{color:#f19a3e;background:#3a2410;border:1px dashed #f19a3e}
-.sem{color:#f19a3e;font-weight:700;font-size:14px}
-.hist{list-style:none;padding:0;margin:0}.hist li{padding:10px 0;border-top:1px solid var(--line)}
-.hist li:first-child{border-top:0}.hist .t{font-weight:700}.hist .q{font-size:12px;color:var(--muted)}
-.vazio{color:var(--muted);font-size:15px}
-svg text{font-family:inherit}
+.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted);margin-top:4px}
+.leg span{display:flex;align-items:center;gap:5px}.leg b{width:12px;height:12px;border-radius:3px;display:inline-block}
+.nota{font-size:13px;color:var(--muted);margin:6px 0 0}
+.erro{background:#fdeedd;color:#8a4405;padding:10px 12px;border-radius:10px;font-size:14px;margin-top:10px}
+.sem{color:#e0791a;font-weight:700}
+.hist{list-style:none;padding:0;margin:0}.hist li{padding:8px 0;border-top:1px solid var(--line)}
 #modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;z-index:9}
 #modal[hidden]{display:none}
 #modal .caixa{background:var(--card);width:100%;border-radius:18px 18px 0 0;padding:18px 18px calc(env(safe-area-inset-bottom) + 18px)}
 .grande{width:100%;border:0;background:var(--azul);color:#fff;font-size:18px;font-weight:700;padding:14px;border-radius:12px;margin-top:8px}
 #fechar{background:var(--line);color:var(--ink)}
 .ok{color:var(--verde);font-weight:700}
-.erro{background:#fdeedd;color:#8a4405;padding:10px 12px;border-radius:12px;font-size:14px;margin-bottom:12px}
 </style>
 </head>
 <body>
-<header>
-  <div class="topo"><h1>Radar Granpalatto</h1><button id="sino" aria-label="Ligar avisos"><i class="ti ti-bell"></i></button></div>
-  <div class="sub" id="atual">Carregando…</div>
-</header>
-<main id="tela"><p class="vazio">Carregando os dados…</p></main>
+<div class="barra"><span id="atual">Carregando…</span><button id="sino" aria-label="Ligar avisos"><i class="ti ti-bell"></i></button></div>
+<main id="tela"><p class="fonte">Carregando o jornal…</p></main>
 <div id="modal" hidden><div class="caixa"><div id="passos"></div><button class="grande" id="fechar">Fechar</button></div></div>
 <script>
 const $ = s => document.querySelector(s);
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const br = (v, c = 2) => Number(v).toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
+const sinal = (v, c = 1) => (v > 0 ? "+" : "") + br(v, c) + "%";
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const SELO = {
   c: '<span class="selo c">✔ Conferido</span>',
   d: '<span class="selo d"><i class="ti ti-arrows-split"></i> Derivado</span>',
   e: '<span class="selo e">? Estimado</span>'
 };
-const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const DIAS = ["domingo", "segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado"];
+const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+const COR = d => d === "sobe" ? css('--vermelho') : d === "cai" ? css('--verde') : css('--cinza');
+const TXT = {sobe: "🔺 Deve subir", cai: "🔻 Deve cair", estavel: "➖ Deve ficar estável"};
 
 function barras(valores, rotulos, cor, fmt) {
   const W = 340, H = 150, base = 120, n = valores.length, larg = W / n;
   const max = Math.max(...valores), min = Math.min(...valores) - 4;
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img">`;
   valores.forEach((v, i) => {
-    const h = Math.max(6, (v - min) / ((max - min) || 1) * 86);
-    const x = i * larg + larg * .18, w = larg * .64, y = base - h;
-    s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${cor(v, i)}"/>`;
+    const h = Math.max(6, (v - min) / ((max - min) || 1) * 86), x = i * larg + larg * .18, w = larg * .64, y = base - h;
+    s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${cor(v)}"/>`;
     s += `<text x="${x + w / 2}" y="${y - 6}" text-anchor="middle" font-size="14" font-weight="700" fill="${css('--ink')}">${fmt(v)}</text>`;
     s += `<text x="${x + w / 2}" y="${base + 18}" text-anchor="middle" font-size="12" fill="${css('--muted')}">${esc(rotulos[i])}</text>`;
   });
@@ -98,124 +101,125 @@ function linha(valores, rotulos, cor, fmt) {
   const W = 340, H = 140, t = 22, b = 108, n = valores.length;
   const max = Math.max(...valores), min = Math.min(...valores), y = v => b - (v - min) / ((max - min) || 1) * (b - t);
   const x = i => 14 + i * (W - 28) / Math.max(1, n - 1);
-  const pts = valores.map((v, i) => `${x(i)},${y(v)}`).join(" ");
-  const iMax = valores.indexOf(max), iMin = valores.indexOf(min);
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img"><polyline points="${pts}" fill="none" stroke="${cor}" stroke-width="3" stroke-linejoin="round"/>`;
-  for (const [i, c] of [[iMax, css('--vermelho')], [iMin, css('--verde')], [n - 1, cor]]) {
-    s += `<circle cx="${x(i)}" cy="${y(valores[i])}" r="5" fill="${c}"/>`;
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img"><polyline points="${valores.map((v, i) => `${x(i)},${y(v)}`).join(" ")}" fill="none" stroke="${cor}" stroke-width="3" stroke-linejoin="round"/>`;
+  for (const [i, c] of [[valores.indexOf(max), css('--vermelho')], [valores.indexOf(min), css('--verde')], [n - 1, cor]]) {
     const anc = i > n * .8 ? "end" : i < n * .2 ? "start" : "middle";
-    s += `<text x="${x(i)}" y="${y(valores[i]) - 9}" text-anchor="${anc}" font-size="13" font-weight="700" fill="${css('--ink')}">${fmt(valores[i])}</text>`;
+    s += `<circle cx="${x(i)}" cy="${y(valores[i])}" r="5" fill="${c}"/><text x="${x(i)}" y="${y(valores[i]) - 9}" text-anchor="${anc}" font-size="13" font-weight="700" fill="${css('--ink')}">${fmt(valores[i])}</text>`;
   }
   if (rotulos) s += `<text x="14" y="${H - 6}" font-size="12" fill="${css('--muted')}">${esc(rotulos[0])}</text><text x="${W - 14}" y="${H - 6}" text-anchor="end" font-size="12" fill="${css('--muted')}">${esc(rotulos[n - 1])}</text>`;
   return s + "</svg>";
 }
+const legLinha = (cor, nome) => `<div class="leg"><span><b style="background:${cor}"></b>${nome}</span><span><b style="background:${css('--vermelho')}"></b>Maior</span><span><b style="background:${css('--verde')}"></b>Menor</span></div>`;
 
 function previsao(itens) {
   const W = 340, lin = 52, H = itens.length * lin + 6, meio = 170, max = Math.max(...itens.map(x => Math.abs(x.prev.pct)), 5);
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img"><line x1="${meio}" x2="${meio}" y1="0" y2="${H}" stroke="${css('--line')}"/>`;
   itens.forEach((x, k) => {
-    const p = x.prev.pct, w = Math.abs(p) / max * 100, y = k * lin + 10;
-    const cor = x.prev.direcao === "sobe" ? css('--vermelho') : x.prev.direcao === "cai" ? css('--verde') : css('--cinza');
-    const x0 = p >= 0 ? meio : meio - w;
+    const p = x.prev.pct, w = Math.abs(p) / max * 100, y = k * lin + 10, x0 = p >= 0 ? meio : meio - w;
     s += `<text x="4" y="${y + 6}" font-size="14" font-weight="700" fill="${css('--ink')}">${esc(x.nome)}</text>`;
-    s += `<rect x="${x0}" y="${y + 14}" width="${Math.max(w, 3)}" height="22" rx="4" fill="${cor}"/>`;
-    const tx = p >= 0 ? meio + w + 6 : meio - w - 6;
-    s += `<text x="${tx}" y="${y + 30}" text-anchor="${p >= 0 ? "start" : "end"}" font-size="14" font-weight="700" fill="${css('--ink')}">${p > 0 ? "+" : ""}${br(p, 1)}%</text>`;
+    s += `<rect x="${x0}" y="${y + 14}" width="${Math.max(w, 3)}" height="20" rx="3" fill="${COR(x.prev.direcao)}"/>`;
+    s += `<text x="${p >= 0 ? meio + w + 6 : meio - w - 6}" y="${y + 30}" text-anchor="${p >= 0 ? "start" : "end"}" font-size="14" font-weight="700" fill="${css('--ink')}">${sinal(p)}</text>`;
   });
   return s + "</svg>";
 }
+const legPrev = () => `<div class="leg"><span><b style="background:${css('--vermelho')}"></b>Sobe (custo maior)</span><span><b style="background:${css('--cinza')}"></b>Estável (±3%)</span><span><b style="background:${css('--verde')}"></b>Cai (custo menor)</span></div>`;
 
-const legLinha = (cor, nome) => `<div class="leg"><span><b style="background:${cor}"></b>${nome}</span><span><b style="background:${css('--vermelho')}"></b>Maior</span><span><b style="background:${css('--verde')}"></b>Menor</span></div>`;
+function noticiasHtml(lista) {
+  if (!lista || !lista.length) return `<p class="fonte">Sem manchetes nesta rodada.</p>`;
+  return `<ul class="lista">${lista.map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.titulo)}</a><div class="fonte">${esc(n.fonte)} · ${esc(n.quando)}</div></li>`).join("")}</ul>`;
+}
+
+function escolherManchete(ins) {
+  const com = ins.filter(x => x.noticias && x.noticias.length);
+  if (!com.length) return null;
+  const peso = x => (x.prev && x.prev.direcao === "sobe" ? 100 : 0) + Math.abs((x.int && x.int.var30) || 0);
+  return com.sort((a, b) => peso(b) - peso(a))[0];
+}
+
+function materia(x) {
+  const n = x.nac || {}, i = x.int, p = x.prev;
+  let h = `<article class="materia"><h3><i class="ti ${esc(x.icone)}"></i>${esc(x.nome)}</h3>`;
+  if (p) h += `<div class="est" style="border-color:${COR(p.direcao)}">${TXT[p.direcao]} ${sinal(p.pct)}${p.venc ? " até " + esc(p.venc) : ""} ${SELO.e}
+    <div class="fonte" style="font-weight:400;margin-top:3px">${esc(p.metodo)}${p.curva != null ? ` · bolsa ${sinal(p.curva)}` : ""}${p.dolar != null ? ` · dólar ${sinal(p.dolar)}` : ""}</div></div>`;
+  h += `<div class="dois">`;
+  h += n.ok ? `<div class="quadro"><div class="n">🇧🇷 Brasil</div><div class="v">R$ ${br(n.valor, n.valor < 10 ? 4 : 2)}</div><div class="q">${esc(n.unidade)} · ${esc(n.data)}</div><div class="q">${SELO.c} ${esc(n.fonte)}</div></div>`
+    : n.semfonte ? `<div class="quadro"><div class="n">🇧🇷 Brasil</div><div class="q">Sem fonte oficial: o CEPEA não acompanha cacau.</div>${x.paridade ? `<div class="v">R$ ${br(x.paridade)}/kg</div><div class="q">paridade da bolsa ${SELO.d}</div>` : ""}</div>`
+    : `<div class="quadro"><div class="n">🇧🇷 Brasil</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(n.fonte)} não respondeu</div></div>`;
+  if (i) h += i.ok ? `<div class="quadro"><div class="n">🌎 Bolsa</div><div class="v">${br(i.valor, i.valor > 1000 ? 0 : 2)}</div><div class="q">${esc(i.unidade)} · ${esc(i.data)}</div><div class="q">${SELO.c} ${esc(i.fonte)}</div>
+      <div class="q">${i.var1 != null ? `Dia: ${sinal(i.var1)} · ` : ""}${i.var30 != null ? `30 dias: ${sinal(i.var30)}` : ""} ${SELO.d}</div></div>`
+    : `<div class="quadro"><div class="n">🌎 Bolsa</div><div class="sem">🟠 Sem leitura</div></div>`;
+  else h += `<div class="quadro"><div class="n">🌎 Bolsa</div><div class="q">O leite não tem bolsa internacional de referência.</div></div>`;
+  h += `</div>`;
+  if (x.paridade && !n.semfonte) h += `<div class="fonte">Bolsa convertida em reais: <b>R$ ${br(x.paridade)}/kg</b> ${SELO.d}</div>`;
+  if (i && i.ok && i.serie.length > 5) h += linha(i.serie, i.datas, css('--azul2'), v => br(v, v > 1000 ? 0 : 1)) + legLinha(css('--azul2'), "Bolsa, 3 meses");
+  h += `<div class="fonte" style="margin-top:8px;font-weight:700">📰 Notícias da semana</div>` + noticiasHtml(x.noticias);
+  return h + `</article>`;
+}
 
 function montar(d) {
-  $("#atual").textContent = `Atualizado em ${d.atualizado} · roda sozinho de hora em hora`;
-  const g = d.gatilhos || {};
-  let h = "";
+  const hoje = new Date();
+  $("#atual").textContent = `Atualizado em ${d.atualizado}`;
+  const g = d.gatilhos || {}, ins = (d.insumos || []).filter(x => x.id), m = d.macro, c = d.clima, t = d.tesouro;
+  let h = `<header class="cabeca"><h1>O Radar</h1><div class="fonte">Granpalatto · insumos, tempo e economia</div>
+    <div class="linha"><span>${DIAS[hoje.getDay()]}, ${hoje.getDate()} de ${MESES[hoje.getMonth()]} de ${hoje.getFullYear()}</span><span>Edição de hora em hora</span></div></header>`;
   if (d.falhas && d.falhas.length) h += `<div class="erro">⚠ Nesta rodada não deu para ler: ${esc(d.falhas.join(", "))}. Mostrando a última leitura boa.</div>`;
-  const m = d.macro, c = d.clima;
-  h += `<div class="kpis">
-    <div class="kpi"><div class="r"><i class="ti ti-temperature"></i>Semana</div><div class="v">${c ? {quente: "Quente", frio: "Fria", normal: "Normal"}[c.status] : "—"}</div><div class="d">Bebedouro e Ribeirão</div></div>
-    <div class="kpi"><div class="r"><i class="ti ti-building-bank"></i>Selic</div><div class="v">${m ? br(m.selic.valor) + "%" : "—"}</div><div class="d">ao ano</div></div>
-    <div class="kpi"><div class="r"><i class="ti ti-currency-dollar"></i>Dólar</div><div class="v">${m ? "R$ " + br(m.dolar.valor) : "—"}</div><div class="d">${m ? "PTAX " + esc(m.dolar.data) : ""}</div></div>
-    <div class="kpi"><div class="r"><i class="ti ti-chart-line"></i>IPCA 12 meses</div><div class="v">${m ? br(m.ipca12m.valor) + "%" : "—"}</div><div class="d">${m ? "até " + esc(m.ipca12m.mes) : ""}</div></div>
-  </div>`;
+
+  const top = escolherManchete(ins);
+  if (top) {
+    const n0 = top.noticias[0], p = top.prev;
+    h += `<section class="manchete"><div class="chapeu">${esc(top.nome)}${p ? " · " + TXT[p.direcao].replace(/^\S+ /, "") : ""}</div>
+      <h2><a href="${esc(n0.link)}" target="_blank" rel="noopener" style="text-decoration:none">${esc(n0.titulo)}</a></h2>
+      <div class="sub">${top.int && top.int.ok ? `Na bolsa: ${br(top.int.valor, top.int.valor > 1000 ? 0 : 2)} ${esc(top.int.unidade)}, ${sinal(top.int.var30 || 0)} em 30 dias.` : ""} ${p ? `Estimativa do custo em 12 meses: ${sinal(p.pct)}.` : ""}</div>
+      <div class="fonte" style="margin-top:4px">${esc(n0.fonte)} · ${esc(n0.quando)}</div></section>`;
+  }
+
+  if (ins.length) {
+    const comPrev = ins.filter(x => x.prev);
+    h += `<div class="secao"><i class="ti ti-ice-cream"></i>Insumos do sorvete</div>`;
+    if (comPrev.length) h += `<div class="quadro"><div class="n">Para onde vai o custo em reais nos próximos 12 meses ${SELO.e}</div>${previsao(comPrev)}${legPrev()}</div>`;
+    h += `<div class="col">${ins.map(materia).join("")}</div>
+      <p class="nota">Estimativa: contrato futuro de cerca de 12 meses na bolsa, corrigido pelo dólar esperado no Focus. É expectativa do mercado, não certeza. O sininho avisa quando o preço no Brasil anda ${br(g.insumo, 1)}% ou mais, ou quando a estimativa muda de direção.</p>`;
+  }
 
   if (c) {
-    h += `<section><h2><i class="ti ti-sun-high"></i>Clima × vendas</h2><div class="cab">${SELO.e}<span class="nota">Previsão de 7 dias (Open-Meteo)</span></div>
-      <div class="frase ${c.status}">${esc(c.frase)}</div>`;
-    for (const cid of c.cidades) {
-      h += `<div class="cid">${esc(cid.nome)} · máxima do dia (°C)</div>` + barras(cid.dias.map(x => x.max), cid.dias.map(x => x.dia),
-        v => v >= g.quente ? css('--laranja') : v <= g.frio ? css('--azul2') : css('--cinza'), v => v + "°");
-    }
-    h += `<div class="leg"><span><b style="background:${css('--laranja')}"></b>Quente (${g.quente}° ou mais)</span><span><b style="background:${css('--cinza')}"></b>Normal</span><span><b style="background:${css('--azul2')}"></b>Fria (até ${g.frio}°)</span></div>
-      <p class="nota">Aviso quando a semana vira quente ou fria (${g.dias} dias ou mais).</p></section>`;
+    h += `<div class="secao"><i class="ti ti-sun-high"></i>Tempo e vendas</div><div class="quadro"><div class="est" style="border-color:${c.status === "quente" ? css('--laranja') : c.status === "frio" ? css('--azul2') : css('--verde')}">${esc(c.frase)} ${SELO.e}</div>`;
+    for (const cid of c.cidades) h += `<div class="fonte" style="font-weight:700;margin-top:8px">${esc(cid.nome)} · máxima do dia (°C)</div>` +
+      barras(cid.dias.map(x => x.max), cid.dias.map(x => x.dia), v => v >= g.quente ? css('--laranja') : v <= g.frio ? css('--azul2') : css('--cinza'), v => v + "°");
+    h += `<div class="leg"><span><b style="background:${css('--laranja')}"></b>Quente (${g.quente}° ou mais)</span><span><b style="background:${css('--cinza')}"></b>Normal</span><span><b style="background:${css('--azul2')}"></b>Fria (até ${g.frio}°)</span></div><p class="nota">Previsão de 7 dias (Open-Meteo).</p></div>`;
   }
 
   if (m) {
-    h += `<section><h2><i class="ti ti-chart-arrows-vertical"></i>Macro Brasil</h2><div class="cab">${SELO.c}<span class="nota">Banco Central (SGS)</span></div>
-      <div class="grid2">
-        <div class="mini"><div class="n">Selic meta</div><div class="v">${br(m.selic.valor)}%</div><div class="q">desde ${esc(m.selic.desde)}</div></div>
-        <div class="mini"><div class="n">IPCA 12 meses</div><div class="v">${br(m.ipca12m.valor)}%</div><div class="q">até ${esc(m.ipca12m.mes)}</div></div>
-        <div class="mini"><div class="n">Focus IPCA ${m.focus.ano}</div><div class="v">${br(m.focus.ipca)}%</div><div class="q">${SELO.e} ${esc(m.focus.data)}</div></div>
-        <div class="mini"><div class="n">Focus Selic ${m.focus.ano}</div><div class="v">${br(m.focus.selic)}%</div><div class="q">${SELO.e} ${esc(m.focus.data)}</div></div>
-      </div>
-      <div class="cid">Dólar PTAX venda · últimos ${m.dolar.serie.length} dias úteis (R$)</div>
-      ${linha(m.dolar.serie, m.dolar.datas, css('--azul2'), v => br(v, 3))}${legLinha(css('--azul2'), "Dólar")}
-      <p class="nota">Aviso quando a Selic, o IPCA ou o Focus mudam, e quando o dólar anda ${br(g.dolar, 1)}% ou mais.</p></section>`;
+    h += `<div class="secao"><i class="ti ti-building-bank"></i>Economia</div><div class="quadro"><div class="fonte">${SELO.c} Banco Central</div><div class="dois" style="margin-top:6px">
+      <div><div class="n">Selic</div><div class="v">${br(m.selic.valor)}%</div><div class="q">desde ${esc(m.selic.desde)}</div></div>
+      <div><div class="n">IPCA 12 meses</div><div class="v">${br(m.ipca12m.valor)}%</div><div class="q">até ${esc(m.ipca12m.mes)}</div></div>
+      <div><div class="n">Dólar PTAX</div><div class="v">R$ ${br(m.dolar.valor, 4)}</div><div class="q">${esc(m.dolar.data)}</div></div>
+      <div><div class="n">Focus ${m.focus.ano}</div><div class="v">${br(m.focus.ipca)}%</div><div class="q">IPCA · dólar R$ ${m.focus.cambio ? br(m.focus.cambio) : "—"} ${SELO.e}</div></div></div>
+      <div class="fonte" style="font-weight:700;margin-top:8px">Dólar · últimos ${m.dolar.serie.length} dias úteis (R$)</div>${linha(m.dolar.serie, m.dolar.datas, css('--azul2'), v => br(v, 3))}${legLinha(css('--azul2'), "Dólar")}</div>`;
   }
 
-  const t = d.tesouro;
   if (t) {
-    h += `<section><h2><i class="ti ti-pig-money"></i>Investimentos</h2><div class="cab">${SELO.c}<span class="nota">Tesouro Direto, taxa de compra de ${esc(t.data)}</span></div>`;
+    h += `<div class="secao"><i class="ti ti-pig-money"></i>Investimentos</div><div class="quadro"><div class="fonte">${SELO.c} Tesouro Direto, taxa de compra de ${esc(t.data)}</div>`;
     for (const x of t.titulos) {
-      h += `<div class="cid">Tesouro ${esc(x.id)}: ${br(x.taxa)}% ${x.id.startsWith("IPCA") ? "+ IPCA" : x.id.startsWith("Selic") ? "+ Selic" : "ao ano"}</div>`;
+      h += `<div class="fonte" style="font-weight:700;margin-top:8px">Tesouro ${esc(x.id)}: ${br(x.taxa)}% ${x.id.startsWith("IPCA") ? "+ IPCA" : x.id.startsWith("Selic") ? "+ Selic" : "ao ano"}</div>`;
       if (x.serie.length > 2) h += linha(x.serie, null, css('--azul'), v => br(v) + "%");
     }
-    h += `${legLinha(css('--azul'), "Taxa")}<p class="nota">Aviso quando a taxa anda ${br(g.tesouro)} ponto ou mais. Os seus valores de gatilho ainda vão ser definidos.</p></section>`;
+    h += `${legLinha(css('--azul'), "Taxa")}<p class="nota">Aviso quando a taxa anda ${br(g.tesouro)} ponto ou mais.</p></div>`;
   }
 
-  if (d.insumos && d.insumos.length && d.insumos[0].id) {
-    const DIR = {sobe: ["🔺 Deve subir", "var(--vermelho)"], cai: ["🔻 Deve cair", "var(--verde)"], estavel: ["➖ Estável", "var(--cinza)"]};
-    const comPrev = d.insumos.filter(x => x.prev);
-    h += `<section><h2><i class="ti ti-ice-cream"></i>Insumos do sorvete</h2>`;
-    if (comPrev.length) {
-      h += `<div class="cab">${SELO.e}<span class="nota">Estimativa de subida ou queda do custo em reais</span></div>` + previsao(comPrev) +
-        `<div class="leg"><span><b style="background:${css('--vermelho')}"></b>Sobe (custo maior)</span><span><b style="background:${css('--cinza')}"></b>Estável (±3%)</span><span><b style="background:${css('--verde')}"></b>Cai (custo menor)</span></div>`;
-    }
-    for (const x of d.insumos) {
-      const n = x.nac || {}, i = x.int, p = x.prev;
-      h += `<div class="mini" style="margin-top:12px"><div style="display:flex;align-items:center;gap:8px;font-size:18px;font-weight:800"><i class="ti ${esc(x.icone)}" style="color:var(--azul2);font-size:24px"></i>${esc(x.nome)}</div>`;
-      if (p) h += `<div class="frase" style="background:transparent;border:2px solid ${DIR[p.direcao][1]};color:var(--ink)">${DIR[p.direcao][0]} ${p.pct > 0 ? "+" : ""}${br(p.pct, 1)}% ${p.venc ? "até " + esc(p.venc) : ""} ${SELO.e}<div class="q" style="font-weight:400">${esc(p.metodo)}${p.curva != null ? ` · bolsa ${p.curva > 0 ? "+" : ""}${br(p.curva, 1)}%` : ""}${p.dolar != null ? ` · dólar ${p.dolar > 0 ? "+" : ""}${br(p.dolar, 1)}%` : ""}</div></div>`;
-      h += `<div class="grid2">`;
-      h += n.ok ? `<div><div class="n">🇧🇷 Brasil</div><div class="v">R$ ${br(n.valor, n.valor < 10 ? 4 : 2)}</div><div class="q">${esc(n.unidade)} · ${esc(n.data)}</div><div class="q">${SELO.c} ${esc(n.fonte)}</div></div>`
-        : n.semfonte ? `<div><div class="n">🇧🇷 Brasil</div><div class="q">Sem fonte oficial: o CEPEA não acompanha cacau. Use a paridade em reais abaixo.</div></div>`
-        : `<div><div class="n">🇧🇷 Brasil</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(n.fonte)} não respondeu</div></div>`;
-      if (i) h += i.ok ? `<div><div class="n">🌎 Exterior</div><div class="v">${br(i.valor, i.valor > 1000 ? 0 : 2)}</div><div class="q">${esc(i.unidade)} · ${esc(i.data)}</div><div class="q">${SELO.c} ${esc(i.fonte)}</div>${i.var30 != null ? `<div class="q">30 dias: ${i.var30 > 0 ? "+" : ""}${br(i.var30, 1)}% ${SELO.d}</div>` : ""}</div>`
-        : `<div><div class="n">🌎 Exterior</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(i.fonte)}</div></div>`;
-      else h += `<div><div class="n">🌎 Exterior</div><div class="q">Leite não tem bolsa internacional que sirva de referência</div></div>`;
-      h += `</div>`;
-      if (x.paridade) h += `<div class="q" style="margin-top:6px">Paridade do exterior em reais: <b>R$ ${br(x.paridade)}/kg</b> ${SELO.d}</div>`;
-      if (i && i.ok && i.serie.length > 5) h += linha(i.serie, i.datas, css('--azul2'), v => br(v, v > 1000 ? 0 : 1)) + legLinha(css('--azul2'), "Bolsa, últimos 3 meses");
-      h += `</div>`;
-    }
-    h += `<p class="nota">Estimativa: o que o contrato futuro de 12 meses já paga na bolsa, corrigido pelo dólar que o mercado espera no Focus. É uma expectativa do mercado, não uma certeza. Aviso quando o preço no Brasil anda ${br(g.insumo, 1)}% ou mais, ou quando a estimativa muda de direção.</p></section>`;
-  }
+  h += `<div class="secao"><i class="ti ti-radar-2"></i>Concorrentes</div>`;
+  h += (d.concorrentes && d.concorrentes.length) ? d.concorrentes.map(x => `<div class="quadro"><b>${esc(x.nome)}</b>: ${x.ok ? (x.novidades.length ? esc(x.novidades.join(" · ")) : "sem novidade") : '<span class="sem">🟠 Sem leitura</span>'}</div>`).join("")
+    : `<p class="fonte">Aguardando a lista de concorrentes para acompanhar.</p>`;
 
-  h += `<section><h2><i class="ti ti-radar-2"></i>Concorrentes</h2>`;
-  h += (d.concorrentes && d.concorrentes.length) ? d.concorrentes.map(x => `<div class="mini" style="margin-top:8px"><div class="n">${esc(x.nome)}</div><div>${x.ok ? (x.novidades.length ? esc(x.novidades.join(" · ")) : "Sem novidade") : '<span class="sem">🟠 Sem leitura</span>'}</div></div>`).join("")
-    : `<p class="vazio">Aguardando a lista de concorrentes para acompanhar.</p>`;
-  h += `</section>`;
-
-  h += `<section><h2><i class="ti ti-bell-ringing"></i>Últimos avisos</h2>`;
-  h += d.historico && d.historico.length ? `<ul class="hist">${d.historico.map(a => `<li><div class="t">${esc(a.titulo)}</div><div>${esc(a.texto)}</div><div class="q">${esc(a.quando)}</div></li>`).join("")}</ul>`
-    : `<p class="vazio">Nenhum aviso ainda. O primeiro aparece quando algo mudar.</p>`;
-  h += `<p class="nota">Celulares com o sininho ligado: ${d.inscritos || 0}</p></section>`;
+  h += `<div class="secao"><i class="ti ti-bell-ringing"></i>Últimos avisos</div>`;
+  h += d.historico && d.historico.length ? `<ul class="hist">${d.historico.map(a => `<li><b>${esc(a.titulo)}</b><div>${esc(a.texto)}</div><div class="fonte">${esc(a.quando)}</div></li>`).join("")}</ul>`
+    : `<p class="fonte">Nenhum aviso ainda. O primeiro aparece quando algo mudar.</p>`;
+  h += `<p class="nota">Celulares com o sininho ligado: ${d.inscritos || 0}. Manchetes do Google Notícias; abra o link para ler na fonte.</p>`;
   $("#tela").innerHTML = h;
 }
 
 async function carregar() {
   try { montar(await (await fetch("dados.json?t=" + Date.now(), {cache: "no-store"})).json()); }
-  catch (e) { $("#tela").innerHTML = `<p class="vazio">Não deu para carregar os dados. Puxe a tela para tentar de novo.</p>`; }
+  catch (e) { $("#tela").innerHTML = `<p class="fonte">Não deu para carregar os dados. Puxe a tela para tentar de novo.</p>`; console.error(e); }
 }
 
 const B64 = s => { s = s.replace(/-/g, "+").replace(/_/g, "/"); const r = atob(s + "===".slice((s.length + 3) % 4)); return Uint8Array.from(r, c => c.charCodeAt(0)); };
