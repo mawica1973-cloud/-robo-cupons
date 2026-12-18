@@ -77,9 +77,11 @@ def ler_canal(canal):
 
 def chave_oferta(p):
     """Mesma oferta repostada por canais diferentes = mesma chave."""
-    primeira = p["texto"].split("\n")[0].lower()
-    primeira = re.sub(r"[^a-z0-9à-ú ]", "", primeira)[:60]
-    return f"{p['loja']}|{primeira}|{p['cupom']}"
+    for linha in p["texto"].split("\n"):
+        limpa = re.sub(r"[^a-z0-9à-ú ]", "", linha.lower()).strip()
+        if len(re.sub(r"[^a-zà-ú]", "", limpa)) >= 8:
+            return f"{p['loja']}|{limpa[:60]}|{p['cupom']}"
+    return f"{p['loja']}|{p['link']}"  # sem texto útil: usa o link
 
 
 def enviar(texto):
