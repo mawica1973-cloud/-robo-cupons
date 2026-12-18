@@ -162,15 +162,24 @@ def leite():
 
 
 def cacau():
-    """Preço internacional do cacau (FMI, mensal), via FRED: série PCOCOUSDM em US$/tonelada."""
-    txt = get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOCOUSDM").text
+    """Cacau na bolsa de Nova York (ICE, contrato futuro, US$/tonelada) pelo Yahoo Finance;
+    se falhar, preço médio mensal do FMI via FRED."""
+    try:
+        r = get("https://query1.finance.yahoo.com/v8/finance/chart/CC=F?range=1mo&interval=1d").json()
+        res = r["chart"]["result"][0]
+        pares = [(t, c) for t, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]) if c]
+        t, c = pares[-1]
+        dia = datetime.fromtimestamp(t, BR).strftime("%d/%m/%Y")
+        return {"nome": "Cacau (bolsa de Nova York)", "valor": c, "data": dia, "unidade": "US$/tonelada, contrato futuro",
+                "fonte": "ICE via Yahoo Finance", "serie": [x for _, x in pares][-22:], "ok": True, "casas": 0, "moeda": "US$"}
+    except Exception as e:
+        log("Cacau no Yahoo falhou, tentando FRED —", str(e)[:120])
+    txt = requests.get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOCOUSDM", headers=UA, timeout=90).text
     linhas = [l.split(",") for l in txt.strip().splitlines()[1:] if l.split(",")[1] not in ("", ".")]
-    if not linhas:
-        raise ValueError("série vazia")
     d, v = linhas[-1]
-    mes = datetime.strptime(d, "%Y-%m-%d").strftime("%m/%Y")
-    return {"nome": "Cacau (mercado internacional)", "valor": float(v), "data": mes, "unidade": "US$/tonelada, média do mês",
-            "fonte": "FMI via FRED", "serie": [float(x) for _, x in linhas[-12:]], "ok": True, "casas": 0, "moeda": "US$"}
+    return {"nome": "Cacau (mercado internacional)", "valor": float(v), "data": datetime.strptime(d, "%Y-%m-%d").strftime("%m/%Y"),
+            "unidade": "US$/tonelada, média do mês", "fonte": "FMI via FRED",
+            "serie": [float(x) for _, x in linhas[-12:]], "ok": True, "casas": 0, "moeda": "US$"}
 
 
 def insumos():
@@ -182,7 +191,7 @@ def insumos():
     except Exception as e:
         log("Insumo Açúcar: sem leitura —", str(e)[:150])
         itens.append({"nome": "Açúcar cristal", "ok": False, "fonte": "CEPEA", "erro": "sem leitura"})
-    for nome, fonte, f in (("Leite ao produtor", "CEPEA", leite), ("Cacau (mercado internacional)", "FMI via FRED", cacau)):
+    for nome, fonte, f in (("Leite ao produtor", "CEPEA", leite), ("Cacau", "ICE / FMI", cacau)):
         try:
             itens.append(f())
         except Exception as e:
