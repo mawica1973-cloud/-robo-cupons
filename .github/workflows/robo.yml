@@ -1,7 +1,7 @@
 name: Robo de cupons
 on:
   schedule:
-    - cron: "7 * * * *"   # de hora em hora
+    - cron: "7,27,47 * * * *"   # a cada 20 min (o GitHub às vezes pula horários; o próximo cobre)
   workflow_dispatch:      # botão para rodar na hora
     inputs:
       teste:
@@ -30,5 +30,7 @@ jobs:
           git config user.name "robo-cupons"
           git config user.email "robo@users.noreply.github.com"
           git add estado.json docs/ofertas.json docs/aviso-chave.json
-          git diff --cached --quiet || git commit -m "estado"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "estado"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
