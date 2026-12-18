@@ -246,22 +246,46 @@ $("#sino").addEventListener("click", async () => {
   }
   passos(`<p>Toque abaixo para o app poder te avisar das ofertas e dos alertas de preço.</p><button class="grande" id="permitir">Permitir avisos</button>`);
   $("#permitir").onclick = async () => {
+    let etapa = "1 de 4 (permissão)";
     try {
       const perm = await Notification.requestPermission();
       if (perm !== "granted") { passos(`<p>Os avisos foram recusados. Libere em Ajustes → Notificações → Meus Cupons.</p>`); return; }
+      etapa = "2 de 4 (preparar o app)";
       const reg = await navigator.serviceWorker.register("sw.js");
       await navigator.serviceWorker.ready;
-      const { chave } = await (await fetch("aviso-chave.json?t=" + Date.now())).json();
+      etapa = "3 de 4 (inscrição na Apple)";
       let sub = await reg.pushManager.getSubscription();
-      if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: B64(chave) });
+      if (!sub) {
+        let chave = null;
+        for (let i = 0; i < 3 && !chave; i++) {
+          try { chave = (await (await fetch("aviso-chave.json?t=" + Date.now(), { cache: "no-store" })).json()).chave; }
+          catch (e) { await new Promise(r => setTimeout(r, 1500)); }
+        }
+        if (!chave) throw new Error("não consegui baixar a chave dos avisos");
+        sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: B64(chave) });
+      }
+      etapa = "4 de 4 (avisar o robô)";
       const msg = "AVISOS " + JSON.stringify(sub.toJSON());
-      const resp = await fetch("https://ntfy.sh/meuscupons-avisos-7f3a9c2e51d84b06", { method: "POST", body: msg });
-      if (!resp.ok) throw new Error("não consegui falar com o robô (" + resp.status + ")");
+      const caixa = "https://ntfy.sh/meuscupons-avisos-7f3a9c2e51d84b06";
+      let entregue = false;
+      // 1º jeito: envio normal
+      for (let i = 0; i < 2 && !entregue; i++) {
+        try { const r = await fetch(caixa, { method: "POST", body: msg }); entregue = r.ok; }
+        catch (e) { await new Promise(r => setTimeout(r, 1500)); }
+      }
+      // 2º jeito: envio simples, sem esperar resposta
+      if (!entregue) { try { await fetch(caixa, { method: "POST", body: msg, mode: "no-cors" }); entregue = true; } catch (e) {} }
+      // 3º jeito: envio em segundo plano do próprio iPhone
+      if (!entregue && navigator.sendBeacon) { try { entregue = navigator.sendBeacon(caixa, msg); } catch (e) {} }
+      if (!entregue) throw new Error("não consegui falar com o robô (internet bloqueou o ntfy.sh)");
       try { localStorage.setItem("avisosLigados", "1"); } catch (e) {}
       passos(`<p class="ok">✔ Avisos ligados neste celular.</p>
         <p>Pronto, não precisa fazer mais nada. Os avisos chegam <b>só por este app</b> (o Telegram foi desligado).</p>
-        <p>Em até 1 hora chega um aviso de confirmação: <b>✅ Avisos ligados</b>.</p>`);
-    } catch (e) { passos(`<p>Não deu para ligar os avisos: ${esc(e.message || e)}</p>`); }
+        <p>Em até 1 hora chega um aviso de confirmação: <b>✅ Avisos ligados</b>. Se não chegar, toque no 🔔 de novo.</p>`);
+    } catch (e) {
+      passos(`<p>Não deu para ligar os avisos na etapa <b>${esc(etapa)}</b>: ${esc(e.message || e)}</p>
+        <p>Tente assim: 1) troque Wi-Fi ↔ 4G; 2) desligue VPN ou bloqueador de anúncios; 3) toque no 🔔 de novo.</p>`);
+    }
   };
 });
 carregar();
