@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Radar Granpalatto</title>
-<meta name="theme-color" content="#0c447c">
+<meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Radar">
@@ -14,63 +14,53 @@
 <link rel="icon" href="icone-192.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <style>
-:root{--bg:#f1f3f6;--card:#fff;--ink:#14171c;--muted:#5f6673;--line:#e3e6eb;--azul:#0c447c;--azul2:#378add;
- --vermelho:#c93a3a;--amarelo:#d99a00;--verde:#2e8540;--cinza:#9aa1ab;--laranja:#e0791a;
- --tv:#fcebeb;--ta:#fdf3d7;--tg:#e8f4ea;--tc:#eef0f3}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#1a1e24;--ink:#eef1f5;--muted:#9aa3af;--line:#2a3038;--cinza:#6b737e;
- --tv:#3a1717;--ta:#3a2e0e;--tg:#13301a;--tc:#232830}}
+:root{--bg:#0f1216;--card:#1a1e24;--box:#232830;--ink:#eef1f5;--muted:#9aa3af;--line:#2a3038;
+ --sobe:#ff6b6b;--cai:#5fd07a;--neutro:#9aa3af;--preco:#49b2c2;--media:#e0b84c;--tend:#c7a2ff;--azul:#378add;--laranja:#e0791a}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-header{position:sticky;top:0;z-index:5;background:var(--azul);color:#fff;padding:calc(env(safe-area-inset-top) + 12px) 16px 12px}
+header{position:sticky;top:0;z-index:5;background:#000;padding:calc(env(safe-area-inset-top) + 12px) 16px 12px;border-bottom:1px solid var(--line)}
 .topo{display:flex;align-items:center;gap:10px}
 .topo h1{flex:1;margin:0;font-size:22px;font-weight:800}
-.topo button{border:0;background:rgba(255,255,255,.16);color:#fff;font-size:22px;width:46px;height:46px;border-radius:50%}
-.sub{font-size:13px;opacity:.85;margin-top:2px}
-main{padding:12px 12px 40px;max-width:760px;margin:0 auto}
-.dia{font-size:24px;font-weight:800;margin:6px 2px 2px}
-.contagem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:10px 0 6px}
-.cnt{border-radius:12px;padding:8px 4px;text-align:center;font-weight:800;font-size:22px}
-.cnt small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
-.c-v{background:var(--tv)}.c-a{background:var(--ta)}.c-g{background:var(--tg)}.c-c{background:var(--tc)}
-.dica{font-size:13px;color:var(--muted);margin:4px 2px 12px}
-details.item{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--cinza);border-radius:12px;margin-bottom:10px;overflow:hidden}
-details.item.v{border-left-color:var(--vermelho)}details.item.a{border-left-color:var(--amarelo)}details.item.g{border-left-color:var(--verde)}
-details.item summary{list-style:none;cursor:pointer;padding:12px 12px 12px 10px;display:flex;gap:10px;align-items:flex-start}
-details.item summary::-webkit-details-marker{display:none}
-.bola{font-size:22px;line-height:1.2}
-.txt{flex:1;min-width:0}
-.tit{font-size:18px;font-weight:800;line-height:1.25}
-.lin{font-size:14px;color:var(--muted);margin-top:3px}
-.manch{font-size:14px;margin-top:6px;padding-left:8px;border-left:3px solid var(--line)}
-.seta{font-size:20px;color:var(--muted);transition:transform .2s}
-details[open] .seta{transform:rotate(180deg)}
-.corpo{padding:0 12px 12px}
-.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}
-.k{border:1px solid var(--line);border-radius:10px;padding:8px}
-.k .n{font-size:13px;color:var(--muted)}.k .v{font-size:22px;font-weight:800}.k .q{font-size:12px;color:var(--muted)}
-.est{border:2px solid;border-radius:10px;padding:8px 10px;font-weight:800;margin-top:8px}
-.est .q{font-weight:400;font-size:12px;color:var(--muted);margin-top:2px}
-.selo{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;vertical-align:middle}
+.topo button{border:0;background:#232830;color:#fff;font-size:22px;width:46px;height:46px;border-radius:50%}
+.sub{font-size:13px;color:var(--muted);margin-top:2px}
+main{padding:10px 12px 40px;max-width:760px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.t{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.t b{font-size:19px;letter-spacing:.02em}
+.dia{font-weight:800;font-size:18px;white-space:nowrap}
+.p{font-size:32px;font-weight:800;margin-top:2px}
+.u{font-size:12px;color:var(--muted)}
+.trend{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:6px 10px;border-radius:999px;font-weight:800;font-size:15px;border:1px solid}
+.trend small{font-weight:500;color:var(--muted);font-size:12px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0 4px}
+.row div{background:var(--box);border-radius:10px;padding:7px 4px;text-align:center;font-size:12px;color:var(--muted)}
+.row b{display:block;font-size:17px}
+.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin-top:2px}
+.leg span{display:flex;align-items:center;gap:5px}
+.leg i{width:16px;height:0;border-top:3px solid;display:inline-block}
+.n{margin-top:8px}
+.n div{font-size:14px;padding:8px 0;border-top:1px solid var(--line)}
+.n a{color:var(--ink);text-decoration:none}
+.n i{font-style:normal;color:var(--muted);font-size:12px}
+.selo{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;display:inline-flex;align-items:center;gap:3px;white-space:nowrap;vertical-align:middle}
 .selo.c{color:#5fd07a;background:#123d1e;border:1px solid #2e8540}
 .selo.d{color:#e255c3;background:#3a1233;border:1px solid #b1349a}
 .selo.e{color:#f19a3e;background:#3a2410;border:1px dashed #f19a3e}
-.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted);margin-top:4px}
-.leg span{display:flex;align-items:center;gap:5px}.leg b{width:12px;height:12px;border-radius:3px;display:inline-block}
-.cid{font-size:14px;font-weight:700;margin:10px 0 0}
-.news{list-style:none;padding:0;margin:6px 0 0}
-.news li{padding:8px 0;border-top:1px solid var(--line)}
-.news a{color:var(--ink);font-weight:600}
-.news .q{font-size:12px;color:var(--muted)}
-h2.sec{font-size:18px;margin:22px 2px 8px;display:flex;align-items:center;gap:8px}
-h2.sec i{color:var(--azul2)}
-.nota{font-size:13px;color:var(--muted);margin:8px 2px 0}
-.erro{background:#fdeedd;color:#8a4405;padding:10px 12px;border-radius:12px;font-size:14px;margin-bottom:12px}
-#modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;z-index:9}
+.fonte{font-size:12px;color:var(--muted);margin-top:4px}
+h2.sec{font-size:13px;letter-spacing:.06em;color:var(--muted);margin:18px 4px 8px;font-weight:700}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mini div{background:var(--box);border-radius:10px;padding:8px}
+.mini b{display:block;font-size:20px}
+.mini span{font-size:12px;color:var(--muted)}
+.cid{font-size:13px;font-weight:700;margin-top:8px}
+.nota{font-size:12px;color:var(--muted);margin:10px 4px 0;line-height:1.5}
+.erro{background:#3a2410;color:#f19a3e;padding:10px 12px;border-radius:12px;font-size:14px;margin-bottom:12px}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;z-index:9}
 #modal[hidden]{display:none}
 #modal .caixa{background:var(--card);width:100%;border-radius:18px 18px 0 0;padding:18px 18px calc(env(safe-area-inset-bottom) + 18px)}
 .grande{width:100%;border:0;background:var(--azul);color:#fff;font-size:18px;font-weight:700;padding:14px;border-radius:12px;margin-top:8px}
-#fechar{background:var(--line);color:var(--ink)}
-.ok{color:var(--verde);font-weight:700}
+#fechar{background:var(--box);color:var(--ink)}
+.ok{color:var(--cai);font-weight:700}
 </style>
 </head>
 <body>
@@ -78,130 +68,119 @@ h2.sec i{color:var(--azul2)}
   <div class="topo"><h1>Radar Granpalatto</h1><button id="sino" aria-label="Ligar avisos"><i class="ti ti-bell"></i></button></div>
   <div class="sub" id="atual">Carregando…</div>
 </header>
-<main id="tela"><p class="dica">Carregando o semáforo…</p></main>
+<main id="tela"><p class="sub">Carregando…</p></main>
 <div id="modal" hidden><div class="caixa"><div id="passos"></div><button class="grande" id="fechar">Fechar</button></div></div>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const br = (v, c = 2) => Number(v).toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
-const sinal = (v, c = 1) => (v > 0 ? "+" : "") + br(v, c) + "%";
-const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const pct = (v, c = 1) => (v > 0 ? "+" : "") + br(v, c) + "%";
 const casas = v => v < 10 ? 4 : v >= 1000 ? 0 : 2;
+const corV = v => v > 0.05 ? "var(--sobe)" : v < -0.05 ? "var(--cai)" : "var(--neutro)";
+const seta = v => v > 0.05 ? "▲" : v < -0.05 ? "▼" : "■";
 const SELO = {c: '<span class="selo c">✔ Conferido</span>', d: '<span class="selo d"><i class="ti ti-arrows-split"></i> Derivado</span>', e: '<span class="selo e">? Estimado</span>'};
-const COR = {v: "🔴", a: "🟡", g: "🟢", c: "⚪"};
-const ORDEM = {v: 0, a: 1, g: 2, c: 3};
-const DIAS = ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"];
+const EMO = {soja: "🌱", acucar: "🍬", cacau: "🍫", leite: "🥛"};
 
-function linha(valores, rotulos, cor, fmt) {
-  const W = 340, H = 140, t = 22, b = 108, n = valores.length;
-  const max = Math.max(...valores), min = Math.min(...valores), y = v => b - (v - min) / ((max - min) || 1) * (b - t);
-  const x = i => 14 + i * (W - 28) / Math.max(1, n - 1);
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Gráfico de linha"><polyline points="${valores.map((v, i) => `${x(i)},${y(v)}`).join(" ")}" fill="none" stroke="${cor}" stroke-width="3" stroke-linejoin="round"/>`;
-  for (const [i, c] of [[valores.indexOf(max), css('--vermelho')], [valores.indexOf(min), css('--verde')], [n - 1, cor]]) {
-    const anc = i > n * .8 ? "end" : i < n * .2 ? "start" : "middle";
-    s += `<circle cx="${x(i)}" cy="${y(valores[i])}" r="5" fill="${c}"/><text x="${x(i)}" y="${y(valores[i]) - 9}" text-anchor="${anc}" font-size="13" font-weight="700" fill="${css('--ink')}">${fmt(valores[i])}</text>`;
+// Tendência: reta de mínimos quadrados nos últimos 22 pregões (cerca de 1 mês) e média de 20 pregões.
+function tendencia(serie) {
+  const n = Math.min(22, serie.length);
+  if (n < 5) return null;
+  const ys = serie.slice(-n), xm = (n - 1) / 2, ym = ys.reduce((a, b) => a + b, 0) / n;
+  let num = 0, den = 0;
+  ys.forEach((y, i) => { num += (i - xm) * (y - ym); den += (i - xm) ** 2; });
+  const a = num / den, b = ym - a * xm, fim = a * (n - 1) + b;
+  const mes = a * 21 / fim * 100;
+  const media = serie.map((_, i) => i >= 19 ? serie.slice(i - 19, i + 1).reduce((s, v) => s + v, 0) / 20 : null);
+  const tipo = mes > 2 ? "alta" : mes < -2 ? "baixa" : "lateral";
+  return {mes, tipo, a, b, n, media, acimaMedia: serie[serie.length - 1] > media[media.length - 1]};
+}
+
+function grafico(serie, datas, tnd, casasV) {
+  const W = 340, H = 130, top = 20, bot = 104, n = serie.length, extra = tnd ? 8 : 0;
+  const proj = tnd ? Array.from({length: extra}, (_, k) => tnd.a * (tnd.n - 1 + k + 1) + tnd.b) : [];
+  const todos = serie.concat(proj, tnd ? tnd.media.filter(v => v != null) : []);
+  const mx = Math.max(...todos), mn = Math.min(...todos);
+  const x = i => 8 + i * (W - 16) / (n - 1 + extra), y = v => bot - (v - mn) / ((mx - mn) || 1) * (bot - top);
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Preço na bolsa com média de 20 pregões e linha de tendência">`;
+  if (tnd) {
+    const m = tnd.media.map((v, i) => v == null ? null : `${x(i)},${y(v)}`).filter(Boolean).join(" ");
+    s += `<polyline points="${m}" fill="none" stroke="var(--media)" stroke-width="2" stroke-dasharray="5 4"/>`;
+    const i0 = n - tnd.n, i1 = n - 1 + extra;
+    s += `<line x1="${x(i0)}" y1="${y(tnd.b)}" x2="${x(i1)}" y2="${y(tnd.a * (tnd.n - 1 + extra) + tnd.b)}" stroke="var(--tend)" stroke-width="2.5" stroke-dasharray="2 4" stroke-linecap="round"/>`;
   }
-  if (rotulos) s += `<text x="14" y="${H - 6}" font-size="12" fill="${css('--muted')}">${esc(rotulos[0])}</text><text x="${W - 14}" y="${H - 6}" text-anchor="end" font-size="12" fill="${css('--muted')}">${esc(rotulos[n - 1])}</text>`;
+  s += `<polyline points="${serie.map((v, i) => `${x(i)},${y(v)}`).join(" ")}" fill="none" stroke="var(--preco)" stroke-width="2.5" stroke-linejoin="round"/>`;
+  s += `<circle cx="${x(n - 1)}" cy="${y(serie[n - 1])}" r="4.5" fill="var(--preco)"/>`;
+  s += `<text x="${x(n - 1) - 6}" y="${y(serie[n - 1]) - 9}" text-anchor="end" font-size="13" font-weight="700" fill="var(--ink)">${br(serie[n - 1], casasV)}</text>`;
+  if (datas) s += `<text x="8" y="${H - 4}" font-size="11" fill="var(--muted)">${esc(datas[0])}</text><text x="${x(n - 1)}" y="${H - 4}" text-anchor="middle" font-size="11" fill="var(--muted)">${esc(datas[n - 1])}</text>`;
   return s + "</svg>";
 }
-const legLinha = (cor, nome) => `<div class="leg"><span><b style="background:${cor}"></b>${nome}</span><span><b style="background:${css('--vermelho')}"></b>Maior</span><span><b style="background:${css('--verde')}"></b>Menor</span></div>`;
 
-function barras(valores, rotulos, cor, fmt) {
-  const W = 340, H = 150, base = 120, n = valores.length, larg = W / n, max = Math.max(...valores), min = Math.min(...valores) - 4;
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Gráfico de barras">`;
-  valores.forEach((v, i) => {
-    const h = Math.max(6, (v - min) / ((max - min) || 1) * 86), x = i * larg + larg * .18, w = larg * .64, y = base - h;
-    s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${cor(v)}"/><text x="${x + w / 2}" y="${y - 6}" text-anchor="middle" font-size="14" font-weight="700" fill="${css('--ink')}">${fmt(v)}</text><text x="${x + w / 2}" y="${base + 18}" text-anchor="middle" font-size="12" fill="${css('--muted')}">${esc(rotulos[i])}</text>`;
-  });
-  return s + `<line x1="0" x2="${W}" y1="${base}" y2="${base}" stroke="${css('--line')}"/></svg>`;
-}
-
-function noticias(lista) {
-  if (!lista || !lista.length) return `<p class="nota">Sem manchetes nesta rodada.</p>`;
-  return `<ul class="news">${lista.map(n => `<li>${/^https?:\/\//.test(n.link || "") ? `<a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>` : esc(n.titulo)}<div class="q">${esc(n.fonte)} · ${esc(n.quando)}</div></li>`).join("")}</ul>`;
-}
-
-function itemInsumo(x) {
-  const fem = x.id === "soja";
+function cartaoInsumo(x) {
   const n = x.nac || {}, i = x.int || {}, p = x.prev;
-  let cor = "c", tit, partes = [];
-  const subiuDia = i.ok && i.var1 != null && i.var1 >= 3, subiu30 = i.ok && i.var30 != null && i.var30 >= 5;
-  if (p && p.direcao === "sobe") { cor = "v"; tit = `${x.nome} deve ficar mais ${fem ? "cara" : "caro"} (${sinal(p.pct)})`; }
-  else if (subiuDia || subiu30) { cor = "a"; tit = `${x.nome} subiu na bolsa${subiuDia ? ` ${sinal(i.var1)} hoje` : ` ${sinal(i.var30)} em 30 dias`}`; }
-  else if (p && p.direcao === "cai") { cor = "g"; tit = `${x.nome} deve ficar mais ${fem ? "barata" : "barato"} (${sinal(p.pct)})`; }
-  else { tit = `${x.nome} sem mudança forte`; }
-  if (i.ok && i.var1 != null) partes.push(`bolsa ${sinal(i.var1)} no dia`);
-  if (i.ok && i.var30 != null) partes.push(`${sinal(i.var30)} em 30 dias`);
-  if (p) partes.push(`estimativa 12 meses ${sinal(p.pct)}`);
-  if (!i.ok && n.ok && n.serie && n.serie.length > 1) partes.push(`Brasil ${sinal((n.serie[n.serie.length - 1] - n.serie[n.serie.length - 2]) / n.serie[n.serie.length - 2] * 100)} no último mês`);
-  const peso = Math.abs((p && p.pct) || 0) + Math.abs(i.var1 || 0) * 2;
-  const m0 = x.noticias && x.noticias[0];
-  let corpo = `<div class="dois">`;
-  corpo += n.ok ? `<div class="k"><div class="n">🇧🇷 Brasil</div><div class="v">R$ ${br(n.valor, casas(n.valor))}</div><div class="q">${esc(n.unidade)} · ${esc(n.data)}</div><div class="q">${SELO.c} ${esc(n.fonte)}</div></div>`
-    : n.semfonte ? `<div class="k"><div class="n">🇧🇷 Brasil</div><div class="q">Sem preço oficial (o CEPEA não acompanha cacau).</div>${x.paridade ? `<div class="v">R$ ${br(x.paridade)}/kg</div><div class="q">bolsa em reais ${SELO.d}</div>` : ""}</div>`
-    : `<div class="k"><div class="n">🇧🇷 Brasil</div><div class="q">🟠 Sem leitura nesta rodada</div></div>`;
-  corpo += x.int ? (i.ok ? `<div class="k"><div class="n">🌎 Bolsa</div><div class="v">${br(i.valor, casas(i.valor))}</div><div class="q">${esc(i.unidade)} · ${esc(i.data)}</div><div class="q">${SELO.c} ${esc(i.fonte)}</div></div>` : `<div class="k"><div class="n">🌎 Bolsa</div><div class="q">🟠 Sem leitura</div></div>`)
-    : `<div class="k"><div class="n">🌎 Bolsa</div><div class="q">O leite não tem bolsa de referência.</div></div>`;
-  corpo += `</div>`;
-  if (p) corpo += `<div class="est" style="border-color:${p.direcao === "sobe" ? css('--vermelho') : p.direcao === "cai" ? css('--verde') : css('--cinza')}">Custo em 12 meses: ${sinal(p.pct)}${p.venc ? ` (até ${esc(p.venc)})` : ""} ${SELO.e}<div class="q">${esc(p.metodo)}${p.curva != null ? ` · bolsa ${sinal(p.curva)}` : ""}${p.dolar != null ? ` · dólar ${sinal(p.dolar)}` : ""}</div></div>`;
-  if (i.ok && i.serie && i.serie.length > 5) corpo += `<div class="cid">Bolsa, últimos 3 meses</div>` + linha(i.serie, i.datas, css('--azul2'), v => br(v, v >= 1000 ? 0 : 1)) + legLinha(css('--azul2'), "Preço na bolsa");
-  corpo += `<div class="cid">📰 Notícias da semana</div>` + noticias(x.noticias);
-  return {cor, peso, tit, lin: partes.join(" · "), manch: m0 ? `${m0.titulo} (${m0.fonte})` : "", corpo, icone: x.icone};
+  const preco = n.ok ? `R$ ${br(n.valor, casas(n.valor))}` : x.paridade ? `R$ ${br(x.paridade)}` : "—";
+  const unid = n.ok ? `${n.unidade} · ${n.data} · CEPEA` : x.paridade ? "por kg, bolsa convertida em reais" : "";
+  const chips = [];
+  if (i.ok && i.var1 != null) chips.push(["Hoje", i.var1, "d"]);
+  if (i.ok && i.var30 != null) chips.push(["30 dias", i.var30, "d"]);
+  let ultMes = null;
+  if (!i.ok && n.ok && n.serie && n.serie.length > 1) { ultMes = (n.serie[n.serie.length - 1] - n.serie[n.serie.length - 2]) / n.serie[n.serie.length - 2] * 100; chips.push(["Último mês", ultMes, "d"]); }
+  if (p) chips.push(["12 meses*", p.pct, "e"]);
+  const topo = chips[0] || ["", 0];
+  const serie = i.ok ? i.serie : null, tnd = serie ? tendencia(serie) : null;
+  let h = `<section class="card" id="${esc(x.id)}"><div class="t"><b>${EMO[x.id] || ""} ${esc(x.nome.toUpperCase())}</b><span class="dia" style="color:${corV(topo[1])}">${seta(topo[1])} ${pct(topo[1])}</span></div>`;
+  h += `<div class="p">${preco}</div><div class="u">${esc(unid)}${n.semfonte ? " · sem preço oficial no Brasil" : ""}</div>`;
+  if (tnd) {
+    const cor = tnd.tipo === "alta" ? "var(--sobe)" : tnd.tipo === "baixa" ? "var(--cai)" : "var(--neutro)";
+    const txt = tnd.tipo === "alta" ? "↗ Tendência de alta" : tnd.tipo === "baixa" ? "↘ Tendência de baixa" : "→ Tendência lateral";
+    h += `<div class="trend" style="color:${cor};border-color:${cor}">${txt} <small>${pct(tnd.mes)} por mês · preço ${tnd.acimaMedia ? "acima" : "abaixo"} da média</small> ${SELO.d}</div>`;
+  } else if (ultMes != null) {
+    const tipo = ultMes > 2 ? "alta" : ultMes < -2 ? "baixa" : "lateral", cor = tipo === "alta" ? "var(--sobe)" : tipo === "baixa" ? "var(--cai)" : "var(--neutro)";
+    h += `<div class="trend" style="color:${cor};border-color:${cor}">${tipo === "alta" ? "↗ Tendência de alta" : tipo === "baixa" ? "↘ Tendência de baixa" : "→ Tendência lateral"} <small>pelo último mês (sem bolsa)</small> ${SELO.d}</div>`;
+  }
+  if (serie && serie.length > 5) {
+    h += grafico(serie, i.datas, tnd, i.valor >= 1000 ? 0 : 2);
+    h += `<div class="leg"><span><i style="border-color:var(--preco)"></i>Preço na bolsa</span><span><i style="border-color:var(--media);border-top-style:dashed"></i>Média de 20 pregões</span><span><i style="border-color:var(--tend);border-top-style:dotted"></i>Tendência do mês</span></div>`;
+    h += `<div class="fonte">Bolsa: ${br(i.valor, casas(i.valor))} ${esc(i.unidade)} · ${esc(i.fonte)} ${SELO.c}</div>`;
+  }
+  h += `<div class="row">${chips.map(([l, v, s]) => `<div>${l}<b style="color:${corV(v)}">${pct(v)}</b></div>`).join("")}</div>`;
+  if (p) h += `<div class="fonte">* 12 meses: ${esc(p.metodo)} ${SELO.e}</div>`;
+  h += `<div class="n">${(x.noticias || []).slice(0, 3).map(m => `<div>📰 ${/^https?:\/\//.test(m.link || "") ? `<a href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.titulo)}</a>` : esc(m.titulo)} <i>· ${esc(m.fonte)} ${esc(m.quando)}</i></div>`).join("") || `<div><i>Sem manchetes nesta rodada.</i></div>`}</div>`;
+  return h + `</section>`;
 }
 
 function montar(d) {
   $("#atual").textContent = `Atualizado em ${d.atualizado} · roda sozinho de hora em hora`;
-  const itens = [], g = d.gatilhos || {}, m = d.macro, c = d.clima, t = d.tesouro;
-  for (const x of (d.insumos || []).filter(x => x.id)) itens.push(itemInsumo(x));
-
-  if (c) {
-    const cor = c.status === "normal" ? "c" : "a";
-    let corpo = "";
-    for (const cid of c.cidades) corpo += `<div class="cid">${esc(cid.nome)} · máxima do dia (°C)</div>` + barras(cid.dias.map(x => x.max), cid.dias.map(x => x.dia), v => v >= g.quente ? css('--laranja') : v <= g.frio ? css('--azul2') : css('--cinza'), v => v + "°");
-    corpo += `<div class="leg"><span><b style="background:${css('--laranja')}"></b>Quente (${g.quente}° ou mais)</span><span><b style="background:${css('--cinza')}"></b>Normal</span><span><b style="background:${css('--azul2')}"></b>Fria (até ${g.frio}°)</span></div><p class="nota">${SELO.e} Previsão de 7 dias (Open-Meteo).</p>`;
-    itens.push({cor, peso: Math.max(...c.cidades.map(x => x.quentes + x.frios)), tit: c.status === "quente" ? "Semana quente: reforçar estoque" : c.status === "frio" ? "Semana fria: segurar produção" : "Semana sem calor forte nem frio", lin: c.frase, corpo, icone: "ti-sun-high"});
-  }
-
-  if (m) {
-    const s = m.dolar.serie, dDia = s.length > 1 ? (s[s.length - 1] - s[s.length - 2]) / s[s.length - 2] * 100 : 0;
-    const cor = dDia >= 1 ? "a" : dDia <= -1 ? "g" : "c";
-    itens.push({cor, peso: Math.abs(dDia), tit: `Dólar R$ ${br(m.dolar.valor)} (${sinal(dDia)} no dia)`, lin: `PTAX ${m.dolar.data} · Focus espera R$ ${m.focus.cambio ? br(m.focus.cambio) : "—"} no fim de ${m.focus.ano}`,
-      corpo: `<div class="cid">Dólar PTAX · últimos ${s.length} dias úteis (R$)</div>${linha(s, m.dolar.datas, css('--azul2'), v => br(v, 3))}${legLinha(css('--azul2'), "Dólar")}<p class="nota">${SELO.c} Banco Central. Variação do dia ${SELO.d}. Dólar mais alto encarece os insumos que seguem a bolsa.</p>`, icone: "ti-currency-dollar"});
-    const [dd, mm, aa] = m.selic.desde.split("/").map(Number), dias = (Date.now() - new Date(aa, mm - 1, dd)) / 864e5;
-    itens.push({cor: dias <= 7 ? "a" : "c", peso: 0, tit: dias <= 7 ? `Selic mudou para ${br(m.selic.valor)}%` : `Selic ${br(m.selic.valor)}% (sem mudança)`, lin: `desde ${m.selic.desde} · IPCA 12 meses ${br(m.ipca12m.valor)}% · Focus ${m.focus.ano}: IPCA ${br(m.focus.ipca)}%, Selic ${br(m.focus.selic)}%`,
-      corpo: `<div class="dois"><div class="k"><div class="n">Selic</div><div class="v">${br(m.selic.valor)}%</div><div class="q">desde ${esc(m.selic.desde)} ${SELO.c}</div></div><div class="k"><div class="n">IPCA 12 meses</div><div class="v">${br(m.ipca12m.valor)}%</div><div class="q">até ${esc(m.ipca12m.mes)} ${SELO.c}</div></div><div class="k"><div class="n">Focus IPCA ${m.focus.ano}</div><div class="v">${br(m.focus.ipca)}%</div><div class="q">${SELO.e} ${esc(m.focus.data)}</div></div><div class="k"><div class="n">Focus Selic ${m.focus.ano}</div><div class="v">${br(m.focus.selic)}%</div><div class="q">${SELO.e} ${esc(m.focus.data)}</div></div></div>`, icone: "ti-building-bank"});
-  }
-
-  if (t && t.titulos.length) {
-    let corpo = "";
-    for (const x of t.titulos) { corpo += `<div class="cid">Tesouro ${esc(x.id)}: ${br(x.taxa)}% ${x.id.startsWith("IPCA") ? "+ IPCA" : x.id.startsWith("Selic") ? "+ Selic" : "ao ano"}</div>`; if (x.serie.length > 2) corpo += linha(x.serie, null, css('--azul'), v => br(v) + "%"); }
-    corpo += `${legLinha(css('--azul'), "Taxa")}<p class="nota">${SELO.c} Tesouro Direto, taxa de compra de ${esc(t.data)}.</p>`;
-    itens.push({cor: "c", peso: 0, tit: "Tesouro Direto", lin: t.titulos.map(x => `${x.id} ${br(x.taxa)}%`).join(" · "), corpo, icone: "ti-pig-money"});
-  }
-
-  itens.sort((a, b) => ORDEM[a.cor] - ORDEM[b.cor] || b.peso - a.peso);
-  const cont = k => itens.filter(x => x.cor === k).length;
-  const hoje = new Date();
-  let h = `<div class="dia">${DIAS[hoje.getDay()]}, ${hoje.toLocaleDateString("pt-BR")}</div>`;
+  let h = "";
   if (d.falhas && d.falhas.length) h += `<div class="erro">⚠ Nesta rodada não deu para ler: ${esc(d.falhas.join(", "))}. Mostrando a última leitura boa.</div>`;
-  h += `<div class="contagem"><div class="cnt c-v">${cont("v")}<small>🔴 Ação</small></div><div class="cnt c-a">${cont("a")}<small>🟡 Atenção</small></div><div class="cnt c-g">${cont("g")}<small>🟢 Bom</small></div><div class="cnt c-c">${cont("c")}<small>⚪ Sem mudança</small></div></div>`;
-  h += `<p class="dica">Do que pede ação para o que está tranquilo. Toque num item para ver os números, o gráfico e as notícias.</p>`;
-  for (const x of itens) {
-    h += `<details class="item ${x.cor}"><summary><span class="bola">${COR[x.cor]}</span><span class="txt"><div class="tit">${esc(x.tit)}</div><div class="lin">${esc(x.lin)}</div>${x.manch ? `<div class="manch">📰 ${esc(x.manch)}</div>` : ""}</span><i class="ti ti-chevron-down seta"></i></summary><div class="corpo">${x.corpo}</div></details>`;
+  h += `<h2 class="sec">INSUMOS DO SORVETE</h2>`;
+  h += (d.insumos || []).filter(x => x.id).map(cartaoInsumo).join("");
+  h += `<p class="nota">Vermelho = custo subindo, verde = custo caindo. Tendência: reta ajustada aos últimos 22 pregões (cerca de 1 mês) da bolsa; acima de +2% por mês é alta, abaixo de −2% é baixa. Mostra o rumo recente, não garante o próximo mês.</p>`;
+
+  const g = d.gatilhos || {}, c = d.clima, m = d.macro, t = d.tesouro;
+  h += `<h2 class="sec">TEMPO, DÓLAR E JUROS</h2>`;
+  if (c) {
+    h += `<section class="card" id="clima"><div class="t"><b>☀️ TEMPO</b><span class="dia" style="color:${c.status === "quente" ? "var(--laranja)" : c.status === "frio" ? "var(--azul)" : "var(--neutro)"}">${c.status === "quente" ? "Semana quente" : c.status === "frio" ? "Semana fria" : "Normal"}</span></div><div class="u">${esc(c.frase)} ${SELO.e}</div>`;
+    for (const cid of c.cidades) h += `<div class="cid">${esc(cid.nome)}: ${cid.dias.map(x => `<span style="color:${x.max >= g.quente ? "var(--laranja)" : x.max <= g.frio ? "var(--azul)" : "var(--ink)"}">${x.max}°</span>`).join(" · ")}</div>`;
+    h += `<div class="leg" style="margin-top:6px"><span><b style="width:10px;height:10px;background:var(--laranja);display:inline-block;border-radius:2px"></b>${g.quente}° ou mais</span><span><b style="width:10px;height:10px;background:var(--ink);display:inline-block;border-radius:2px"></b>Normal</span><span><b style="width:10px;height:10px;background:var(--azul);display:inline-block;border-radius:2px"></b>até ${g.frio}°</span></div></section>`;
   }
-  h += `<h2 class="sec"><i class="ti ti-radar-2"></i>Concorrentes</h2>`;
-  h += (d.concorrentes && d.concorrentes.length) ? d.concorrentes.map(x => `<details class="item c"><summary><span class="txt"><div class="tit">${esc(x.nome)}</div></span></summary></details>`).join("") : `<p class="nota">Aguardando a lista de concorrentes para acompanhar.</p>`;
-  h += `<h2 class="sec"><i class="ti ti-bell-ringing"></i>Últimos avisos</h2>`;
-  h += d.historico && d.historico.length ? `<ul class="news">${d.historico.map(a => `<li><b>${esc(a.titulo)}</b><div>${esc(a.texto)}</div><div class="q">${esc(a.quando)}</div></li>`).join("")}</ul>` : `<p class="nota">Nenhum aviso ainda. O primeiro aparece quando algo mudar.</p>`;
-  h += `<p class="nota">🔴 ação: insumo que deve encarecer. 🟡 atenção: bolsa subindo forte, semana quente ou fria, dólar subindo 1% ou mais. 🟢 bom para o custo. ⚪ sem mudança. Celulares com o sininho ligado: ${d.inscritos || 0}.</p>`;
-  const abertos = [...document.querySelectorAll("details.item[open] .tit")].map(e => e.textContent);
+  if (m) {
+    const s = m.dolar.serie, dDia = s.length > 1 ? (s[s.length - 1] - s[s.length - 2]) / s[s.length - 2] * 100 : 0, tnd = tendencia(s);
+    h += `<section class="card" id="dolar"><div class="t"><b>💵 DÓLAR</b><span class="dia" style="color:${corV(dDia)}">${seta(dDia)} ${pct(dDia)}</span></div><div class="p">R$ ${br(m.dolar.valor, 4)}</div><div class="u">PTAX ${esc(m.dolar.data)} · Banco Central ${SELO.c}</div>`;
+    if (tnd) { const cor = tnd.tipo === "alta" ? "var(--sobe)" : tnd.tipo === "baixa" ? "var(--cai)" : "var(--neutro)"; h += `<div class="trend" style="color:${cor};border-color:${cor}">${tnd.tipo === "alta" ? "↗ Tendência de alta" : tnd.tipo === "baixa" ? "↘ Tendência de baixa" : "→ Tendência lateral"} <small>${pct(tnd.mes)} por mês</small> ${SELO.d}</div>` + grafico(s, m.dolar.datas, tnd, 3) + `<div class="leg"><span><i style="border-color:var(--preco)"></i>Dólar</span><span><i style="border-color:var(--media);border-top-style:dashed"></i>Média de 20 dias</span><span><i style="border-color:var(--tend);border-top-style:dotted"></i>Tendência do mês</span></div>`; }
+    h += `<div class="fonte">Focus espera R$ ${m.focus.cambio ? br(m.focus.cambio) : "—"} no fim de ${m.focus.ano} ${SELO.e}</div></section>`;
+    h += `<section class="card" id="juros"><div class="t"><b>🏦 JUROS E INFLAÇÃO</b></div><div class="mini" style="margin-top:8px"><div><span>Selic</span><b>${br(m.selic.valor)}%</b><span>desde ${esc(m.selic.desde)}</span></div><div><span>IPCA 12 meses</span><b>${br(m.ipca12m.valor)}%</b><span>até ${esc(m.ipca12m.mes)}</span></div><div><span>Focus IPCA ${m.focus.ano}</span><b>${br(m.focus.ipca)}%</b><span>${SELO.e}</span></div><div><span>Focus Selic ${m.focus.ano}</span><b>${br(m.focus.selic)}%</b><span>${SELO.e}</span></div></div><div class="fonte">Banco Central ${SELO.c}</div></section>`;
+  }
+  if (t && t.titulos.length) {
+    h += `<section class="card" id="tesouro"><div class="t"><b>💰 TESOURO DIRETO</b></div><div class="mini" style="margin-top:8px">${t.titulos.map(x => `<div><span>${esc(x.id)}</span><b>${br(x.taxa)}%</b><span>${x.id.startsWith("IPCA") ? "+ IPCA" : x.id.startsWith("Selic") ? "+ Selic" : "ao ano"}</span></div>`).join("")}</div><div class="fonte">Taxa de compra de ${esc(t.data)} ${SELO.c}</div></section>`;
+  }
+  h += `<h2 class="sec">ÚLTIMOS AVISOS</h2>`;
+  h += d.historico && d.historico.length ? d.historico.map(a => `<section class="card"><b>${esc(a.titulo)}</b><div class="u">${esc(a.texto)} · ${esc(a.quando)}</div></section>`).join("") : `<p class="nota">Nenhum aviso ainda. O primeiro aparece quando algo mudar. Celulares com o sininho ligado: ${d.inscritos || 0}.</p>`;
   $("#tela").innerHTML = h;
-  document.querySelectorAll("details.item").forEach(e => { if (abertos.includes(e.querySelector(".tit").textContent)) e.open = true; });
 }
 
 async function carregar() {
   try { montar(await (await fetch("dados.json?t=" + Date.now(), {cache: "no-store"})).json()); }
-  catch (e) { $("#tela").innerHTML = `<p class="dica">Não deu para carregar os dados. Puxe a tela para tentar de novo.</p>`; console.error(e); }
+  catch (e) { $("#tela").innerHTML = `<p class="sub">Não deu para carregar os dados. Puxe a tela para tentar de novo.</p>`; console.error(e); }
 }
 
 const B64 = s => { s = s.replace(/-/g, "+").replace(/_/g, "/"); const r = atob(s + "===".slice((s.length + 3) % 4)); return Uint8Array.from(r, c => c.charCodeAt(0)); };
