@@ -149,7 +149,7 @@ function cartaoInsumo(x) {
 }
 
 function montar(d) {
-  $("#atual").textContent = `Atualizado em ${d.atualizado} · roda sozinho de hora em hora`;
+  $("#atual").textContent = `Atualizado em ${d.atualizado} · atualiza sozinho a cada 8 horas`;
   let h = "";
   if (d.falhas && d.falhas.length) h += `<div class="erro">⚠ Nesta rodada não deu para ler: ${esc(d.falhas.join(", "))}. Mostrando a última leitura boa.</div>`;
   h += `<h2 class="sec">INSUMOS DO SORVETE</h2>`;

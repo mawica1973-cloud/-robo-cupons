@@ -1,7 +1,7 @@
 name: Radar Granpalatto
 on:
   schedule:
-    - cron: "23 * * * *"   # de hora em hora
+    - cron: "23 1,9,17 * * *"   # a cada 8 horas (22h23, 6h23 e 14h23 em Brasília)
   workflow_dispatch:
     inputs:
       teste:
