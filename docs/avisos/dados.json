@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 00:37",
+ "atualizado": "18/12/2026 00:39",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 5 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -637,12 +637,6 @@
    },
    "noticias": [
     {
-     "titulo": "Café arábica sobe mais de 1% em Nova York, e robusta avança em Londres apesar da previsão de safra mundial recorde",
-     "fonte": "CONEXÃO MT",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSlIwNnAtN3FNZUZzcDNKVWRqdHRYSTJDYVlqZHBJRHMzMjk1cXZTY0l0QUM2MFVoem8zeEM1THBLVVdLaUlVcVhuUHhnOGVNOFh3R0o4TmZTblpndnJ5TUFjM0JzXzRLVzVidFFYczAweWx5QmRzTXNmMy13cjZycUZYQ01FY3JEUXp3OVFrTWZBTUlPanJFM0d3aWxzNXpuSnpIR1NTUWwzc01LT0huSUNTdXVXYWdVZzRiT25XTmtjWWRLRjRwR1lGM0pTNWFiSGtaWTkxN05ZSFhNWlktXw?oc=5",
-     "quando": "17/12"
-    },
-    {
      "titulo": "Açúcar sobe em Nova York e Londres, e preço do cristal acumula alta de 3,65% em dezembro no Brasil",
      "fonte": "RADAR DIGITAL BRASÍLIA",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTmxfcmlnelNfZlZKVVZPX0VrMkxiaTdtTjFjNW1kc1NtMkFXWk5FOWV3QldUV3NHb1FOdjRaQ2ZRMUZ5TUhrcVZQMnJnS09aaURLbjFSV0JvbmQxNG4yYXhpSWlYdm40SjJydmN5aTEwTzBQdjRFeHhDaFlqazJLbGhFY0hZR19XUU80NEc5UUdpSHJXS2E5cF9ac1dHU3YyaktyNXRHWVctWWViSVU5Y0djMWlWYVRYNnNRN0FsbGlqODBSZExTSWxLTG9zeUp6RXEtUGVSZl9Iek9Y?oc=5",
@@ -658,6 +652,12 @@
      "titulo": "Açúcar reage em Nova York e cristal sobe a R$ 136,04 por saca em São Paulo",
      "fonte": "Portal do Agronegócio",
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbmdWS3BzMXJuS0FyOHBqTmJ3akJZYjRaZVlBdjlIVEhTXzJCN1hYOVdnTlVyZzNqNDI2WVBQcUpMWW9JQjQ0N3pUa3AzTVpqcVdSNEFwcnRHdWloRlpZQnBaMHRjYV8xZV9kUC1zR1FodHJuaEpTcklOMWV4WnpDR25YRjhwNmN4UG8tcW1DaVFBRWRfRERWSFhKaVl3RzB0ZjEtbG9idExaUTRESGZLNGVYcW9ZNEZvTk9EcWhaOHM0bFR5Z2w1bGl3bjUyXzR1OHVJRnVNWlh6Yy16ejRuRWNWWGhjMURneVVWM01n?oc=5",
+     "quando": "16/12"
+    },
+    {
+     "titulo": "Cotações de Commodities: Café em Queda e Açúcar em Alta na Bolsa de Nova York",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjQ1TGNkYXFQZGttNWdjakJQbUxLVFdrcHl0TU1yaUdEMGVLaGpVRU5hdE9TVUxIeUx2UVVjZllDOG5sOWt5eWlSRXFfbldHbzliVlg0OW1qazc3MTZPS2NaeGN5dE80TXJkSDN0dkFzQ1NBQ29odXFyUThBcmJOWTZGVGtnU3ZDSlVj?oc=5",
      "quando": "16/12"
     }
    ]
@@ -875,15 +875,15 @@
      "quando": "17/12"
     },
     {
-     "titulo": "CUSTOS/CEPEA: Custo em alta deixa o milho 2ª safra mais caro e torna o sorgo competitivo",
-     "fonte": "CEPEA-Esalq/USP",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDZxenFrQTlGVUp0bC1UcWNMUXpRbnVWQ2FPMjRRMnBUcmZOa1hleE1zdVhyM1F1bEs3dWNlWDVVbEItQXRUMjdXcUZwVWZ3ZV82R2VIc2hGQXV1d3dmWDI3TUdIeXlMejRaY2dSXzlFb0hzdkFRcmpBRDE0ZGdRbVNoV3lSY0puNnVVTm9IQ05XWGhQU1N6UjVESnVEWHUyMmpRcGpMZlRaUFc4cjQ4eDBQc1hEVDdmMHRQd2xRMHZidkI3eE1NRA?oc=5",
-     "quando": "17/12"
-    },
-    {
      "titulo": "Sistema de produção de leite à base de pasto corta custo em 43% e transforma vida de produtores em SC",
      "fonte": "bra1.com.br",
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUUFZd2F4Uk1sXzdIVDY3SThFSWZJM1ZnYWNEZGNWVnpaNUw1NTE3aUpnaVR5ME12aVFjWENSWC1wdmdReDB5NEZFZ0pUcmY4Yll3LWRRdjBvTHk4ME5Fak9SWVdqOUlvX1JmWHd6QjRwcjR6dVNLYk5tYmZZc3hZSFZXUFFMOHA1VzhtMWRwQWpKcXpDaTgtRDZ5clM0cHBVRmVkREZBenJkY3ZmcmJIRVN0UEhnanZWY1BFU3RGaWtHNlB2bmRsdU1aWkJrNkpEUVktTkFTSkdHNGQ5OXFF?oc=5",
+     "quando": "17/12"
+    },
+    {
+     "titulo": "Sistema da Epagri reduz custo do leite em 43%",
+     "fonte": "Agrolink",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZENYUlVZWFQyS0lrRHlYX2dTTkZELWhYRGVJODdsYmUxMXB5aTVLckY0WTJTcG1VcDdqc2E0ZUJZOUpuOFlxUnh0a2cxNGFyOVFSMlFEYUoyQmZYV0JzTk93bk9jTU9tY25kb3Q0Wi1GWEdxX2RWVElSNUtEbjlVd3RfdmVmWjVjX1ZuMkg3YlNHY1FzZFBQT05LRTdNcm5NVk1xbkFNV21PSmpCMDBxT2NmSlhUek96NEE?oc=5",
      "quando": "17/12"
     }
    ]
