@@ -1,0 +1,8 @@
+{
+  "ignorar": "notebook|laptop|pc gamer|computador|desktop|gabinete completo",
+  "alertas": [
+    {"nome": "RTX 5070 Ti até R$ 7.500", "precisa": ["5070\\s*ti"], "max": 7500},
+    {"nome": "Gigabyte RTX 5070 Ti Gaming OC / AORUS Master até R$ 9.500", "precisa": ["5070\\s*ti", "gigabyte|aorus", "gaming\\s*oc|aorus\\s*master"], "max": 9500},
+    {"nome": "RTX 5080 até R$ 10.000", "precisa": ["5080"], "max": 10000}
+  ]
+}

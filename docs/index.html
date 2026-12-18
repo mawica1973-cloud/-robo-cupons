@@ -74,6 +74,8 @@
     transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;
     border-radius:999px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none}
   .toast.on{opacity:1}
+  .card.alerta{border:2px solid #e0004d;box-shadow:0 0 0 3px rgba(224,0,77,.15)}
+  .faixa{background:#e0004d;color:#fff;font-size:12px;font-weight:800;padding:4px 8px;border-radius:6px}
   .novo{display:inline-block;background:#e0004d;color:#fff;font-size:11px;font-weight:800;
     padding:2px 6px;border-radius:5px;margin-right:4px;vertical-align:2px}
 </style>
@@ -88,6 +90,7 @@
 </header>
 <nav class="filtros" id="filtros">
   <button class="chip on" data-f="todas">Todas</button>
+  <button class="chip" data-f="alerta">🚨 Alertas</button>
   <button class="chip" data-f="ml">🟡 Mercado Livre</button>
   <button class="chip" data-f="amz">🟠 Amazon</button>
   <button class="chip" data-f="shp">🔴 Shopee</button>
@@ -135,6 +138,7 @@ function quando(iso){
 }
 
 function passa(o){
+  if (filtro === "alerta" && !o.alerta) return false;
   if (filtro === "ml" && o.loja !== "Mercado Livre") return false;
   if (filtro === "amz" && o.loja !== "Amazon") return false;
   if (filtro === "shp" && o.loja !== "Shopee") return false;
@@ -157,11 +161,12 @@ function desenhar(){
     const ml = o.loja === "Mercado Livre";
     const cls = ml ? "ml" : ({Shopee:"shp", Kabum:"kbm"}[o.loja] || "amz");
     const novo = vistoAte && o.quando > vistoAte;
-    return `<article class="card">
+    return `<article class="card${o.alerta ? " alerta" : ""}">
       <div class="foto${o.img ? "" : " sem"}" style="${o.img ? `background-image:url('${esc(o.img)}')` : ""}">
         <span class="loja ${cls}">${esc(o.loja)}</span>
       </div>
       <div class="info">
+        ${o.alerta ? `<div class="faixa">🚨 ${esc(o.alerta)}</div>` : ""}
         <div class="titulo">${novo ? '<span class="novo">NOVO</span>' : ""}${esc(o.titulo)}</div>
         ${o.por ? `<div class="precos"><span class="preco">${brl(o.por)}</span>
           ${o.de ? `<span class="de">${brl(o.de)}</span>` : ""}

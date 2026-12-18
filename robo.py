@@ -14,6 +14,44 @@ PASTA = os.path.dirname(os.path.abspath(__file__))
 ARQ_CANAIS = os.path.join(PASTA, "canais.txt")
 ARQ_ESTADO = os.path.join(PASTA, "estado.json")
 ARQ_APP = os.path.join(PASTA, "docs", "ofertas.json")
+ARQ_ALERTAS = os.path.join(PASTA, "alertas.json")
+RE_PRECO = re.compile(r"R\$\s?(\d[\d.]*(?:,\d{2})?)")
+
+
+def preco_de(texto):
+    """Preço final do post: o 'Por' se houver; senão o menor valor em R$."""
+    num = lambda v: float(v.replace(".", "").replace(",", "."))
+    m = re.search(r"por[:\s]*R\$\s?(\d[\d.]*(?:,\d{2})?)", texto, re.I)
+    if m:
+        return num(m.group(1))
+    valores = [num(v) for v in RE_PRECO.findall(texto)]
+    valores = [v for v in valores if v >= 50]  # ignora "R$ 20 OFF" e parecidos
+    return min(valores) if valores else None
+
+
+def checar_alertas(posts, estado):
+    if not os.path.exists(ARQ_ALERTAS):
+        return
+    with open(ARQ_ALERTAS, encoding="utf-8") as f:
+        cfg = json.load(f)
+    ja = set(estado.get("alertados", []))
+    for p in posts:
+        texto = p["texto"].lower()
+        if cfg.get("ignorar") and re.search(cfg["ignorar"], texto):
+            continue
+        preco = preco_de(p["texto"])
+        if preco is None:
+            continue
+        for a in cfg["alertas"]:
+            if all(re.search(r, texto) for r in a["precisa"]) and preco <= a["max"]:
+                p["alerta"] = a["nome"]
+                chave = f"{a['nome']}|{p['id']}"
+                if chave not in ja:
+                    ja.add(chave)
+                    valor = f"{preco:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+                    enviar(f"🚨🚨 ALERTA DE PREÇO: {a['nome']}\n💰 Achei por R$ {valor}\n\n" + formatar(p))
+                break
+    estado["alertados"] = sorted(ja)[-2000:]
 
 TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
@@ -217,6 +255,7 @@ def main():
         enviar(f"🧪 TESTE: última oferta de ML/Amazon de {min(3, len(todos))} canais")
         for p in todos[-3:]:
             enviar(formatar(p))
+    checar_alertas(todos_ofertas, estado)
     atualizar_app(novos if not primeira_vez else [], todos_ofertas)
     for f in falhas:
         print("Falha:", f)
@@ -230,6 +269,10 @@ def atualizar_app(novos, todos_ofertas):
     if os.path.exists(ARQ_APP):
         with open(ARQ_APP, encoding="utf-8") as f:
             lista = json.load(f).get("ofertas", [])
+    alertas_agora = {p["id"]: p["alerta"] for p in todos_ofertas if p.get("alerta")}
+    for o in lista:
+        if o["id"] in alertas_agora:
+            o["alerta"] = alertas_agora[o["id"]]
     ids = {o["id"] for o in lista}
     vistas_ch = {chave_oferta(o) for o in lista}
     for p in todos_ofertas:  # inclui as já vistas, para o app nunca ficar vazio
@@ -237,7 +280,7 @@ def atualizar_app(novos, todos_ofertas):
         if p["id"] in ids or ch in vistas_ch:
             continue
         ids.add(p["id"]); vistas_ch.add(ch)
-        lista.append({k: p[k] for k in ("id", "canal", "loja", "link", "cupom", "texto", "img", "quando")})
+        lista.append({k: p.get(k, "") for k in ("id", "canal", "loja", "link", "cupom", "texto", "img", "quando", "alerta")})
     lista.sort(key=lambda o: o.get("quando", ""), reverse=True)
     os.makedirs(os.path.dirname(ARQ_APP), exist_ok=True)
     with open(ARQ_APP, "w", encoding="utf-8") as f:
