@@ -3,6 +3,9 @@ Clima x vendas, Macro Brasil, Investimentos, Insumos e Concorrentes.
 Grava docs/avisos/dados.json (o app lê) e manda aviso pelo sininho do app.
 Nenhum dado da Granpalatto (Protheus, clientes) entra aqui."""
 import csv
+import html as htmlmod
+import xml.etree.ElementTree as ET
+from urllib.parse import quote
 import io
 import json
 import os
@@ -212,6 +215,39 @@ INSUMOS = [
 ]
 
 
+BUSCAS = {"soja": "soja preço Chicago", "acucar": "açúcar preço bolsa Nova York", "cacau": "cacau preço bolsa",
+          "leite": "preço do leite ao produtor"}
+
+
+def noticias(chave, n=4):
+    """Manchetes da última semana no Google Notícias (só título, fonte, data e link)."""
+    url = ("https://news.google.com/rss/search?q=" + quote(BUSCAS[chave] + " when:7d") +
+           "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
+    raiz = ET.fromstring(get(url).content)
+    saida = []
+    for item in raiz.iter("item"):
+        titulo = htmlmod.unescape(item.findtext("title") or "")
+        fonte = item.findtext("source") or ""
+        if fonte and titulo.endswith(" - " + fonte):
+            titulo = titulo[: -len(fonte) - 3]
+        try:
+            quando = datetime.strptime(item.findtext("pubDate"), "%a, %d %b %Y %H:%M:%S %Z").replace(
+                tzinfo=timezone.utc).astimezone(BR)
+        except Exception:
+            quando = None
+        saida.append({"titulo": titulo.strip(), "fonte": fonte, "link": item.findtext("link") or "",
+                      "quando": quando.strftime("%d/%m") if quando else "", "_t": quando.timestamp() if quando else 0})
+    saida.sort(key=lambda x: -x["_t"])
+    vistos, final = set(), []
+    for x in saida:
+        k = x["titulo"].lower()[:60]
+        if k not in vistos:
+            vistos.add(k)
+            x.pop("_t")
+            final.append(x)
+    return final[:n]
+
+
 def insumos(macro_d):
     dolar = macro_d["dolar"]["valor"] if macro_d else None
     dolar_fut = macro_d["focus"].get("cambio") if macro_d else None
@@ -237,7 +273,8 @@ def insumos(macro_d):
                 atual = p[-1][1]
                 it["int"] = {"valor": atual, "data": p[-1][0], "unidade": iunid, "fonte": ifonte, "ok": True,
                              "serie": [v for _, v in p][-60:], "datas": [d for d, _ in p][-60:],
-                             "var30": var(p[-22][1], atual) if len(p) > 22 else None}
+                             "var30": var(p[-22][1], atual) if len(p) > 22 else None,
+                             "var1": var(p[-2][1], atual) if len(p) > 1 else None}
                 if dolar:
                     it["paridade"] = conv(atual) * dolar / 1000  # R$/kg
                 try:
@@ -256,6 +293,11 @@ def insumos(macro_d):
         elif it["nac"]["ok"] and len(it["nac"]["serie"]) >= 2:
             sr = it["nac"]["serie"]
             it["prev"] = {"pct": var(sr[-2], sr[-1]), "metodo": "só a variação do último mês (o leite não tem bolsa)"}
+        try:
+            it["noticias"] = noticias(cfg["id"])
+        except Exception as e:
+            log(f"Notícias de {cfg['nome']}: falhou —", str(e)[:120])
+            it["noticias"] = []
         if "prev" in it:
             p = it["prev"]["pct"]
             it["prev"]["direcao"] = "sobe" if p > ESTAVEL else "cai" if p < -ESTAVEL else "estavel"
