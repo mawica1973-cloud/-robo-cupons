@@ -13,6 +13,7 @@ from bs4 import BeautifulSoup
 PASTA = os.path.dirname(os.path.abspath(__file__))
 ARQ_CANAIS = os.path.join(PASTA, "canais.txt")
 ARQ_ESTADO = os.path.join(PASTA, "estado.json")
+ARQ_APP = os.path.join(PASTA, "docs", "ofertas.json")
 
 TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
@@ -64,7 +65,15 @@ def ler_canal(canal):
             continue
         loja, link = achados[0]
         cupom = RE_CUPOM.search(texto)
+        foto = msg.select_one(".tgme_widget_message_photo_wrap, .link_preview_image")
+        img = ""
+        if foto and foto.get("style"):
+            m = re.search(r"url\('?(.*?)'?\)", foto["style"])
+            img = m.group(1) if m else ""
+        quando = msg.select_one("time[datetime]")
         posts.append({
+            "img": img,
+            "quando": quando["datetime"] if quando else "",
             "id": msg["data-post"],
             "canal": titulo,
             "loja": loja,
@@ -143,11 +152,12 @@ def main():
         salvar(estado, vistos, chaves)
         return
 
-    novos, falhas, todos = [], [], []
+    novos, falhas, todos, todos_ofertas = [], [], [], []
     for canal in ler_canais():
         try:
             posts = ler_canal(canal)
             todos += posts[-1:]
+            todos_ofertas.extend(posts)
             # canal recém-adicionado: só registra o que já existia, sem enviar
             canal_novo = posts and not any(v.split("/")[0] == posts[0]["id"].split("/")[0] for v in vistos)
             for p in posts:
@@ -175,10 +185,32 @@ def main():
         enviar(f"🧪 TESTE: última oferta de ML/Amazon de {min(3, len(todos))} canais")
         for p in todos[-3:]:
             enviar(formatar(p))
+    atualizar_app(novos if not primeira_vez else [], todos_ofertas)
     for f in falhas:
         print("Falha:", f)
     print(f"{len(novos)} ofertas novas; {len(falhas)} canais com falha.")
     salvar(estado, vistos, chaves)
+
+
+def atualizar_app(novos, todos_ofertas):
+    """Lista de ofertas que o app do celular mostra (últimas 300, sem repetidas)."""
+    lista = []
+    if os.path.exists(ARQ_APP):
+        with open(ARQ_APP, encoding="utf-8") as f:
+            lista = json.load(f).get("ofertas", [])
+    ids = {o["id"] for o in lista}
+    vistas_ch = {chave_oferta(o) for o in lista}
+    for p in todos_ofertas:  # inclui as já vistas, para o app nunca ficar vazio
+        ch = chave_oferta(p)
+        if p["id"] in ids or ch in vistas_ch:
+            continue
+        ids.add(p["id"]); vistas_ch.add(ch)
+        lista.append({k: p[k] for k in ("id", "canal", "loja", "link", "cupom", "texto", "img", "quando")})
+    lista.sort(key=lambda o: o.get("quando", ""), reverse=True)
+    os.makedirs(os.path.dirname(ARQ_APP), exist_ok=True)
+    with open(ARQ_APP, "w", encoding="utf-8") as f:
+        json.dump({"atualizado": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                   "ofertas": lista[:300]}, f, ensure_ascii=False)
 
 
 def salvar(estado, vistos, chaves):
