@@ -215,12 +215,13 @@ INSUMOS = [
 ]
 
 
+PALAVRAS = {"soja": ("soja",), "acucar": ("açúcar", "acucar"), "cacau": ("cacau",), "leite": ("leite", "lácteo")}
 BUSCAS = {"soja": "soja preço Chicago", "acucar": "açúcar preço bolsa Nova York", "cacau": "cacau preço bolsa",
           "leite": "preço do leite ao produtor"}
 
 
 def noticias(chave, n=4):
-    """Manchetes da última semana no Google Notícias (só título, fonte, data e link)."""
+    """Manchetes da última semana no Google Notícias (só título, fonte, data e link), só as que citam o insumo no título."""
     url = ("https://news.google.com/rss/search?q=" + quote(BUSCAS[chave] + " when:7d") +
            "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
     raiz = ET.fromstring(get(url).content)
@@ -241,6 +242,8 @@ def noticias(chave, n=4):
     vistos, final = set(), []
     for x in saida:
         k = x["titulo"].lower()[:60]
+        if not any(p in x["titulo"].lower() for p in PALAVRAS[chave]):
+            continue
         if k not in vistos:
             vistos.add(k)
             x.pop("_t")
