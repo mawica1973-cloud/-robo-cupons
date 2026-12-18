@@ -238,7 +238,9 @@ def noticias(chave, n=4):
             quando = None
         saida.append({"titulo": titulo.strip(), "fonte": fonte, "link": item.findtext("link") or "",
                       "quando": quando.strftime("%d/%m") if quando else "", "_t": quando.timestamp() if quando else 0})
-    saida.sort(key=lambda x: -x["_t"])
+    mercado = ("preço", "preco", "bolsa", "alta", "queda", "sobe", "cai", "cotaç", "estoque", "safra", "chicago",
+               "nova york", "londres", "mercado", "custo", "exporta", "importa")
+    saida.sort(key=lambda x: (not any(p in x["titulo"].lower() for p in mercado), -x["_t"]))
     vistos, final = set(), []
     for x in saida:
         k = x["titulo"].lower()[:60]
