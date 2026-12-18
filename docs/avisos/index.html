@@ -188,6 +188,7 @@ function montar(d) {
       if (p) h += `<div class="frase" style="background:transparent;border:2px solid ${DIR[p.direcao][1]};color:var(--ink)">${DIR[p.direcao][0]} ${p.pct > 0 ? "+" : ""}${br(p.pct, 1)}% ${p.venc ? "até " + esc(p.venc) : ""} ${SELO.e}<div class="q" style="font-weight:400">${esc(p.metodo)}${p.curva != null ? ` · bolsa ${p.curva > 0 ? "+" : ""}${br(p.curva, 1)}%` : ""}${p.dolar != null ? ` · dólar ${p.dolar > 0 ? "+" : ""}${br(p.dolar, 1)}%` : ""}</div></div>`;
       h += `<div class="grid2">`;
       h += n.ok ? `<div><div class="n">🇧🇷 Brasil</div><div class="v">R$ ${br(n.valor, n.valor < 10 ? 4 : 2)}</div><div class="q">${esc(n.unidade)} · ${esc(n.data)}</div><div class="q">${SELO.c} ${esc(n.fonte)}</div></div>`
+        : n.semfonte ? `<div><div class="n">🇧🇷 Brasil</div><div class="q">Sem fonte oficial: o CEPEA não acompanha cacau. Use a paridade em reais abaixo.</div></div>`
         : `<div><div class="n">🇧🇷 Brasil</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(n.fonte)} não respondeu</div></div>`;
       if (i) h += i.ok ? `<div><div class="n">🌎 Exterior</div><div class="v">${br(i.valor, i.valor > 1000 ? 0 : 2)}</div><div class="q">${esc(i.unidade)} · ${esc(i.data)}</div><div class="q">${SELO.c} ${esc(i.fonte)}</div>${i.var30 != null ? `<div class="q">30 dias: ${i.var30 > 0 ? "+" : ""}${br(i.var30, 1)}% ${SELO.d}</div>` : ""}</div>`
         : `<div><div class="n">🌎 Exterior</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(i.fonte)}</div></div>`;

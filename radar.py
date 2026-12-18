@@ -193,14 +193,6 @@ def leite_cepea():
     return brasil
 
 
-def cacau_bahia():
-    html = get("https://precodocacau.com.br/").text
-    linhas = re.findall(r"<td[^>]*>\s*(\d{2}/\d{2})\s*</td>\s*<td[^>]*>\s*([\d.,]+)\s*</td>", html)
-    if not linhas:
-        raise ValueError("tabela não encontrada")
-    return [(d, num(v)) for d, v in linhas[:15]]
-
-
 # id, nome, nacional (função, unidade, fonte), internacional (símbolo, raiz, bolsa, meses, conversão p/ US$/t, unidade)
 INSUMOS = [
     {"id": "soja", "nome": "Soja", "icone": "ti-plant-2",
@@ -212,7 +204,7 @@ INSUMOS = [
      "int": ("SB=F", "SB", "NYB", [("H", 3), ("K", 5), ("N", 7), ("V", 10)],
              lambda c: c / 100 * 2204.62, "US$ cents/libra-peso", "Bolsa de Nova York (ICE nº 11)")},
     {"id": "cacau", "nome": "Cacau", "icone": "ti-candy",
-     "nac": (cacau_bahia, "R$/arroba 15 kg, Bahia", "precodocacau.com.br"),
+     "nac": None,  # CEPEA não cobre cacau; sites de cotação da Bahia divergem entre si -> usa a paridade
      "int": ("CC=F", "CC", "NYB", [("H", 3), ("K", 5), ("N", 7), ("U", 9), ("Z", 12)],
              lambda c: c, "US$/tonelada", "Bolsa de Nova York (ICE)")},
     {"id": "leite", "nome": "Leite", "icone": "ti-milk",
@@ -227,12 +219,15 @@ def insumos(macro_d):
     saida = []
     for cfg in INSUMOS:
         it = {"id": cfg["id"], "nome": cfg["nome"], "icone": cfg["icone"]}
-        f, unid, fonte = cfg["nac"]
-        try:
+        if cfg["nac"] is None:
+            it["nac"] = {"ok": False, "semfonte": True, "fonte": "sem fonte oficial no Brasil", "unidade": ""}
+        else:
+          f, unid, fonte = cfg["nac"]
+          try:
             s = f()
             it["nac"] = {"valor": s[0][1], "data": s[0][0], "unidade": unid, "fonte": fonte,
                          "serie": [v for _, v in reversed(s)], "ok": True}
-        except Exception as e:
+          except Exception as e:
             log(f"Insumo {cfg['nome']} nacional: sem leitura —", str(e)[:150])
             it["nac"] = {"ok": False, "fonte": fonte, "unidade": unid}
         if cfg["int"]:
