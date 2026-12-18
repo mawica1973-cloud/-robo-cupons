@@ -46,6 +46,16 @@ def kabum(termo):
 
 
 def mercadolivre(termo):
+    # 1º tenta a API pública do Mercado Livre
+    api = requests.get("https://api.mercadolibre.com/sites/MLB/search",
+                       params={"q": termo, "limit": 50}, headers=UA, timeout=30)
+    if api.ok:
+        saida = []
+        for p in api.json().get("results", []):
+            saida.append(_oferta("Mercado Livre", p["id"], p["title"], float(p["price"]),
+                                 p.get("permalink", ""), p.get("thumbnail", "")))
+        return saida
+    print(f"  (API do Mercado Livre respondeu {api.status_code}; tentando a página)")
     r = requests.get(f"https://lista.mercadolivre.com.br/{quote(termo.replace(' ', '-'))}_NoIndex_True",
                      headers=UA, timeout=30)
     r.raise_for_status()
