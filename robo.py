@@ -30,6 +30,20 @@ def preco_de(texto):
     return min(valores) if valores else None
 
 
+def qual_alerta(texto_original, cfg):
+    """Devolve (alerta, preço) se o post é mesmo a placa do alerta; senão (None, preço)."""
+    texto = texto_original.lower()
+    if cfg.get("ignorar") and re.search(cfg["ignorar"], texto):
+        return None, None
+    preco = preco_de(texto_original)
+    if preco is None:
+        return None, None
+    for a in cfg["alertas"]:
+        if all(re.search(r, texto) for r in a["precisa"]) and a.get("min", 0) <= preco <= a["max"]:
+            return a, preco
+    return None, preco
+
+
 def checar_alertas(posts, estado):
     if not os.path.exists(ARQ_ALERTAS):
         return
@@ -37,14 +51,8 @@ def checar_alertas(posts, estado):
         cfg = json.load(f)
     ja = set(estado.get("alertados", []))
     for p in posts:
-        texto = p["texto"].lower()
-        if cfg.get("ignorar") and re.search(cfg["ignorar"], texto):
-            continue
-        preco = preco_de(p["texto"])
-        if preco is None:
-            continue
-        for a in cfg["alertas"]:
-            if all(re.search(r, texto) for r in a["precisa"]) and preco <= a["max"]:
+        a, preco = qual_alerta(p["texto"], cfg)
+        if a:
                 p["alerta"] = a["nome"]
                 chave = f"{a['nome']}|{p['id']}"
                 if chave not in ja:
@@ -55,7 +63,6 @@ def checar_alertas(posts, estado):
                         avisos.enviar(TOKEN, estado, f"🚨 {a['nome']}", f"R$ {valor} · {p['texto'].splitlines()[0][:90]}", p["link"])
                     except Exception as e:
                         print("Aviso do app não saiu:", e)
-                break
     estado["alertados"] = sorted(ja)[-2000:]
 
 TOKEN = os.environ["TELEGRAM_TOKEN"]
@@ -300,9 +307,16 @@ def atualizar_app(novos, todos_ofertas):
         with open(ARQ_APP, encoding="utf-8") as f:
             lista = json.load(f).get("ofertas", [])
     alertas_agora = {p["id"]: p["alerta"] for p in todos_ofertas if p.get("alerta")}
+    cfg = {}
+    if os.path.exists(ARQ_ALERTAS):
+        with open(ARQ_ALERTAS, encoding="utf-8") as f:
+            cfg = json.load(f)
     for o in lista:
         if o["id"] in alertas_agora:
             o["alerta"] = alertas_agora[o["id"]]
+        elif o.get("alerta") and cfg:  # tira o selo de quem não passa mais na regra (ex.: acessório)
+            a, _ = qual_alerta(o.get("texto", ""), cfg)
+            o["alerta"] = a["nome"] if a else ""
     ids = {o["id"] for o in lista}
     vistas_ch = {chave_oferta(o) for o in lista}
     for p in todos_ofertas:  # inclui as já vistas, para o app nunca ficar vazio
