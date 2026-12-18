@@ -28,6 +28,7 @@
     padding:calc(env(safe-area-inset-top) + 12px) 16px 10px}
   .topo{display:flex;align-items:center;gap:10px}
   .topo h1{font-size:22px;margin:0;flex:1;font-weight:800;letter-spacing:-.3px}
+  #sino{padding:9px 12px !important}
   .topo button{border:0;background:rgba(45,50,119,.12);color:var(--ml-ink);
     font-size:15px;font-weight:700;padding:9px 14px;border-radius:999px}
   .sub{font-size:13px;opacity:.75;margin-top:2px}
@@ -76,6 +77,16 @@
   .toast.on{opacity:1}
   .card.alerta{border:2px solid #e0004d;box-shadow:0 0 0 3px rgba(224,0,77,.15)}
   .faixa{background:#e0004d;color:#fff;font-size:12px;font-weight:800;padding:4px 8px;border-radius:6px}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;z-index:20;padding:16px}
+  .modal[hidden]{display:none}
+  .caixa{background:var(--card);color:var(--ink);border-radius:18px;padding:20px;max-width:420px;width:100%}
+  .caixa h2{margin:0 0 12px;font-size:20px}
+  .caixa p{margin:8px 0;font-size:16px}
+  .caixa .grande{display:block;width:100%;border:0;border-radius:12px;padding:14px;margin:10px 0;
+    background:var(--accent);color:#fff;font-size:17px;font-weight:800}
+  .caixa .ok{color:var(--ok);font-weight:800}
+  .fechar{width:100%;border:1px solid var(--line);background:transparent;color:var(--ink);
+    border-radius:12px;padding:12px;font-size:16px;margin-top:6px}
   .novo{display:inline-block;background:#e0004d;color:#fff;font-size:11px;font-weight:800;
     padding:2px 6px;border-radius:5px;margin-right:4px;vertical-align:2px}
 </style>
@@ -84,6 +95,7 @@
 <header>
   <div class="topo">
     <h1>🎟️ Meus Cupons</h1>
+    <button id="sino" title="Avisos">🔔</button>
     <button id="atualizar">↻ Atualizar</button>
   </div>
   <div class="sub" id="status">Carregando…</div>
@@ -101,6 +113,13 @@
 <input class="busca" id="busca" type="search" placeholder="Buscar produto ou canal…">
 <main id="lista"></main>
 <div class="toast" id="toast"></div>
+<div class="modal" id="modal" hidden>
+  <div class="caixa">
+    <h2>🔔 Avisos no celular</h2>
+    <div id="passos"></div>
+    <button class="fechar" id="fechar">Fechar</button>
+  </div>
+</div>
 
 <script>
 const $ = s => document.querySelector(s);
@@ -213,6 +232,39 @@ $("#lista").addEventListener("click", async e => {
 function aviso(t){ const el = $("#toast"); el.textContent = t; el.classList.add("on");
   setTimeout(() => el.classList.remove("on"), 1800); }
 document.addEventListener("visibilitychange", () => { if (!document.hidden) carregar(); });
+
+// ---------- Avisos (Web Push) ----------
+const B64 = s => { s = s.replace(/-/g,"+").replace(/_/g,"/"); const r = atob(s + "===".slice((s.length+3)%4));
+  return Uint8Array.from(r, c => c.charCodeAt(0)); };
+function passos(html){ $("#passos").innerHTML = html; $("#modal").hidden = false; }
+$("#fechar").addEventListener("click", () => $("#modal").hidden = true);
+$("#sino").addEventListener("click", async () => {
+  const instalado = window.navigator.standalone || matchMedia("(display-mode: standalone)").matches;
+  if (!("serviceWorker" in navigator) || !("PushManager" in window) || !instalado) {
+    passos(`<p>Os avisos só funcionam com o app aberto pelo <b>ícone da tela de início</b> (iPhone com iOS 16.4 ou mais novo).</p>
+      <p>Abra o Meus Cupons pelo ícone amarelo e toque no 🔔 de novo.</p>`); return;
+  }
+  passos(`<p><b>Passo 1 de 2</b>: permitir avisos.</p><button class="grande" id="permitir">Permitir avisos</button>`);
+  $("#permitir").onclick = async () => {
+    try {
+      const perm = await Notification.requestPermission();
+      if (perm !== "granted") { passos(`<p>Os avisos foram recusados. Libere em Ajustes → Notificações → Meus Cupons.</p>`); return; }
+      const reg = await navigator.serviceWorker.register("sw.js");
+      await navigator.serviceWorker.ready;
+      const { chave } = await (await fetch("aviso-chave.json?t=" + Date.now())).json();
+      let sub = await reg.pushManager.getSubscription();
+      if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: B64(chave) });
+      const msg = "AVISOS " + JSON.stringify(sub.toJSON());
+      try { await navigator.clipboard.writeText(msg); } catch (e) {}
+      passos(`<p class="ok">✔ Avisos permitidos.</p>
+        <p><b>Passo 2 de 2</b>: avisar o robô. O código já foi copiado.</p>
+        <button class="grande" id="abrirbot">Abrir o robô no Telegram</button>
+        <p>Lá, toque no campo de mensagem, <b>cole</b> e <b>envie</b>. Em até 1 hora chega a confirmação.</p>
+        <textarea readonly style="width:100%;height:70px;font-size:11px">${esc(msg)}</textarea>`);
+      $("#abrirbot").onclick = () => { location.href = "https://t.me/marcelocupons_bot"; };
+    } catch (e) { passos(`<p>Não deu para ligar os avisos: ${esc(e.message || e)}</p>`); }
+  };
+});
 carregar();
 </script>
 </body>

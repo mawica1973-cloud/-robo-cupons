@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests beautifulsoup4
+      - run: pip install requests beautifulsoup4 pywebpush
       - run: python robo.py
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -29,6 +29,6 @@ jobs:
         run: |
           git config user.name "robo-cupons"
           git config user.email "robo@users.noreply.github.com"
-          git add estado.json docs/ofertas.json
+          git add estado.json docs/ofertas.json docs/aviso-chave.json
           git diff --cached --quiet || git commit -m "estado"
           git push

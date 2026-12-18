@@ -50,6 +50,11 @@ def checar_alertas(posts, estado):
                     ja.add(chave)
                     valor = f"{preco:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
                     enviar(f"🚨🚨 ALERTA DE PREÇO: {a['nome']}\n💰 Achei por R$ {valor}\n\n" + formatar(p))
+                    try:
+                        import avisos
+                        avisos.enviar(TOKEN, estado, f"🚨 {a['nome']}", f"R$ {valor} · {p['texto'].splitlines()[0][:90]}", p["link"])
+                    except Exception as e:
+                        print("Aviso do app não saiu:", e)
                 break
     estado["alertados"] = sorted(ja)[-2000:]
 
@@ -219,6 +224,12 @@ def main():
         salvar(estado, vistos, chaves)
         return
 
+    try:
+        import avisos
+        avisos.publicar_chave(TOKEN)
+        avisos.receber_inscricoes(TOKEN, estado, enviar)
+    except Exception as e:
+        print("Avisos do app:", e)
     novos, falhas, todos, todos_ofertas = [], [], [], []
     # loja recém-ativada: registra as ofertas antigas dela sem mandar no Telegram
     lojas_conhecidas = set(estado.get("lojas", ["Mercado Livre", "Amazon"]))
