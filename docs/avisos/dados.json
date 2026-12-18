@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 00:14",
+ "atualizado": "18/12/2026 00:17",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 5 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -297,7 +297,7 @@
     "ok": true
    },
    "int": {
-    "valor": 1267.25,
+    "valor": 1267.0,
     "data": "18/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
@@ -362,7 +362,7 @@
      1240.5,
      1242.0,
      1259.5,
-     1267.25
+     1267.0
     ],
     "datas": [
      "25/09",
@@ -426,12 +426,12 @@
      "17/12",
      "18/12"
     ],
-    "var30": 4.150400657489213
+    "var30": 4.129854119580851
    },
-   "paridade": 2.6660371122042,
+   "paridade": 2.6655111628823995,
    "prev": {
-    "pct": -7.238386775010097,
-    "curva": -3.4720852239100415,
+    "pct": -7.220083378556863,
+    "curva": -3.4530386740331496,
     "dolar": -3.9017744865166937,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
@@ -614,8 +614,9 @@
    "icone": "ti-candy",
    "nac": {
     "ok": false,
-    "fonte": "precodocacau.com.br",
-    "unidade": "R$/arroba 15 kg, Bahia"
+    "semfonte": true,
+    "fonte": "sem fonte oficial no Brasil",
+    "unidade": ""
    },
    "int": {
     "valor": 5420.0,
