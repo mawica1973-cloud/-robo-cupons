@@ -162,8 +162,8 @@ function montar(d) {
   if (d.insumos) {
     h += `<section><h2><i class="ti ti-milk"></i>Insumos</h2><div class="grid2">`;
     for (const x of d.insumos) {
-      h += x.ok ? `<div class="mini"><div class="n">${esc(x.nome)}</div><div class="v">R$ ${br(x.valor)}</div><div class="q">${esc(x.unidade)} · ${esc(x.data)}</div><div class="q">${SELO.c} ${esc(x.fonte)}</div></div>`
-        : `<div class="mini"><div class="n">${esc(x.nome)}</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(x.fonte)} bloqueou o robô</div></div>`;
+      h += x.ok ? `<div class="mini"><div class="n">${esc(x.nome)}</div><div class="v">${x.moeda || "R$"} ${br(x.valor, x.casas ?? 2)}</div><div class="q">${esc(x.unidade)} · ${esc(x.data)}</div>${x.extra ? `<div class="q">${esc(x.extra)}</div>` : ""}<div class="q">${SELO.c} ${esc(x.fonte)}</div></div>`
+        : `<div class="mini"><div class="n">${esc(x.nome)}</div><div class="sem">🟠 Sem leitura</div><div class="q">${esc(x.fonte)} não respondeu nesta rodada</div></div>`;
     }
     h += `</div><p class="nota">Aviso quando o preço anda ${br(g.insumo, 1)}% ou mais.</p></section>`;
   }

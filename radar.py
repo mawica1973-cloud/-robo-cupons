@@ -141,28 +141,53 @@ def cepea(pagina):
     return [(d, num(v)) for d, v in linhas[:15]]
 
 
+MESES = {"jan": 1, "fev": 2, "mar": 3, "abr": 4, "mai": 5, "jun": 6, "jul": 7, "ago": 8, "set": 9,
+         "out": 10, "nov": 11, "dez": 12}
+
+
+def leite():
+    """CEPEA: preço do leite ao produtor por estado; usa a linha BRASIL (e SP ao lado)."""
+    html = get("https://www.cepea.esalq.usp.br/br/indicador/leite.aspx").text
+    tab = re.search(r'id="imagenet-indicador1".*?</table>', html, re.S)
+    if not tab:
+        raise ValueError("tabela não encontrada")
+    linhas = re.findall(r"<td>\s*([a-z]{3})/(\d{2})\s*</td>\s*<td>\s*([A-Z]+)\s*</td>\s*<td>\s*([\d.,]+)\s*</td>", tab.group(0))
+    brasil = [(f"{m}/{a}", num(v)) for m, a, uf, v in linhas if uf == "BRASIL"]
+    sp = [num(v) for m, a, uf, v in linhas if uf == "SP"]
+    if not brasil:
+        raise ValueError("linha BRASIL não encontrada")
+    return {"nome": "Leite ao produtor", "valor": brasil[0][1], "data": brasil[0][0], "unidade": "R$/litro, média Brasil",
+            "extra": f"SP: R$ {br(sp[0], 4)}" if sp else "", "fonte": "CEPEA",
+            "serie": [v for _, v in reversed(brasil)], "ok": True, "casas": 4}
+
+
+def cacau():
+    """Preço internacional do cacau (FMI, mensal), via FRED: série PCOCOUSDM em US$/tonelada."""
+    txt = get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOCOUSDM").text
+    linhas = [l.split(",") for l in txt.strip().splitlines()[1:] if l.split(",")[1] not in ("", ".")]
+    if not linhas:
+        raise ValueError("série vazia")
+    d, v = linhas[-1]
+    mes = datetime.strptime(d, "%Y-%m-%d").strftime("%m/%Y")
+    return {"nome": "Cacau (mercado internacional)", "valor": float(v), "data": mes, "unidade": "US$/tonelada, média do mês",
+            "fonte": "FMI via FRED", "serie": [float(x) for _, x in linhas[-12:]], "ok": True, "casas": 0, "moeda": "US$"}
+
+
 def insumos():
     itens = []
-    fontes = [("Açúcar cristal", "acucar", "R$/saca 50 kg", "CEPEA"),
-              ("Leite ao produtor", "leite", "R$/litro", "CEPEA")]
-    for nome, pag, unid, fonte in fontes:
+    try:
+        s = cepea("acucar")
+        itens.append({"nome": "Açúcar cristal", "valor": s[0][1], "data": s[0][0], "unidade": "R$/saca 50 kg",
+                      "fonte": "CEPEA", "serie": [v for _, v in reversed(s)], "ok": True, "casas": 2})
+    except Exception as e:
+        log("Insumo Açúcar: sem leitura —", str(e)[:150])
+        itens.append({"nome": "Açúcar cristal", "ok": False, "fonte": "CEPEA", "erro": "sem leitura"})
+    for nome, fonte, f in (("Leite ao produtor", "CEPEA", leite), ("Cacau (mercado internacional)", "FMI via FRED", cacau)):
         try:
-            s = cepea(pag)
-            itens.append({"nome": nome, "valor": s[0][1], "data": s[0][0], "unidade": unid, "fonte": fonte,
-                          "serie": [v for _, v in reversed(s)], "ok": True})
+            itens.append(f())
         except Exception as e:
             log(f"Insumo {nome}: sem leitura —", str(e)[:150])
             itens.append({"nome": nome, "ok": False, "fonte": fonte, "erro": "sem leitura"})
-    try:
-        html = get("https://www.noticiasagricolas.com.br/cotacoes/cacau").text
-        m = re.search(r"Fechamento em ([\d/]+).*?<td[^>]*>([^<]+)</td>\s*<td[^>]*>([\d.,]+)</td>", html, re.S)
-        if not m:
-            raise ValueError("tabela não encontrada")
-        itens.append({"nome": "Cacau", "valor": num(m.group(3)), "data": m.group(1),
-                      "unidade": m.group(2).strip()[:30], "fonte": "Notícias Agrícolas", "serie": [], "ok": True})
-    except Exception as e:
-        log("Insumo Cacau: sem leitura —", str(e)[:150])
-        itens.append({"nome": "Cacau", "ok": False, "fonte": "Notícias Agrícolas", "erro": "sem leitura"})
     return itens
 
 
