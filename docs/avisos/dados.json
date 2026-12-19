@@ -1,15 +1,15 @@
 {
- "atualizado": "19/12/2026 12:03",
+ "atualizado": "19/12/2026 17:20",
  "clima": {
   "status": "quente",
-  "frase": "Semana quente: 6 dias com máxima de 32 °C ou mais. Reforçar estoque.",
+  "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
   "cidades": [
    {
     "nome": "Bebedouro",
     "dias": [
      {
       "dia": "19/12",
-      "max": 30,
+      "max": 33,
       "chuva": 78
      },
      {
@@ -34,7 +34,7 @@
      },
      {
       "dia": "24/12",
-      "max": 36,
+      "max": 35,
       "chuva": 53
      },
      {
@@ -43,7 +43,7 @@
       "chuva": 55
      }
     ],
-    "quentes": 6,
+    "quentes": 7,
     "frios": 0
    },
    {
@@ -51,7 +51,7 @@
     "dias": [
      {
       "dia": "19/12",
-      "max": 31,
+      "max": 32,
       "chuva": 80
      },
      {
@@ -61,31 +61,31 @@
      },
      {
       "dia": "21/12",
-      "max": 33,
+      "max": 32,
       "chuva": 59
      },
      {
       "dia": "22/12",
-      "max": 33,
+      "max": 32,
       "chuva": 52
      },
      {
       "dia": "23/12",
-      "max": 35,
+      "max": 34,
       "chuva": 27
      },
      {
       "dia": "24/12",
-      "max": 36,
+      "max": 35,
       "chuva": 48
      },
      {
       "dia": "25/12",
-      "max": 35,
+      "max": 36,
       "chuva": 41
      }
     ],
-    "quentes": 6,
+    "quentes": 7,
     "frios": 0
    }
   ]
@@ -716,10 +716,10 @@
      "quando": "17/12"
     },
     {
-     "titulo": "Estoques de cacau atingem maior nível em quase três anos e pressionam preços, apesar da previsão de queda de 9,6% na produção mundial",
-     "fonte": "Mercado do Cacau",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTHZXejJfZ3l5aklBN2otdTQyRzFaNlA4SUpxc2dremx4cTU2aTZ5eFBmMzMwaVV0MXFMOU9jb2tVbU1YOHRnQ2FPZUx2MnZpNDBFRnJBbjhINUtUR01RZUUzQzY2Um5jNzduRHBGZzVFczJUbnZfeE1naEVaS1c0ejJVNXlmTDJoNlVQTUIyR1BDb3lSd0dEeW56ZGVuemNIbVdhTHczWEFJb1o5N1RlT29wTlZ2dXFmdHZBd1FCeDJvRW1VbVJnbjZrdFhwUU1PeFNXVmxSdnZsVjN4NHZJYmRqM1dRaFdYRkE2WEhDeW5zRVE?oc=5",
-     "quando": "16/12"
+     "titulo": "Cacau fecha em queda na bolsa de Nova York; café sobe",
+     "fonte": "Globo Rural",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLU9qdGZhVnpEemtjWkoybFYwcjYwamhaQktMSEI3VFhJTlNRY3hZb3JnX1NBdy1mUXJ6b0VZYTNTeHJrRTRLaEZkYzdoZl8zX1ozMVo0N19tYkd1OTAwTU8zR1V6Z0JncWRLTDZ5a3pPRHAwMVJoNFRDN0hLQ25FUFFMdlFEeEd2empMUDZZZzhXNkJtMlkwNnUzOWpmMGtHMjlyNGl2N1haSi1tV1BIQ2ZB0gHAAUFVX3lxTE1ac3UtRVNtQmM0Q2E3eEEwaFUzTi1xZEo2MWJBcXI5dmwzT2QzZENuUVZPaDc0MDNuc0dDcjFXRXlFd2FlTlRyUU11VnoxWUUwa3hvS2MwMk1IcFVRal9tb09NWFphQ1dwbVBOM0xsZTBOSjRIVW1mYUJLRDd4ZmhKM2JIdEY3aUVQaTloNTlzRGVVV3ppNkFrd3NuVEVNSU51M2YyWVNNWkZDTjRRNTR6NTI2V2V1ZVBsajZtWkNzWA?oc=5",
+     "quando": "15/12"
     }
    ]
   },
