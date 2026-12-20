@@ -1,5 +1,5 @@
 {
- "atualizado": "20/12/2026 12:20",
+ "atualizado": "20/12/2026 17:36",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 6 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -14,12 +14,12 @@
      },
      {
       "dia": "21/12",
-      "max": 33,
+      "max": 32,
       "chuva": 55
      },
      {
       "dia": "22/12",
-      "max": 34,
+      "max": 33,
       "chuva": 43
      },
      {
@@ -34,7 +34,7 @@
      },
      {
       "dia": "25/12",
-      "max": 36,
+      "max": 37,
       "chuva": 67
      },
      {
@@ -51,7 +51,7 @@
     "dias": [
      {
       "dia": "20/12",
-      "max": 31,
+      "max": 30,
       "chuva": 75
      },
      {
@@ -81,7 +81,7 @@
      },
      {
       "dia": "26/12",
-      "max": 37,
+      "max": 38,
       "chuva": 21
      }
     ],
@@ -438,7 +438,32 @@
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
     "direcao": "cai"
    },
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Soja dispara em Chicago e encerra semana em alta, enquanto milho mantém estabilidade e trigo recua",
+     "fonte": "Página1News",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQUJnRGJUVUhIR1lWdU9GRzgtM09Cc0ZqZ1l0Z1UyX3lzRFJGUEN5enVOQndjU19CQlpuMVkycUFkbERReTczaEd4bm42V29SM05iM1lVYmM0WFhlQTVDQ2hpSUJUa3BNeWtHTFZRd1B6eUc0THJnUXRFenlycTNvRG9rQklQNm9ZTzZsVXBMX0x5N2paeUNIWFgyWVB2Zk1Kdmszc0wzV2phM21DUDIxbGtydkI1bW55RmgtcTBNMzVsak0?oc=5",
+     "quando": "19/12"
+    },
+    {
+     "titulo": "Soja fecha a semana em alta na bolsa de Chicago",
+     "fonte": "agronoticia.com.br",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzFVZVBpVHEtWVVDNG5hd21Xd2FjcDY2M1VfWm5mUDFrbVVHZzloMEd3RnNuLXp1TVJSRW9PT1FTY2VTWC10alA1R3FmMjRMcGE1cDNBRm1LNWVzaU0yUUY4djJtcUc1eERLcjhHWHNUdmpqWVZETWdkQ3p3RThrNU1oUmJ0TTk3OEozU0ZNaWpvNnBhaWhSLQ?oc=5",
+     "quando": "19/12"
+    },
+    {
+     "titulo": "FECHAMENTO DE MERCADO - Soja sobe e milho encerra estável em Chicago; no mercado do boi, novilha perde força",
+     "fonte": "Notícias Agrícolas",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOF9oVFdGcXhQODlfMDN3TEZlN2pGSzJRaVFNUFl3cy12M2lnRk85UDRxN0NlSDg1dm43MS1IVTY3OTMwNFAxVE05aVhxbGRzZ3lMUzVDbWJHZXR6VmtiN3NWNEI2d1RZbWJJSngxREFiaVg0YTM4bjQ5TmZZX2U1OUYyOW9WQTV4eFNpaGp5WTBCRGxkNXhWcEEwT3Z1VTFkM3pzSXdvekxIWTFIaWt5cWoxOVoyZmdTdDR6bW0zblRwZnlnemdFQnJGbFVZNVRhdllyN3VkYm40MWlhdGtkQkVzcXM1cnZ0YmpfVEpOcEJ6VWYyN0gyadIB_gFBVV95cUxQTVBnV0NHUS0yaGRSZWk5T1FlcGZscS1yQ2Ryb0M3dFJhdG5LSGF0Q1dwdHBmRl9HMHRORlZZMjFUa1ZPZHFQbDY2RFE2Q2ZMRmpYSFRLZ1pvZWNIbGZfamlVdUlWT015VWsxelNDRElJMlhOV3FPcS1kSUZISkxPdDlLZnNaTDBuTTFjbFQxSDhnNnF6cHc3NkFXT1JiTkVkZ3ZBcWRfQ2kzV19UQUhqWTR2eWVpM29PNDR5bXIwc1BLZXhmeWctazhVWFdtNnpmMng2U2dLemhXYXRRZnZIcG5yOVRoSjdTSldyYm5hQ1FTZ2ZPZEpyRG1xTnhtZw?oc=5",
+     "quando": "18/12"
+    },
+    {
+     "titulo": "Soja recua até R$ 5 por saca no Brasil, dólar cai e Conab projeta safra de 181,6 milhões de toneladas",
+     "fonte": "Portal do Agronegócio",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN2FDVUhnYWlsazk2NkNzT2JPN3N6eGJfeHpaN09MdTZwc19JM1REV25xSG1vcjVSMllfYjkwcUNPTTFqS2lleElBM2dlZFNoMWRBVGlYMzBMSU53WlV3NHpsdnIzQUFNME9ZYVgyNmlZbXJsR0hXSDhEWlptNnp3UEN3aklQUll1c05QcmJ0VGgzcFBzQTdkQi1PZllBNFVMR1llOTFPM1FrU1BsLWZ0RWQ5b0JnSUZyaXlkMzZuU3BtZnFlYkczc3pZTXd0bTIzZlBnRm9zOWpJWGFhZ2Z4bVJJX1dfdlZlLS1kQm9HbC1yZnF4bVln?oc=5",
+     "quando": "18/12"
+    }
+   ]
   },
   {
    "id": "acucar",
@@ -610,7 +635,32 @@
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
     "direcao": "cai"
    },
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Açúcar fecha misto em Nova Iorque e Londres com dólar valorizado limitando ganhos",
+     "fonte": "Notícias Agrícolas",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONDRZbVgwWk0xbmowT3IyaTVJaTRwYlBIamhGNUg2QS1wZXZ1VXVPV3Q1VHRoeThkanBJa29OeUFEeHM5SEpBbTlROWtRYjlIaUhPX1FRV2UtWFpVOEhuczlQMTBMNEpadkZxNXFNUEZvOUw5dVQ2bzBRblNjbjNkMmlyc2FyMXRzejlFMDN4U3l6VlAzclM4LTZLS1NNTXZ0dENCaXdCaTktbEpQbUZPZEhBVERQRUNXTTJVaHlhNEl1dlNwM2xEZWhQbElLTjBRaEd2Y2htQkxlcWRSM1c1NTVfZE1DQks40gHuAUFVX3lxTFBXeURHOUo0SGtxR05paVc1SFlXNlV5SmxXaF9qU1BGYlpNM3gyRks1VExnR3loNk9JYWFCOUoxRndBRUxKek1jRW1EdDV2SW44b0M0T1JqY0V3UTk2RHFFQlMzR3hZc1dzLWIyNnV5QXM4NXBRakZvMlRnTWlwQnZWdEE0UURKcklUR0RxN1VNWDBjMFhlaGI4UUlwUjdERFhZT1lFUUpnejBMSU91Skx3QzhOVU90MUxUMTM2bS1aQk52LXdGUE9XUzJPYzZscmhoMHRFWUZLUkpkS2lrWnFqazF5c0IyV0o4RWxSYXc?oc=5",
+     "quando": "18/12"
+    },
+    {
+     "titulo": "Açúcar dispara em Nova York e Londres, e preço do cristal acumula alta de 4,03% em dezembro no Brasil",
+     "fonte": "NX1",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV0RlTTZpLUh1X3dXYmJKa2hpZ0p3S21qVzRfS2NnUU91aGF6QnVsdlFLUTVzNlZmOTNxaDFycklWNGExYk56YUl2bHU2dGxMSGtBYjRQS3hSWEw0OEFKMVNxTlNXbW40WDR4M2lIdWs0bWZmcmlTYjMzTHZaSFBZVTNfS0RVVjZieDFQSkE3Ulh5Ym9Sc01MMmp2MllFTHdwZU80by1qdTdtRXVWTmNNeGhVaXVscnRsOFBpTTdTWndGalRneTlUbA?oc=5",
+     "quando": "18/12"
+    },
+    {
+     "titulo": "Açúcar sobe mais de 1% com perspectiva de aumento das importações indianas",
+     "fonte": "Revista RPA NEWS",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejJWeFVETmVmQWFLaFhIY0M5Z2NTZFlKVE5DVmROd1gxbFI4aG1GUGNXbmEzNWs1YUkxZ3k2ZFpwNFJwSkc0bVJSbWxEUUlqaFJqZFh1LW9PbC05S2d1QTlCT2c0eVNWcHNBbDQzZGlZLTBVMGpxODE0eXV5ZUx3SzBkQXhBbG15MGRud0ZaWTBVUU5zSWRtd2MzMTluZ2FIQURRUGpjUQ?oc=5",
+     "quando": "18/12"
+    },
+    {
+     "titulo": "Café arábica sobe com preocupações sobre a próxima safra; açúcar também registra alta Por Reuters",
+     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeEVyay1hbUt4SU43Z19Ud255NEVoYzFXOFBLVEtCeVN1aXM1bGRzckNLUTZ0VGY4OU1GRlo4LTBIUVdGc1c2SmJJcW8tY0NMdENZQjJJS2dqZ1JNM1ppQXczc2kzU0FsYUtXREJneWs4eDdZUFlCZU5yTnc4Mk1MX1gxdDk5TjR1RVBObnhlOUZLbjhUeVA5T2N1TEM3YXljdks3T3pxMi1HZnFrRF9wQ0NiSGZjd3lnVnZLNW1tVzFoOXBERVo1R2o3dDVOSlY2elVjODd3?oc=5",
+     "quando": "17/12"
+    }
+   ]
   },
   {
    "id": "cacau",
