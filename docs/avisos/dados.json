@@ -1,5 +1,5 @@
 {
- "atualizado": "19/12/2026 17:20",
+ "atualizado": "20/12/2026 03:36",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -8,39 +8,39 @@
     "nome": "Bebedouro",
     "dias": [
      {
-      "dia": "19/12",
-      "max": 33,
-      "chuva": 78
-     },
-     {
       "dia": "20/12",
       "max": 32,
-      "chuva": 76
+      "chuva": 74
      },
      {
       "dia": "21/12",
-      "max": 32,
-      "chuva": 59
+      "max": 33,
+      "chuva": 61
      },
      {
       "dia": "22/12",
-      "max": 32,
-      "chuva": 37
+      "max": 34,
+      "chuva": 40
      },
      {
       "dia": "23/12",
-      "max": 35,
-      "chuva": 27
+      "max": 36,
+      "chuva": 37
      },
      {
       "dia": "24/12",
       "max": 35,
-      "chuva": 53
+      "chuva": 59
      },
      {
       "dia": "25/12",
-      "max": 36,
-      "chuva": 55
+      "max": 37,
+      "chuva": 61
+     },
+     {
+      "dia": "26/12",
+      "max": 37,
+      "chuva": 41
      }
     ],
     "quentes": 7,
@@ -50,42 +50,42 @@
     "nome": "Ribeirão Preto",
     "dias": [
      {
-      "dia": "19/12",
-      "max": 32,
-      "chuva": 80
-     },
-     {
       "dia": "20/12",
-      "max": 32,
-      "chuva": 84
+      "max": 31,
+      "chuva": 76
      },
      {
       "dia": "21/12",
       "max": 32,
-      "chuva": 59
+      "chuva": 47
      },
      {
       "dia": "22/12",
-      "max": 32,
-      "chuva": 52
+      "max": 33,
+      "chuva": 42
      },
      {
       "dia": "23/12",
       "max": 34,
-      "chuva": 27
+      "chuva": 20
      },
      {
       "dia": "24/12",
       "max": 35,
-      "chuva": 48
+      "chuva": 61
      },
      {
       "dia": "25/12",
       "max": 36,
-      "chuva": 41
+      "chuva": 49
+     },
+     {
+      "dia": "26/12",
+      "max": 37,
+      "chuva": 32
      }
     ],
-    "quentes": 7,
+    "quentes": 6,
     "frios": 0
    }
   ]
@@ -297,7 +297,7 @@
     "ok": true
    },
    "int": {
-    "valor": 1271.25,
+    "valor": 1269.0,
     "data": "18/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
@@ -362,7 +362,7 @@
      1240.5,
      1242.0,
      1259.5,
-     1271.25
+     1269.0
     ],
     "datas": [
      "25/09",
@@ -426,13 +426,13 @@
      "17/12",
      "18/12"
     ],
-    "var30": 4.479145264023012,
-    "var1": 0.9329098848749504
+    "var30": 4.29422642284775,
+    "var1": 0.7542675664946408
    },
-   "paridade": 2.653479318900375,
+   "paridade": 2.6487828953270998,
    "prev": {
-    "pct": -6.304144002639022,
-    "curva": -3.264503441494592,
+    "pct": -6.1380165983883845,
+    "curva": -3.0929866036249014,
     "dolar": -3.1422183885788666,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
@@ -446,12 +446,6 @@
      "quando": "19/12"
     },
     {
-     "titulo": "Soja recupera força nas bolsas",
-     "fonte": "Agrolink",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFptYkVUZk0xNFR3Tk45NGp5TG5MUnhQcV8xcFVCcHd2eHpWUGFsWTdhdE5hMkhCM1Fudk5nelMwTnU1d3VCY1JJbXhjVUVZLWpza0lPN2owaEFnT1NhalE0N2FycUJlcWRHSlFSUEhidzRuWnNCYnhFemlRVzZES2J2M3lPZw?oc=5",
-     "quando": "18/12"
-    },
-    {
      "titulo": "FECHAMENTO DE MERCADO - Soja sobe e milho encerra estável em Chicago; no mercado do boi, novilha perde força",
      "fonte": "Notícias Agrícolas",
      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOF9oVFdGcXhQODlfMDN3TEZlN2pGSzJRaVFNUFl3cy12M2lnRk85UDRxN0NlSDg1dm43MS1IVTY3OTMwNFAxVE05aVhxbGRzZ3lMUzVDbWJHZXR6VmtiN3NWNEI2d1RZbWJJSngxREFiaVg0YTM4bjQ5TmZZX2U1OUYyOW9WQTV4eFNpaGp5WTBCRGxkNXhWcEEwT3Z1VTFkM3pzSXdvekxIWTFIaWt5cWoxOVoyZmdTdDR6bW0zblRwZnlnemdFQnJGbFVZNVRhdllyN3VkYm40MWlhdGtkQkVzcXM1cnZ0YmpfVEpOcEJ6VWYyN0gyadIB_gFBVV95cUxQTVBnV0NHUS0yaGRSZWk5T1FlcGZscS1yQ2Ryb0M3dFJhdG5LSGF0Q1dwdHBmRl9HMHRORlZZMjFUa1ZPZHFQbDY2RFE2Q2ZMRmpYSFRLZ1pvZWNIbGZfamlVdUlWT015VWsxelNDRElJMlhOV3FPcS1kSUZISkxPdDlLZnNaTDBuTTFjbFQxSDhnNnF6cHc3NkFXT1JiTkVkZ3ZBcWRfQ2kzV19UQUhqWTR2eWVpM29PNDR5bXIwc1BLZXhmeWctazhVWFdtNnpmMng2U2dLemhXYXRRZnZIcG5yOVRoSjdTSldyYm5hQ1FTZ2ZPZEpyRG1xTnhtZw?oc=5",
@@ -461,6 +455,12 @@
      "titulo": "Soja recua até R$ 5 por saca no Brasil, dólar cai e Conab projeta safra de 181,6 milhões de toneladas",
      "fonte": "Portal do Agronegócio",
      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN2FDVUhnYWlsazk2NkNzT2JPN3N6eGJfeHpaN09MdTZwc19JM1REV25xSG1vcjVSMllfYjkwcUNPTTFqS2lleElBM2dlZFNoMWRBVGlYMzBMSU53WlV3NHpsdnIzQUFNME9ZYVgyNmlZbXJsR0hXSDhEWlptNnp3UEN3aklQUll1c05QcmJ0VGgzcFBzQTdkQi1PZllBNFVMR1llOTFPM1FrU1BsLWZ0RWQ5b0JnSUZyaXlkMzZuU3BtZnFlYkczc3pZTXd0bTIzZlBnRm9zOWpJWGFhZ2Z4bVJJX1dfdlZlLS1kQm9HbC1yZnF4bVln?oc=5",
+     "quando": "18/12"
+    },
+    {
+     "titulo": "Soja fecha a semana em alta na bolsa de Chicago",
+     "fonte": "Globo Rural",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHdHLXAxbTBCdGs4UVFDUFVqMDhhTWpSNGlxMjlKQ2g3d0N1TDE4WmlXMFZ5LXhQRjlycHVGOW5BZUlsZ3NtODRsVXdWaWYxQ0t0eXA3ZFBSdkJqNnZHQVZJaVZRTi1KMVpKdE1sRmozYUU0Q3NYOG91M0VSNFhwX2xHZFFkNFNLRkd5a1ZneTVtVUN5M1o4dmxrMXJreldmY093X01SdzY5T0XSAboBQVVfeXFMTk9MckNnUW9QVkNmWWdXM0FqeFV6eE5QTW1faGtvZ1Y1Q1BmeFlIMVo1dmtwM1E3S201OTFqdDYwNW1uV21QN1dlUzE5c3VqUGdQcE00SDBhclRFVmQybEUwOWdXTjMwNzJYdU9hYkdnYkZGZjZmMVZmWW92c25GclFMVThzZ3hSbEk1VkxiSWowSTBXWUZPTnl4SzF2Q0NRWVVYY3AzVHd4UTY4NVg0M2NFcFh2WGdjQXRB?oc=5",
      "quando": "18/12"
     }
    ]
@@ -494,7 +494,7 @@
     "ok": true
    },
    "int": {
-    "valor": 17.75,
+    "valor": 17.760000228881836,
     "data": "18/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
@@ -559,7 +559,7 @@
      17.450000762939453,
      17.549999237060547,
      17.760000228881836,
-     17.75
+     17.760000228881836
     ],
     "datas": [
      "25/09",
@@ -623,13 +623,13 @@
      "17/12",
      "18/12"
     ],
-    "var30": -1.607543796063419,
-    "var1": -0.05630759432971893
+    "var30": -1.5521101576248055,
+    "var1": 0.0
    },
-   "paridade": 2.222971808035,
+   "paridade": 2.2242242151830687,
    "prev": {
-    "pct": -4.288136442801449,
-    "curva": -1.1830934336487675,
+    "pct": -4.287501606026711,
+    "curva": -1.182438001773104,
     "dolar": -3.1422183885788666,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
@@ -644,8 +644,8 @@
     },
     {
      "titulo": "Açúcar dispara em Nova York e Londres, e preço do cristal acumula alta de 4,03% em dezembro no Brasil",
-     "fonte": "CONEXÃO MT",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTN5czhVVkVoejdCU1ZFRWhLajdNZzFkZ2sySkxWVzNCMUZSYlpUQVU2dW95YVUyN0lmdmZCSDE3dkxpWHZldVd0NnpjUE5ibXZSLWcwa25DZ3k2dzEyTUtZNGxPUUlxTElOV254NkpjNkwtRHlyX0s0MERObVd3YWdka185X3I0MmpOa3lYcWpfOHRmZVVGMFRTNTVRVmlyUnJUYlpOTE1yQV9lYllFU3EyT2ZOYXVZS2FQTS1qb0didE1YVUVjLWtEbnlZUQ?oc=5",
+     "fonte": "Portal do Agronegócio",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTEtaTVIzUnJKejI2R2owWU4wVVFEUzBKblFKc0k1QTVubnlLd2NnSk1SamxJUDlNUGRpeTZXZzJsMkUweW9GNVY0TVVxbmlHOHZnWTBmYzRPQVJta2ljRnlzdTRMUmhMcEV3RVU5X0FPQVNpaXFWYUdESWdRNWZEVVVHcnNVaXBPU0IyUzVkem9zbjI3ZHQ5NVJ2S3IwZDRsc0IteTNXTWhvOGlBRGVvd3BpNU1YbmFPeVgxUVlscEJtSUpBdnA3THdYOWFFMXUtTHcwQ08tSi1nNGl0V1czRlo4LW42YkFIQkdiV05sNzZZTWxWRjdxcHBfeG9QUFRVVXZSXzhGSks3cV9vN1V2bQ?oc=5",
      "quando": "18/12"
     },
     {
@@ -656,8 +656,8 @@
     },
     {
      "titulo": "Açúcar sobe em Nova York e Londres, e preço do cristal acumula alta de 3,65% em dezembro no Brasil",
-     "fonte": "MINUTO MT",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUd6V09tYl9OLVlIeGk3ZTU1MTNKTjJoYi1ucDNzVm8yelZBdllweEYwX0RRbElGY0ItV1BVekxpblo2UTlnRGRKTVNGRmIxLTZWR2R6dFlYRHoyZEdhdnNydWxkUTUxdHl6MzZJTGRSQTdHTk1QQ3BMVGpSLXpIYzNSX1cyb3NQN2JXdUpyZUg4TFU2cVNENmpXTjlJaWRjVnFxTG9CYmlEcGJGRUdkQnF3eEZ6OWpjVm83R05PZl84Yjg?oc=5",
+     "fonte": "Portal do Agronegócio",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ2tJNS1LVTQ1OWJ2aVlpbm04OGV4ZXc2UmZxNlp3RUZaUlBuUy1idkZjckdzRGptel9Sdk9oZVVGcjBtTXdyZjVEOXk5RjVub3dyTGV5UWxBZkFKWHJrUjROYXhaVFY1T2VMbnB6MXNVZ0lRTTl5X01BbVNkTkhKajhJMFpNbjc0ZHRpVV9tR3pWUlJCMkQ3aFVWZmhRNHNWbm04c0t5Znc4dk9QRWdRMXU3UDllb0MtT0h2UHlNaW8xWEEyYTZTazliTDFBRFNBUVRkLVlDVlpGNGs4RVNUWGtQT1hBZWhzNUlGNG9BRUptSmpESTNMSVZINDBuelZhOE5Qc2pnTlZDWU5M?oc=5",
      "quando": "17/12"
     }
    ]
@@ -689,8 +689,8 @@
    },
    "paridade": 32.141400600000004,
    "prev": {
-    "pct": -4.819854054524308,
-    "curva": -1.7320607988688583,
+    "pct": -4.306292115969567,
+    "curva": -1.201838105337575,
     "dolar": -3.1422183885788666,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
