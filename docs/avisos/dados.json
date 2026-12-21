@@ -1,91 +1,91 @@
 {
- "atualizado": "20/12/2026 17:36",
+ "atualizado": "21/12/2026 04:22",
  "clima": {
   "status": "quente",
-  "frase": "Semana quente: 6 dias com máxima de 32 °C ou mais. Reforçar estoque.",
+  "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
   "cidades": [
    {
     "nome": "Bebedouro",
     "dias": [
      {
-      "dia": "20/12",
-      "max": 31,
-      "chuva": 84
-     },
-     {
       "dia": "21/12",
-      "max": 32,
-      "chuva": 55
+      "max": 33,
+      "chuva": 71
      },
      {
       "dia": "22/12",
-      "max": 33,
-      "chuva": 43
+      "max": 35,
+      "chuva": 33
      },
      {
       "dia": "23/12",
-      "max": 36,
-      "chuva": 29
+      "max": 37,
+      "chuva": 18
      },
      {
       "dia": "24/12",
-      "max": 37,
-      "chuva": 59
+      "max": 38,
+      "chuva": 61
      },
      {
       "dia": "25/12",
-      "max": 37,
-      "chuva": 67
+      "max": 38,
+      "chuva": 61
      },
      {
       "dia": "26/12",
       "max": 37,
-      "chuva": 31
+      "chuva": 39
+     },
+     {
+      "dia": "27/12",
+      "max": 39,
+      "chuva": 15
      }
     ],
-    "quentes": 6,
+    "quentes": 7,
     "frios": 0
    },
    {
     "nome": "Ribeirão Preto",
     "dias": [
      {
-      "dia": "20/12",
-      "max": 30,
-      "chuva": 75
-     },
-     {
       "dia": "21/12",
-      "max": 32,
-      "chuva": 55
+      "max": 33,
+      "chuva": 47
      },
      {
       "dia": "22/12",
-      "max": 33,
-      "chuva": 51
+      "max": 34,
+      "chuva": 33
      },
      {
       "dia": "23/12",
-      "max": 35,
-      "chuva": 26
+      "max": 36,
+      "chuva": 16
      },
      {
       "dia": "24/12",
-      "max": 36,
-      "chuva": 42
+      "max": 37,
+      "chuva": 47
      },
      {
       "dia": "25/12",
       "max": 37,
-      "chuva": 58
+      "chuva": 63
      },
      {
       "dia": "26/12",
       "max": 38,
-      "chuva": 21
+      "chuva": 29
+     },
+     {
+      "dia": "27/12",
+      "max": 40,
+      "chuva": 14
      }
     ],
-    "quentes": 6,
+    "quentes": 7,
     "frios": 0
    }
   ]
@@ -297,13 +297,12 @@
     "ok": true
    },
    "int": {
-    "valor": 1269.0,
-    "data": "18/12",
+    "valor": 1289.5,
+    "data": "21/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
     "ok": true,
     "serie": [
-     1319.0,
      1288.25,
      1297.75,
      1293.0,
@@ -362,10 +361,10 @@
      1240.5,
      1242.0,
      1259.5,
-     1269.0
+     1271.25,
+     1289.5
     ],
     "datas": [
-     "25/09",
      "28/09",
      "29/09",
      "30/09",
@@ -424,15 +423,16 @@
      "15/12",
      "16/12",
      "17/12",
-     "18/12"
+     "18/12",
+     "21/12"
     ],
-    "var30": 4.29422642284775,
-    "var1": 0.7542675664946408
+    "var30": 6.790890269151138,
+    "var1": 1.4355948869223205
    },
-   "paridade": 2.6487828953270998,
+   "paridade": 2.6915725323280495,
    "prev": {
-    "pct": -6.1380165983883845,
-    "curva": -3.0929866036249014,
+    "pct": -6.6161791481974985,
+    "curva": -3.586661496704149,
     "dolar": -3.1422183885788666,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
@@ -494,7 +494,7 @@
     "ok": true
    },
    "int": {
-    "valor": 17.760000228881836,
+    "valor": 17.75,
     "data": "18/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
@@ -559,7 +559,7 @@
      17.450000762939453,
      17.549999237060547,
      17.760000228881836,
-     17.760000228881836
+     17.75
     ],
     "datas": [
      "25/09",
@@ -623,13 +623,13 @@
      "17/12",
      "18/12"
     ],
-    "var30": -1.5521101576248055,
-    "var1": 0.0
+    "var30": -1.607543796063419,
+    "var1": -0.05630759432971893
    },
-   "paridade": 2.2242242151830687,
+   "paridade": 2.222971808035,
    "prev": {
-    "pct": -4.287501606026711,
-    "curva": -1.182438001773104,
+    "pct": -4.288136442801449,
+    "curva": -1.1830934336487675,
     "dolar": -3.1422183885788666,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
@@ -644,20 +644,20 @@
     },
     {
      "titulo": "Açúcar dispara em Nova York e Londres, e preço do cristal acumula alta de 4,03% em dezembro no Brasil",
-     "fonte": "NX1",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV0RlTTZpLUh1X3dXYmJKa2hpZ0p3S21qVzRfS2NnUU91aGF6QnVsdlFLUTVzNlZmOTNxaDFycklWNGExYk56YUl2bHU2dGxMSGtBYjRQS3hSWEw0OEFKMVNxTlNXbW40WDR4M2lIdWs0bWZmcmlTYjMzTHZaSFBZVTNfS0RVVjZieDFQSkE3Ulh5Ym9Sc01MMmp2MllFTHdwZU80by1qdTdtRXVWTmNNeGhVaXVscnRsOFBpTTdTWndGalRneTlUbA?oc=5",
-     "quando": "18/12"
-    },
-    {
-     "titulo": "Açúcar sobe mais de 1% com perspectiva de aumento das importações indianas",
-     "fonte": "Revista RPA NEWS",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejJWeFVETmVmQWFLaFhIY0M5Z2NTZFlKVE5DVmROd1gxbFI4aG1GUGNXbmEzNWs1YUkxZ3k2ZFpwNFJwSkc0bVJSbWxEUUlqaFJqZFh1LW9PbC05S2d1QTlCT2c0eVNWcHNBbDQzZGlZLTBVMGpxODE0eXV5ZUx3SzBkQXhBbG15MGRud0ZaWTBVUU5zSWRtd2MzMTluZ2FIQURRUGpjUQ?oc=5",
+     "fonte": "Portal do Agronegócio",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTEtaTVIzUnJKejI2R2owWU4wVVFEUzBKblFKc0k1QTVubnlLd2NnSk1SamxJUDlNUGRpeTZXZzJsMkUweW9GNVY0TVVxbmlHOHZnWTBmYzRPQVJta2ljRnlzdTRMUmhMcEV3RVU5X0FPQVNpaXFWYUdESWdRNWZEVVVHcnNVaXBPU0IyUzVkem9zbjI3ZHQ5NVJ2S3IwZDRsc0IteTNXTWhvOGlBRGVvd3BpNU1YbmFPeVgxUVlscEJtSUpBdnA3THdYOWFFMXUtTHcwQ08tSi1nNGl0V1czRlo4LW42YkFIQkdiV05sNzZZTWxWRjdxcHBfeG9QUFRVVXZSXzhGSks3cV9vN1V2bQ?oc=5",
      "quando": "18/12"
     },
     {
      "titulo": "Café arábica sobe com preocupações sobre a próxima safra; açúcar também registra alta Por Reuters",
      "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeEVyay1hbUt4SU43Z19Ud255NEVoYzFXOFBLVEtCeVN1aXM1bGRzckNLUTZ0VGY4OU1GRlo4LTBIUVdGc1c2SmJJcW8tY0NMdENZQjJJS2dqZ1JNM1ppQXczc2kzU0FsYUtXREJneWs4eDdZUFlCZU5yTnc4Mk1MX1gxdDk5TjR1RVBObnhlOUZLbjhUeVA5T2N1TEM3YXljdks3T3pxMi1HZnFrRF9wQ0NiSGZjd3lnVnZLNW1tVzFoOXBERVo1R2o3dDVOSlY2elVjODd3?oc=5",
+     "quando": "17/12"
+    },
+    {
+     "titulo": "Açúcar sobe em Nova York e Londres, e preço do cristal acumula alta de 3,65% em dezembro no Brasil",
+     "fonte": "CONEXÃO MT",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlBEREtZZU1EMmlhZTRrYllTV0V4UHRnOWY1UEFXdHp4UXU3RTVKMlEzaVNMdnNFM3RPbVlLcXVZQlZCSS1PMkh5N0FRM3JpWEEwNl9fZmhPNnBtaUpfajBZWlFHZXFRTllGblVLRGs4a1M0U1NuY2lfU0p4Z1ZvbUJZX3lUc2VRS3JfaGl4c1QxYUN3OVU0NkIzRDdBbXd6dnRNNE9UbGM2SEdRaTlvR0FKM2NtSE5telhpTTd4YXBaTFozVERSVTFn?oc=5",
      "quando": "17/12"
     }
    ]
@@ -689,14 +689,20 @@
    },
    "paridade": 32.141400600000004,
    "prev": {
-    "pct": -4.306292115969567,
-    "curva": -1.201838105337575,
+    "pct": -4.819854054524308,
+    "curva": -1.7320607988688583,
     "dolar": -3.1422183885788666,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
     "direcao": "cai"
    },
    "noticias": [
+    {
+     "titulo": "O índice MXV subiu quase 1,5%, com os preços do cacau e do petróleo bruto liderando a alta.",
+     "fonte": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSDVFNXQ2SGRIX2RPOEVUbUJieEk4RG0xMGtWYTlhMnF6T3JHZ1ZKY3VxeWtUUzR4ZXNNOC12UmpCcXZlbWVtbzNxOFc0eURMZ0hJbW5kVmJVbmlzeU1qUlQySXczSVlLS1pRbXFfaTZ3OXR0b3UxeGlRNk1DY29HNjY5cmZORDNieE1RSUd1dGh5S3BR?oc=5",
+     "quando": "21/12"
+    },
     {
      "titulo": "Café arábica atinge máxima de 7 semanas na bolsa ICE; cacau também sobe Por Reuters",
      "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
@@ -714,12 +720,6 @@
      "fonte": "Globo Rural",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVJLRkpSc1VTZ05KeFB5UE5KSmNNRzc0YnM5d1lqT3RYQVRuYVNPNjVZeVh6bnZiemExVUdINm1Ra053VW9ZLVhEdWlWczVQMlVXWUN1bFk5clhfVVJPZ2c4VmpzQXdvS0tZZ1FKT3Bia3NRQkhTOXUtVDMyeUYxclB2djA5Yk9Ub04wbXhNLUs5S3FyTzdKaWdRTGpjUnZfc2xOQjc5YlNxT25oS2s1OXJJR3U1VXROTHZYRFZwdjRnSEFCM3NkOGxn0gHYAUFVX3lxTE1xMUhGS09ocF80QTVqYVpvMEpxWWpkejlWNi10TlkxUFRPWjJHTUpyazlYTW1tWE8tbUFQbzJtU3ZxbG9qbGFOVnNDa20yeW1ZeG5icjJZdUtMS1Iyc0EzaEU4NlBaSnluZHhhdTdQR08zSlp6VUo0TzM0MXJNakZYY3RDdTFEbEFIajVfNFlMZHF4d2ZwN1FKbXVzUzlCd0tIQzNtRmpndlhyYnU3QzZ6a1NJb0IxN01Sb2hmcDRucm8xVXdmOVBWR2tab2E5LUt5NUQ5X1lsdg?oc=5",
      "quando": "17/12"
-    },
-    {
-     "titulo": "Cacau fecha em queda na bolsa de Nova York; café sobe",
-     "fonte": "Globo Rural",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLU9qdGZhVnpEemtjWkoybFYwcjYwamhaQktMSEI3VFhJTlNRY3hZb3JnX1NBdy1mUXJ6b0VZYTNTeHJrRTRLaEZkYzdoZl8zX1ozMVo0N19tYkd1OTAwTU8zR1V6Z0JncWRLTDZ5a3pPRHAwMVJoNFRDN0hLQ25FUFFMdlFEeEd2empMUDZZZzhXNkJtMlkwNnUzOWpmMGtHMjlyNGl2N1haSi1tV1BIQ2ZB0gHAAUFVX3lxTE1ac3UtRVNtQmM0Q2E3eEEwaFUzTi1xZEo2MWJBcXI5dmwzT2QzZENuUVZPaDc0MDNuc0dDcjFXRXlFd2FlTlRyUU11VnoxWUUwa3hvS2MwMk1IcFVRal9tb09NWFphQ1dwbVBOM0xsZTBOSjRIVW1mYUJLRDd4ZmhKM2JIdEY3aUVQaTloNTlzRGVVV3ppNkFrd3NuVEVNSU51M2YyWVNNWkZDTjRRNTR6NTI2V2V1ZVBsajZtWkNzWA?oc=5",
-     "quando": "15/12"
     }
    ]
   },
@@ -772,7 +772,9 @@
   }
  ],
  "concorrentes": [],
- "falhas": [],
+ "falhas": [
+  "Tesouro"
+ ],
  "gatilhos": {
   "quente": 32.0,
   "frio": 22.0,
