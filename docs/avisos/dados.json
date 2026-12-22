@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 16:12",
+ "atualizado": "22/12/2026 04:38",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -8,39 +8,39 @@
     "nome": "Bebedouro",
     "dias": [
      {
-      "dia": "21/12",
-      "max": 34,
-      "chuva": 53
-     },
-     {
       "dia": "22/12",
-      "max": 35,
-      "chuva": 57
+      "max": 36,
+      "chuva": 75
      },
      {
       "dia": "23/12",
       "max": 38,
-      "chuva": 35
+      "chuva": 37
      },
      {
       "dia": "24/12",
       "max": 39,
-      "chuva": 67
+      "chuva": 59
      },
      {
       "dia": "25/12",
-      "max": 36,
-      "chuva": 63
+      "max": 39,
+      "chuva": 59
      },
      {
       "dia": "26/12",
-      "max": 37,
-      "chuva": 58
+      "max": 38,
+      "chuva": 55
      },
      {
       "dia": "27/12",
       "max": 40,
-      "chuva": 32
+      "chuva": 30
+     },
+     {
+      "dia": "28/12",
+      "max": 40,
+      "chuva": 25
      }
     ],
     "quentes": 7,
@@ -50,39 +50,39 @@
     "nome": "Ribeirão Preto",
     "dias": [
      {
-      "dia": "21/12",
-      "max": 33,
-      "chuva": 51
-     },
-     {
       "dia": "22/12",
       "max": 35,
-      "chuva": 55
+      "chuva": 67
      },
      {
       "dia": "23/12",
-      "max": 37,
-      "chuva": 19
+      "max": 36,
+      "chuva": 20
      },
      {
       "dia": "24/12",
-      "max": 37,
-      "chuva": 38
+      "max": 36,
+      "chuva": 25
      },
      {
       "dia": "25/12",
-      "max": 38,
-      "chuva": 51
+      "max": 39,
+      "chuva": 42
      },
      {
       "dia": "26/12",
-      "max": 37,
-      "chuva": 47
+      "max": 38,
+      "chuva": 29
      },
      {
       "dia": "27/12",
       "max": 40,
-      "chuva": 26
+      "chuva": 36
+     },
+     {
+      "dia": "28/12",
+      "max": 39,
+      "chuva": 18
      }
     ],
     "quentes": 7,
@@ -273,12 +273,11 @@
    "nome": "Soja",
    "icone": "ti-plant-2",
    "nac": {
-    "valor": 165.59,
-    "data": "18/12/2026",
+    "valor": 165.56,
+    "data": "21/12/2026",
     "unidade": "R$/saca 60 kg, Paranaguá",
     "fonte": "CEPEA",
     "serie": [
-     165.1,
      164.02,
      166.14,
      165.91,
@@ -292,18 +291,18 @@
      165.91,
      166.45,
      163.17,
-     165.59
+     165.59,
+     165.56
     ],
     "ok": true
    },
    "int": {
-    "valor": 1293.0,
-    "data": "21/12",
+    "valor": 1289.75,
+    "data": "22/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
     "ok": true,
     "serie": [
-     1288.25,
      1297.75,
      1293.0,
      1284.0,
@@ -362,10 +361,10 @@
      1242.0,
      1259.5,
      1271.25,
-     1293.0
+     1295.25,
+     1289.75
     ],
     "datas": [
-     "28/09",
      "29/09",
      "30/09",
      "01/10",
@@ -424,15 +423,16 @@
      "16/12",
      "17/12",
      "18/12",
-     "21/12"
+     "21/12",
+     "22/12"
     ],
-    "var30": 7.080745341614906,
-    "var1": 1.710914454277286
+    "var30": 5.652262953102601,
+    "var1": -0.42462845010615713
    },
-   "paridade": 2.6965976191118997,
+   "paridade": 2.689819628189925,
    "prev": {
-    "pct": -5.923727091493502,
-    "curva": -3.789636504253674,
+    "pct": -5.952018300299978,
+    "curva": -3.8185694902112814,
     "dolar": -2.218150425483193,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
@@ -440,27 +440,27 @@
    },
    "noticias": [
     {
-     "titulo": "Dólar impulsiona preço da soja no Brasil em 2026",
-     "fonte": "Rádio Tropical FM 99.1",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZW80UU44Z3hNVDg1TWxpOE9uX2cwN09zVXRsVUNHWGtNQ0t4NW8zbVNaXzVSWXdRdkNLX0RFUzNDZzE5MldVNFRqeEVlb3N3bXJWYTEtMDdGZEFtbHJja29QVkIzZlNuRGNCdzdoaEJmV0RQcVE3anM0SkQweVJRQnpKMWpLd2FGdFFZUA?oc=5",
+     "titulo": "Soja avança na bolsa de Chicago com previsões climáticas adversas no Brasil",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OcVE4X3puS0hjMU1CT3dnb3lsbDFfV2Y1c0taSGo2MzhaSy1rdzdRVXlFY0s5N3ZVU1NZWEhybWUyaXNIcTRBZWZsdnlNOTRSVjdsUHBTU0d2c3JjMGdBZGVEbmE5Mkw2V2tWWEpnVE0?oc=5",
      "quando": "21/12"
     },
     {
-     "titulo": "Dólar forte faz preço da soja atingir maior valor desde 2023 no Brasil",
-     "fonte": "bra1.com.br",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1RVbXdKaDFqc3pBUG9uM1d6X3M1cUxIZG9aak0zWXFDbmJlYmtYQU8xVG1vSm12Qy16YU8ya3htbTB4cEcyV3ppU0ZIYW5DdjNuemNJTGlKNGVMTklMN29fYTB6WHhLeE5TRzlPejdEdzNxbENjem5fTzNTWTBDdDlISExvSU5iRUZxQzJnbGl2ekJEem5McEJROVpnaUNoUmE3bVppYnZPOG42RkRIUVBCOEJFODQ?oc=5",
+     "titulo": "Expectativas de Safra Brasileira Impulsionam Preços da Soja na Bolsa de Chicago",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWNCZmJ0SnpUVGQ2UENZMlZ0STQwT1JrejJSLS0zNXNWUVhxNWozTkZULUdXTGtZNG91WjEzaXBYY295SVVENkQtYUlvZWQ5b0hJSW9DdVNLWEVNYy1mNFdkM3FnYnFRbUZjUVlFRHBMd3lQYmhNM0x0Q1U5MGQxdnBZN2phN1A1cDBmQ2Jxel9jTHdad1E?oc=5",
      "quando": "21/12"
     },
     {
-     "titulo": "Soja em Chicago sobe com demanda firme e atenção ao clima e à reforma tributária",
-     "fonte": "www.bra1.com.br",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZHNEZ2FTakJwd0FYM1ZUMGJ0OFNDb2hWNlcxY0tIbWhlN3Bjb3Zoam5abUxmalR3dFc2N2M2NXdBSVR6NVZnZldSMFRrN2wzNi1zMXFtU3Y1eU5OQjhvOWMybnU5QmFqQUM5M2xNcDRQWlVycXVud1M3ZnIweG82dHY4RlNaVjZuMHA3Zi05QTE5TVlseW9GZGtRVHNMX0xUMEZJZmJVdHh5cnd0RTV4RXg2cXR5US1la2JhcDhsQk9Lc2FP?oc=5",
+     "titulo": "A soja atingiu em Chicago seu maior preço em mais de dois meses devido ao clima no Brasil",
+     "fonte": "Data Portuaria",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWXhiajJ1bmdzRTMzV056ZXF0T2NQSUJQZVFlZUpCeW80eGJlQ2VnNWc3Z3RyNkZrUHJWbU5WNk5SSi1MbjlFRnAyeG1US0wtcTVDeU1yanZGWWxnaldNakJlVlRucHExclc5UlZGLTlpeFNJcXNnZ3A2YzRoeFpZc0ZDYU9uYmlsOF9jZlktM0FwUnNPQ2NYVEVCLXhwcFVOWHdRLXRDa1k5Vm0tdFBBLXZMTGlRODZvTDVwYWNFYU9vdGd6Q2dnSA?oc=5",
      "quando": "21/12"
     },
     {
-     "titulo": "Soja amplia rali em Chicago nesta 2ª feira, com alta de mais de 25 pontos e julho acima dos US$ 13/bushel",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUFpYVDZjT1RBQWFGZklzbHZlMnJGZjFEOXdzVDBIZUVPYUxpN0lDSEhHamE0NTFybHlIcmJQODdESFBTMDVNaTBRblA4Um5URWkwYjFHQzNBdGFFbjBjWmJUVHJsR3hvOTlaMjk4bXNVOXVVbkhCMFZfVHF5TENqRi1wTHRXa0c1TmVGc3J0WWJ2NWJyTWhPVWdBLTRYUEtFemdqZUEwZ0Zta2R3c3UxTndQa3pvZVN0Q0JkUGRiVW4zWlJhb0gtdFh0MTd4eDNZeXFTUm1zQm43TzI2anZsTk9yLVZPbUVkWTk0WS1yTW9sMjRKbG9NS9IB_gFBVV95cUxOdkdzVEtISjB3M2tCNVp3UGxSczlLRDcwaVRVMTdRa0YxQWpZTGZFZU5LbTlKVnJOaVEySUVRWUtGWUVRM1RNMFJ1Q3JzUE1qWHJ3anNCempqaW1rdk1zSi1aWkY5WlZlNjU0SnA5VkNESVp2dng2RkZLWTFZeDhSYjZXNjE2UThMdkNNa2NpdEI5SDBtRXVncncxM3UydVRmWmdjWFJBM0s4alhuVjNXbnIta2lIZ1ZZcE9qSUFNV0RSS05pTW44T1daQjhkSTBPNVM3dmxhRVpqMm1pNTBtMWVGNVdobk1vSlhObndZZS11TFpHR2laekRlNlo3dw?oc=5",
+     "titulo": "Soja fecha em forte alta em Chicago, com suporte do clima no Brasil e da demanda norte-americana",
+     "fonte": "Canal Rural",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZUg5bTUweUhYZHdfYzI5aFZia29sXy1KN0x5a3pnUERpRklOSTB2eVdNczBrTjVnQndRYk1pUmpVQ2FCc21pTVNVcmozMXdCTW9MQVNRX0pYczl3cEtfb0VfY1UxZGhRZzZBckp0MU1vSjRqUDk0R0c5amNWUFpIYUNhQjZGWUNicHl4WHoxODh3c0szLXpiRjN5S0FKY0dkdG1OTmpzX1h2a3ZnVmRZMDlmTE55cnBQekl5SlVaSWVOMFB6aUpNVTlZei1RUXQ5c0Q2ZmZuZlMxODhOcDV4cDJpN0hKbFN4ai04ZTJGQQ?oc=5",
      "quando": "21/12"
     }
    ]
@@ -470,12 +470,11 @@
    "nome": "Açúcar",
    "icone": "ti-cube",
    "nac": {
-    "valor": 139.78,
-    "data": "18/12/2026",
+    "valor": 139.2,
+    "data": "21/12/2026",
     "unidade": "R$/saca 50 kg, cristal SP",
     "fonte": "CEPEA",
     "serie": [
-     132.37,
      133.42,
      133.66,
      134.29,
@@ -489,12 +488,13 @@
      136.04,
      137.2,
      137.7,
-     139.78
+     139.78,
+     139.2
     ],
     "ok": true
    },
    "int": {
-    "valor": 17.549999237060547,
+    "valor": 17.559999465942383,
     "data": "21/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
@@ -559,7 +559,7 @@
      17.549999237060547,
      17.760000228881836,
      17.75,
-     17.549999237060547
+     17.559999465942383
     ],
     "datas": [
      "28/09",
@@ -623,13 +623,13 @@
      "18/12",
      "21/12"
     ],
-    "var30": 2.2727237361092003,
-    "var1": -1.126764861630722
+    "var30": 2.3310001287126885,
+    "var1": -1.0704255439865757
    },
-   "paridade": 2.19606697101084,
+   "paridade": 2.197318319917088,
    "prev": {
-    "pct": -2.6638792486092466,
-    "curva": -0.45584004093355096,
+    "pct": -2.71931111168372,
+    "curva": -0.5125293583433524,
     "dolar": -2.218150425483193,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
@@ -643,6 +643,12 @@
      "quando": "21/12"
     },
     {
+     "titulo": "Cacau em Londres atinge maior cotação em três meses e meio; açúcar recua",
+     "fonte": "Portal do Holanda",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNakZ4ZmVYVTJCdVkwTUFfQ09vZEpQLWZmRy1RYUZqSUZFRTkwVlFpRnltZlJzdlVySzRvSjVKSldXb19BajVJRUtnb3VGdmJWVmZWLXgtZHNPaGxOQXJwNXNMYVh2aTJYOGlQTE5SNGFmU0JzRGV6cUVZNHJ3QXFVc3ZuOXhwcjdtRnhuN3NjQWtzNTNvZWRlUmdSeURIQXF1by1PcDFMVExBTEE1eHVLMjVwOVpPS0h4?oc=5",
+     "quando": "21/12"
+    },
+    {
      "titulo": "Açúcar sobe 5,60% em dezembro no Brasil, e quebra de safra na Índia abre espaço para exportações brasileiras",
      "fonte": "Portal do Agronegócio",
      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQzZQWTBRMWNHdTNtV0tVZkhvSG5tZUZ4VGxrdXZmMU1yWnYwOEsyYl9JbjBXZG9xUHR1ZEVicUY1dmZWdUk4bmR3b1pvTHFSb3NCNEZ5WTdPdF9PWnk4SWctVF93elc4a3RqcUcxLVFJSEd4cjRGNWYtMjZwS2xxeU1CR0JIcENIZGlVc3RiNmZqWGNLV2JJRDBYa1hjVTFNS2hObFo0emc0VVMxbUMzS2t5WXJwMUhtREFOQjFFRUl4bkRrQm1aRlhNQjAxWXBGamFpT3Y4eU9ESWw5U2NBcVBrRkhmbHo1ZzFlbnRSbDU0dHpXb1hUUmp6Y1FwLUxYN005WlozbndaaG41blc0aFBWM2dSejRpc2c?oc=5",
@@ -652,12 +658,6 @@
      "titulo": "Açúcar fecha misto em Nova Iorque e Londres com dólar valorizado limitando ganhos",
      "fonte": "Notícias Agrícolas",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONDRZbVgwWk0xbmowT3IyaTVJaTRwYlBIamhGNUg2QS1wZXZ1VXVPV3Q1VHRoeThkanBJa29OeUFEeHM5SEpBbTlROWtRYjlIaUhPX1FRV2UtWFpVOEhuczlQMTBMNEpadkZxNXFNUEZvOUw5dVQ2bzBRblNjbjNkMmlyc2FyMXRzejlFMDN4U3l6VlAzclM4LTZLS1NNTXZ0dENCaXdCaTktbEpQbUZPZEhBVERQRUNXTTJVaHlhNEl1dlNwM2xEZWhQbElLTjBRaEd2Y2htQkxlcWRSM1c1NTVfZE1DQks40gHuAUFVX3lxTFBXeURHOUo0SGtxR05paVc1SFlXNlV5SmxXaF9qU1BGYlpNM3gyRks1VExnR3loNk9JYWFCOUoxRndBRUxKek1jRW1EdDV2SW44b0M0T1JqY0V3UTk2RHFFQlMzR3hZc1dzLWIyNnV5QXM4NXBRakZvMlRnTWlwQnZWdEE0UURKcklUR0RxN1VNWDBjMFhlaGI4UUlwUjdERFhZT1lFUUpnejBMSU91Skx3QzhOVU90MUxUMTM2bS1aQk52LXdGUE9XUzJPYzZscmhoMHRFWUZLUkpkS2lrWnFqazF5c0IyV0o4RWxSYXc?oc=5",
-     "quando": "18/12"
-    },
-    {
-     "titulo": "Açúcar dispara em Nova York e Londres, e preço do cristal acumula alta de 4,03% em dezembro no Brasil",
-     "fonte": "Portal do Agronegócio",
-     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTEtaTVIzUnJKejI2R2owWU4wVVFEUzBKblFKc0k1QTVubnlLd2NnSk1SamxJUDlNUGRpeTZXZzJsMkUweW9GNVY0TVVxbmlHOHZnWTBmYzRPQVJta2ljRnlzdTRMUmhMcEV3RVU5X0FPQVNpaXFWYUdESWdRNWZEVVVHcnNVaXBPU0IyUzVkem9zbjI3ZHQ5NVJ2S3IwZDRsc0IteTNXTWhvOGlBRGVvd3BpNU1YbmFPeVgxUVlscEJtSUpBdnA3THdYOWFFMXUtTHcwQ08tSi1nNGl0V1czRlo4LW42YkFIQkdiV05sNzZZTWxWRjdxcHBfeG9QUFRVVXZSXzhGSks3cV9vN1V2bQ?oc=5",
      "quando": "18/12"
     }
    ]
@@ -689,37 +689,37 @@
    },
    "paridade": 32.6704804,
    "prev": {
-    "pct": -2.540918865704833,
-    "curva": -0.330090340514246,
+    "pct": -3.237419184077872,
+    "curva": -1.0423905489923557,
     "dolar": -2.218150425483193,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
-    "direcao": "estavel"
+    "direcao": "cai"
    },
    "noticias": [
     {
-     "titulo": "Cacau abre em alta na bolsa de Nova York",
+     "titulo": "Preços do cacau sobem em Nova York devido a clima e oferta reduzida",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IVExFZTVMb2VldklGMzRpNnFpLUJQaktqM1VHdTN1SnBjUXY3M0RYaXAxZ1B0cVhRdmFZTnhOQ0FWWmdzbDNpdXJqS3I3bkNHMW9aRHVHVl82OGtQaXBYX0U1a2xHZ2hrVlU0T3MwQXpBWURHaE1rVG1MUUk?oc=5",
+     "quando": "21/12"
+    },
+    {
+     "titulo": "Preços do Cacau Disparam em NY por Preocupações na África Ocidental",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZU9rb0JVTGhrbER6YnJNOVBvZTJ6bE8tYXQyV2o1YUdMb3BfcGxQUFNSbUVZeFo4Y0dzYmc4MVVGWmNVNHNNbjRqM1l6Wm9MOTBVRFRhTldVZmJLOC1CdHBxVDNNeGJHRlVjMTYwUmFJZ01ReWlkWUdNaW5mXzk0X2xOSEI4Mkx4VWZnUGdWdzlIQjg2cW5NTnZlUVQ?oc=5",
+     "quando": "21/12"
+    },
+    {
+     "titulo": "Cacau sobe 2% em Nova York com El Niño e oferta no radar",
      "fonte": "Globo Rural",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFFZbGlGbFB1cnZuVURMaFJVUGNDamoxVzhJMWttMzVJLUhxb3RGZGJfWVVfQ1ZQQk96ZGVmX2h5Z0d1UU9Mb294b1pob1U0R21mNHNrMUVjcU9HRTAyZW5OUFBSaW1CcVAtYWZucklLaTEyemJDb1hRa3M1WDlWcTdNT19UWENQY0F4SDBNVUdHWHd1UFBOSTF5MFRmZUVPb1HSAbABQVVfeXFMUDVZVktZZG5sUWxNTDZvUVQzT2hzNGhlRGNQa1E2M3RZUWtYUG4yQy0tREVFcW5KSFpWeURSNFM0MDNmaDVSMGppNXVsRzMzSG53TDJWOFdrSkdsQ0hvMkRNWEtxeFRzU1Q5ekl5c0xQMHZHdUxIMnlkS1VoV1kwS3l6bUJyVUx2SnRRUTZiZkpIWkp0NFBjYmF6OTJiY1N4RWg1bnhhZEdoenFNdVpkYlQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWVTeURTSm5PRVlsQVBJakxsWkJkOWhwVjEtTE9lVWw3LW5SWDBqUjJzVEdRYWRwanpDRHNmaW41M3IxYVB6YzNhWnh4QW9hQUV5TDVsU0NzOVlqZXlZQ0lyZzloQ05iVkRleVpkemJpRk9fRlU2d2dxYml0ekkzRV9GdzVrSFFBTlhfeTEza0RLaXdfYVpFdTQzTW1NcTFJREdwUFY4ak5tVFJocHdBa2djTVppbU5ZYnhyZGpkc9IBzgFBVV95cUxNNE5CVGZnWGROOXhTWHFVZEQ3SHlJX1A2YUE2eUN2MXNtRlNZWHRLS3hucXZFRkZyVml4eWdzQXpJZnlzNjdhclJoaTQwVUE1el9Bb2pvUGdDbEc5eDljelhCeFF4UzdZcmtCSlVHWl9lU2d5R2t1Nm5fdXFwSDFOSklRTEgyTUZlWlQ5MWhVVmhub0szU0NTdWt2d0JkSEtqVk1fdC1jdDZaLUZ6X0J1bTU2UU5QcndXT084THlpanJVRDBUbmk1N2NLX3hEdw?oc=5",
      "quando": "21/12"
     },
     {
-     "titulo": "Indústria do chocolate recorre ao mercado financeiro para pagar cacau",
-     "fonte": "SWI swissinfo.ch",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS3pBRlZWM1hhNkh1WExfVUY5UDVjQ05yazVsVkZVdldRWFVmTm42cGFXLUtBMFlCR252bE5YM1R2Mm5INHF4UXNCSm9DN0g3WjBLQ0dCbzItQVRzZ09pck1FVzh4eGZfQktsaUs4c2dnNzl6UkEtekIyeFVDZm5tYUtjNXZYdUxjcktienBaMFMzdklkeEFmX0R3QndEbWhuU09Nelg0SC1jY0pTZDJyX2Jnam1VQTI2alJpRGEybkw0NW9BMlk4YU5HV25ISkZrRzcxT0pqMUdCTXVmZktWUA?oc=5",
+     "titulo": "Cacau sobe 2,42% e alcança maior cotação em dois meses em Nova York",
+     "fonte": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVkhjZmIxTW9oYWhqUmpESi1BRlFTLXM2TmJYMnpTQTBuN3VIM1R6V2IyRW42angwRmNfWDN0RFYyNHhtZnZ5Y1dtbWwxR0JKNUVNd0QwVm81OE16TzRMWlAxSDRFaFlmQ01YTHVyR0pZaDFiOW9jOUJQMmxlSHdWcjU2MzdzYWM4MFBVWlpyYzh2OGc3bmdXSGVCajZjcW5xeXc?oc=5",
      "quando": "21/12"
-    },
-    {
-     "titulo": "O índice MXV subiu quase 1,5%, com os preços do cacau e do petróleo bruto liderando a alta.",
-     "fonte": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSDVFNXQ2SGRIX2RPOEVUbUJieEk4RG0xMGtWYTlhMnF6T3JHZ1ZKY3VxeWtUUzR4ZXNNOC12UmpCcXZlbWVtbzNxOFc0eURMZ0hJbW5kVmJVbmlzeU1qUlQySXczSVlLS1pRbXFfaTZ3OXR0b3UxeGlRNk1DY29HNjY5cmZORDNieE1RSUd1dGh5S3BR?oc=5",
-     "quando": "21/12"
-    },
-    {
-     "titulo": "Café arábica atinge máxima de 7 semanas na bolsa ICE; cacau também sobe Por Reuters",
-     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNk9XckdoMUJPUTBXbVE3aHk1T0pVRHkyd0tOWEJ2NDh0TExfS01JcFNfRkwtRV9VLUFGbklWRXYwN0d3eEpxMDRYZXlCeXBLRHkzY21IYjhCTUR0LTA0bE9sdmZ1c2ZjUkZBU0NUUi1wbnZ1TUo5a0NZbjJsMXJjNFlOM081RG54ZGNwR3NTMFBMN1pzRGxxbUVNOTEzN1lxa3hLMFdxMlFKTjA2OHEzbkJ4ekRrQlRIUHpPblhR?oc=5",
-     "quando": "18/12"
     }
    ]
   },
@@ -745,9 +745,21 @@
    },
    "noticias": [
     {
+     "titulo": "Produtores de leite enfrentam desafios com preços em queda em 2027",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWFVpWEFWWkU5cHd0VnVHQmI4ME5DLWJuUWRMMURwOHlfd2VJX2ZiQ0NkVWNXYk8yajd5M2NPNWNHWU1UQktOZi1xSDFnTHhyQTQwNFQtRGU1Mnd3VUFzNlVYSVN0ZXpWU2Jxam5KRTJnUXVDdHFZYjEzX0E5SzZWX0NmNmpOT2RJcjdCbXZocUttVV9CcERvdUIwVWpuNFk?oc=5",
+     "quando": "21/12"
+    },
+    {
      "titulo": "Importações brasileiras de leite e queijo já superam em dezembro todo o volume adquirido no mesmo mês de 2025",
      "fonte": "Notícias Agrícolas",
      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYTl2cm0wQnY0clEzX25HdDh3UnJwQWozQWh4eFlHa2VaNWV1bDlsLWVVaWFXZ2hyWjRIYWZWdWxWTDhWQUgxZndQajZ6bkgwbDlNeG1EQ0NJVlpVbnpoZ2NCWFk3RTFBUWR4MXVqR3U0NjZlRWJDak5DVjFjV3lxVkNpWGZPbUN5U2RyM1JFaFltMzNFeTRFRVVCODVyT1lCMVVndnEyNVVnb2ZHNlR3MVRjNU9iWTQ5eHQ0SWtyWUFCVGw0RlZTVFZybnFLYTdJem1RcnZ3UlJSZU1LczR6anhrcFNSb1dLRVlmQUx4UFBkZXJrbGN4SFVUVjU1dksyX2Jv0gGIAkFVX3lxTFBCNDZMMUl3a1NWRHZKZGNKZHg0VjUwT0tVaXJZSjlTcUV6dWl3T3FfNXJpVWxVcmFBSmsyQUdFcHBDMG9xWEhsVUlnV1QzY3FPRmVEelc1dVg0ZlR4VG5lQmp4VzFDT3Y5OE5ZbzZKejVqUTRvZWlOSmFTdzJ6WmpMTDFBSUdjSk9wbTNNQ1I1S2xDTlZCa2VkSGItOGRveDZoOUZZM1NaT2hFRFY3QmloNnpScHlINVJlckhhZFFHdjlDVU1mVUtULWowNDA4MjNuMWNkMHBhUXBqWEZ0ZDVDQXpMOWdLVWRtZzlROFplUnVYS0h5ZzVENVplTnN3RmVpdlhiZlgwMQ?oc=5",
+     "quando": "21/12"
+    },
+    {
+     "titulo": "Preço do leite cai ao produtor",
+     "fonte": "Jornal de Beltrão",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vcVlnMGx2RDBqdEdtNHFTNDhQOFJVSmZ1eWt5bER3bHZ4WHhZQjNEcVAtS3RxdVZVcU5Fa1B0aWkwTXVZeC1sMUtmOExwWmhEV195bDIyYk5keENidDNFQ2FQWDNqd19nQS15emJJSUlwcXM4TXhTamM2ZmwwQQ?oc=5",
      "quando": "21/12"
     },
     {
@@ -755,18 +767,6 @@
      "fonte": "Agora Litoral",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnNkODdUS3Z1dUR5aWNNMzZ2dG9vUVJDdGR4U0pPb18wZHdvc1BmU2RfaDRraG54dVZzSzJnNWk4NlFxSVFsSDlCX2NzZ3NCRk52ZXFsc3lEazNtSUt0X3B3TklDX0xZWDBjVWtFb0Excl9fYzl0cWtKRURTZ0kyUHRPcm1TZUpXZ01LOFpBNGw5R0I0bW1DM192LWRnVm1vb3N6UDZCcDU0bVpmLWg2TVlR?oc=5",
      "quando": "21/12"
-    },
-    {
-     "titulo": "Sistema de produção de leite da Epagri reduz em 43% o custo por litro",
-     "fonte": "Canal Rural",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcUlyR2xKOUpRVFh2eE5hbThQYTVrNFNmUWhZazIzcUNhcUdkaEptazdtaVVDaGpCZXUzZ0tiNGdSSE0zRXZNY1lOS0pSbFFPWExmbV9mUDc0S3E5cjBpcFlZTlprUFppRERQX2RUU2xQYmg2QTRmMlFnd3V0bUFFY3c4VzBKZkozS2tBTG4tQzdMTUFkNkxWUHB2cUI1c3U5a1RJMjRJakJVbHFCSmJxTWhKT0s?oc=5",
-     "quando": "19/12"
-    },
-    {
-     "titulo": "Sistema da Epagri reduz em 43% o custo do litro de leite em SC",
-     "fonte": "folhavideira.com.br",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYUs3QTItSWlvYmRVOXpCeDh1Sm5IWVRLTDc2RGVScnAxRUJtRzVCWGpVY3lhbDdHMUlYQkFESTQ2MnJQamc5cUdEcU16enoxRGFDOFpNdG80WVJzWGpIdHdaVS1sMmF1MGdTdmY0dnB6bGVOTDJNakFQYjgtMjhvQnZhN29tNUFIb3EwZFJIeGNseUxD?oc=5",
-     "quando": "18/12"
     }
    ]
   }
@@ -782,6 +782,11 @@
   "insumo": 3.0
  },
  "historico": [
+  {
+   "quando": "22/12 04:38",
+   "titulo": "📊 Cacau: estimativa mudou",
+   "texto": "Cacau deve cair (-3,2%). Antes: estavel. Estimativa, não é certeza."
+  },
   {
    "quando": "21/12 16:12",
    "titulo": "📊 Cacau: estimativa mudou",
