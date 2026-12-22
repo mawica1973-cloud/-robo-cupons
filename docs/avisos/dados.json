@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 04:38",
+ "atualizado": "22/12/2026 13:57",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -10,37 +10,37 @@
      {
       "dia": "22/12",
       "max": 36,
-      "chuva": 75
+      "chuva": 67
      },
      {
       "dia": "23/12",
-      "max": 38,
-      "chuva": 37
+      "max": 36,
+      "chuva": 33
      },
      {
       "dia": "24/12",
-      "max": 39,
-      "chuva": 59
-     },
-     {
-      "dia": "25/12",
-      "max": 39,
-      "chuva": 59
-     },
-     {
-      "dia": "26/12",
-      "max": 38,
+      "max": 37,
       "chuva": 55
      },
      {
+      "dia": "25/12",
+      "max": 38,
+      "chuva": 54
+     },
+     {
+      "dia": "26/12",
+      "max": 39,
+      "chuva": 45
+     },
+     {
       "dia": "27/12",
-      "max": 40,
-      "chuva": 30
+      "max": 39,
+      "chuva": 39
      },
      {
       "dia": "28/12",
       "max": 40,
-      "chuva": 25
+      "chuva": 24
      }
     ],
     "quentes": 7,
@@ -52,37 +52,37 @@
      {
       "dia": "22/12",
       "max": 35,
-      "chuva": 67
+      "chuva": 65
      },
      {
       "dia": "23/12",
       "max": 36,
-      "chuva": 20
+      "chuva": 19
      },
      {
       "dia": "24/12",
-      "max": 36,
-      "chuva": 25
-     },
-     {
-      "dia": "25/12",
-      "max": 39,
-      "chuva": 42
-     },
-     {
-      "dia": "26/12",
-      "max": 38,
-      "chuva": 29
-     },
-     {
-      "dia": "27/12",
-      "max": 40,
+      "max": 37,
       "chuva": 36
      },
      {
-      "dia": "28/12",
+      "dia": "25/12",
+      "max": 38,
+      "chuva": 47
+     },
+     {
+      "dia": "26/12",
       "max": 39,
-      "chuva": 18
+      "chuva": 14
+     },
+     {
+      "dia": "27/12",
+      "max": 39,
+      "chuva": 47
+     },
+     {
+      "dia": "28/12",
+      "max": 40,
+      "chuva": 22
      }
     ],
     "quentes": 7,
@@ -116,10 +116,9 @@
    ]
   },
   "dolar": {
-   "valor": 5.6759,
-   "data": "21/12/2026",
+   "valor": 5.6635,
+   "data": "22/12/2026",
    "serie": [
-    5.8889,
     5.9708,
     5.8573,
     5.8825,
@@ -140,10 +139,10 @@
     5.7691,
     5.7256,
     5.6807,
-    5.6759
+    5.6759,
+    5.6635
    ],
    "datas": [
-    "19/11",
     "23/11",
     "24/11",
     "25/11",
@@ -164,7 +163,8 @@
     "16/12",
     "17/12",
     "18/12",
-    "21/12"
+    "21/12",
+    "22/12"
    ]
   },
   "focus": {
@@ -176,14 +176,13 @@
   }
  },
  "tesouro": {
-  "data": "18/12/2026",
+  "data": "21/12/2026",
   "titulos": [
    {
     "id": "IPCA+ 2050",
-    "taxa": 7.11,
-    "pu": 954.72,
+    "taxa": 7.18,
+    "pu": 940.67,
     "serie": [
-     7.51,
      7.56,
      7.55,
      7.53,
@@ -204,15 +203,15 @@
      7.17,
      7.22,
      7.09,
-     7.11
+     7.11,
+     7.18
     ]
    },
    {
     "id": "Prefixado 2032",
-    "taxa": 14.01,
-    "pu": 519.14,
+    "taxa": 13.98,
+    "pu": 520.09,
     "serie": [
-     15.28,
      15.43,
      15.64,
      15.42,
@@ -233,15 +232,15 @@
      14.2,
      14.17,
      14.09,
-     14.01
+     14.01,
+     13.98
     ]
    },
    {
     "id": "Selic 2027",
-    "taxa": 0.06,
-    "pu": 20550.48,
+    "taxa": 0.07,
+    "pu": 20560.9,
     "serie": [
-     0.03,
      0.03,
      0.03,
      0.03,
@@ -262,7 +261,8 @@
      0.06,
      0.06,
      0.06,
-     0.06
+     0.06,
+     0.07
     ]
    }
   ]
@@ -297,7 +297,7 @@
     "ok": true
    },
    "int": {
-    "valor": 1289.75,
+    "valor": 1263.75,
     "data": "22/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
@@ -362,7 +362,7 @@
      1259.5,
      1271.25,
      1295.25,
-     1289.75
+     1263.75
     ],
     "datas": [
      "29/09",
@@ -426,42 +426,42 @@
      "21/12",
      "22/12"
     ],
-    "var30": 5.652262953102601,
-    "var1": -0.42462845010615713
+    "var30": 3.5224247388900265,
+    "var1": -2.4319629415170816
    },
-   "paridade": 2.689819628189925,
+   "paridade": 2.6298377793056247,
    "prev": {
-    "pct": -5.952018300299978,
-    "curva": -3.8185694902112814,
-    "dolar": -2.218150425483193,
+    "pct": -5.086425936923911,
+    "curva": -3.1454005934718103,
+    "dolar": -2.0040610929637177,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
     "direcao": "cai"
    },
    "noticias": [
     {
-     "titulo": "Soja avança na bolsa de Chicago com previsões climáticas adversas no Brasil",
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OcVE4X3puS0hjMU1CT3dnb3lsbDFfV2Y1c0taSGo2MzhaSy1rdzdRVXlFY0s5N3ZVU1NZWEhybWUyaXNIcTRBZWZsdnlNOTRSVjdsUHBTU0d2c3JjMGdBZGVEbmE5Mkw2V2tWWEpnVE0?oc=5",
-     "quando": "21/12"
+     "titulo": "Soja recua forte em Chicago após rally acompanha tombo de quase 2% do farelo",
+     "fonte": "Notícias Agrícolas",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLTRxcF9HNEpuX0RDdTlXaHVjWEYxZFV0eXQxZ0tranVQMTUxalFtVVQwU0d1cFY1NzA2QlVNbjJYMUlNVXlSYjUtYnh5X2hUME1lLTdmdW05c2ttVHVBeW9pZmp1WTZ4Qm5haU9qTXhzd3MwR3pQMzRKWURMbG1hdUxFb2xOR2M1M0NJRkFiZ1FhRWdiTU03Y2FXNl81ZGdSSE8yeEZyTWxLZDhFZjAyTm5xNTRZc3V1M3RLWnl3ZWFGV24zY3NETnFrbHBBQTBKaDFPaNIB2gFBVV95cUxQYUJ4aG5fQi12ZkYtcFJ4SG5PM1JpUWYwSEd1MjJ6eG9ydFJ6U3RKUlNQcW5PcVJWcE5NLVBKY0ZiNWM5XzJEaktKSE1zc1JvY3lrZGxGSnMyUmFRUFpuTnVSdDJ3X19aaWpjbzl0eVNVaVdEclJzVWk0NEVHa2ZRZ2VrZXFsOXZMTUNPUS1pQ2stZ0xiaUFsOUpBTEVqN2V5WnQzZlQ1bUxqa1IydGhycGo4RU13VzVpS3VmV29GN2pSN1BFYm9mcFVNbTRSdnhNckgtVWV2NU5QUQ?oc=5",
+     "quando": "22/12"
     },
     {
-     "titulo": "Expectativas de Safra Brasileira Impulsionam Preços da Soja na Bolsa de Chicago",
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWNCZmJ0SnpUVGQ2UENZMlZ0STQwT1JrejJSLS0zNXNWUVhxNWozTkZULUdXTGtZNG91WjEzaXBYY295SVVENkQtYUlvZWQ5b0hJSW9DdVNLWEVNYy1mNFdkM3FnYnFRbUZjUVlFRHBMd3lQYmhNM0x0Q1U5MGQxdnBZN2phN1A1cDBmQ2Jxel9jTHdad1E?oc=5",
-     "quando": "21/12"
+     "titulo": "Soja sobe até R$ 1 por saca no Sul e no Centro-Oeste, e Chicago realiza lucros após alta de quase 2%",
+     "fonte": "RADAR DIGITAL BRASÍLIA",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVhKb0ZtWnV6MVJmOEJ6azRHbWNFRTlLX3AwWWpNc0h4TlRScFdnaEJmM2dYWWt1dWNHRjBMTkpkZGFVLWJvc2tuQllDSUtvUUJVMm9yNnBvTEExMFJyVDVNOGdGMlJqUHpJV3o3R0Z1aTQ0U3FiM0VaRjFjNERPbzFZVW1SZENCU3N1My1LcVBXZ1luZWg5N1otUEE1aWdlTFIxSFI0Y29BN0FSOThZR1RuTERIbDQtT0s0TklLMmMtOEl2WHAtY19oSjhaMDRRRFBvM2ZGRGl5MFNCeEp3?oc=5",
+     "quando": "22/12"
     },
     {
-     "titulo": "A soja atingiu em Chicago seu maior preço em mais de dois meses devido ao clima no Brasil",
-     "fonte": "Data Portuaria",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWXhiajJ1bmdzRTMzV056ZXF0T2NQSUJQZVFlZUpCeW80eGJlQ2VnNWc3Z3RyNkZrUHJWbU5WNk5SSi1MbjlFRnAyeG1US0wtcTVDeU1yanZGWWxnaldNakJlVlRucHExclc5UlZGLTlpeFNJcXNnZ3A2YzRoeFpZc0ZDYU9uYmlsOF9jZlktM0FwUnNPQ2NYVEVCLXhwcFVOWHdRLXRDa1k5Vm0tdFBBLXZMTGlRODZvTDVwYWNFYU9vdGd6Q2dnSA?oc=5",
-     "quando": "21/12"
+     "titulo": "Dólar impulsiona preço da soja no Brasil em 2026",
+     "fonte": "Notícias Agrícolas",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpZZnNwU2kzaXpESTJOd0JZZHVDZlpWeF9ZR0FHN3NvMlppbjVzVjg3Q196MTZmUUFFbElVNTBXblA5WkNmNFJHSFl1bHJSOG9YaWVNb0puSVByV0hvaGpLRzNCVzFmVWFsYUYzZ3BaSGp0VnpETGVDcHJFZlM1ajNxU29MZ2VQQm1zRmJONE96SlJRVU1YNzB4dWtTdnNQcGQ0Y1d0bHhCSDhsVFo5UWF5aG9GZ9IBtgFBVV95cUxPWmpZZnNwU2kzaXpESTJOd0JZZHVDZlpWeF9ZR0FHN3NvMlppbjVzVjg3Q196MTZmUUFFbElVNTBXblA5WkNmNFJHSFl1bHJSOG9YaWVNb0puSVByV0hvaGpLRzNCVzFmVWFsYUYzZ3BaSGp0VnpETGVDcHJFZlM1ajNxU29MZ2VQQm1zRmJONE96SlJRVU1YNzB4dWtTdnNQcGQ0Y1d0bHhCSDhsVFo5UWF5aG9GZw?oc=5",
+     "quando": "22/12"
     },
     {
-     "titulo": "Soja fecha em forte alta em Chicago, com suporte do clima no Brasil e da demanda norte-americana",
-     "fonte": "Canal Rural",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZUg5bTUweUhYZHdfYzI5aFZia29sXy1KN0x5a3pnUERpRklOSTB2eVdNczBrTjVnQndRYk1pUmpVQ2FCc21pTVNVcmozMXdCTW9MQVNRX0pYczl3cEtfb0VfY1UxZGhRZzZBckp0MU1vSjRqUDk0R0c5amNWUFpIYUNhQjZGWUNicHl4WHoxODh3c0szLXpiRjN5S0FKY0dkdG1OTmpzX1h2a3ZnVmRZMDlmTE55cnBQekl5SlVaSWVOMFB6aUpNVTlZei1RUXQ5c0Q2ZmZuZlMxODhOcDV4cDJpN0hKbFN4ai04ZTJGQQ?oc=5",
-     "quando": "21/12"
+     "titulo": "Soja recua levemente em Chicago nesta terça após forte alta; petróleo segue subindo",
+     "fonte": "Goiás 246",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ19MNDZtRGlCdkxlRm1pRlJHUTZlTjZmTzN6U3BJV1lVZTJYeGpTUkpKd1Q2bzVWdXpHTjc4aUpBLXJGMWJOcTB5RWtCVFMyLVJZYWt4QVVEc3V4b3RhOThDYVYxSF9LYnJ3aXBHemxiUWlPSzExSUN0WUhxYTkzclo0eTRwYmhZQ2pzVTJ4QXYtS3p1THA2YndNMGsyc3lzcWl5ZGFVVVR2bkRwOVlOU2lFbHRQekRNaXpFeDlCS25kellUV0tqaGlBTVo0cUhBWnZ2VkQ5Zms1Zw?oc=5",
+     "quando": "22/12"
     }
    ]
   },
@@ -494,13 +494,12 @@
     "ok": true
    },
    "int": {
-    "valor": 17.559999465942383,
-    "data": "21/12",
+    "valor": 17.389999389648438,
+    "data": "22/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
     "ok": true,
     "serie": [
-     17.459999084472656,
      17.81999969482422,
      17.6299991607666,
      18.940000534057617,
@@ -559,10 +558,10 @@
      17.549999237060547,
      17.760000228881836,
      17.75,
-     17.559999465942383
+     17.559999465942383,
+     17.389999389648438
     ],
     "datas": [
-     "28/09",
      "29/09",
      "30/09",
      "01/10",
@@ -621,32 +620,33 @@
      "16/12",
      "17/12",
      "18/12",
-     "21/12"
+     "21/12",
+     "22/12"
     ],
-    "var30": 2.3310001287126885,
-    "var1": -1.0704255439865757
+    "var30": 2.113908916546501,
+    "var1": -0.9681098033269331
    },
-   "paridade": 2.197318319917088,
+   "paridade": 2.1712919116353255,
    "prev": {
-    "pct": -2.71931111168372,
-    "curva": -0.5125293583433524,
-    "dolar": -2.218150425483193,
+    "pct": -2.173109893794156,
+    "curva": -0.1725059249555354,
+    "dolar": -2.0040610929637177,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
     "direcao": "estavel"
    },
    "noticias": [
     {
-     "titulo": "Açúcar em Nova York oscilou mais de 800 pontos em 2026 e deixa lições para a safra 2027/28",
-     "fonte": "JornalCana",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblF3cGxIaEphV3hlWk9RTEhSc05ac3djSkFJUVF1VEJMNXhiNHZ5TDd1VzgtQmFWTXpPVW5xLU14SWowcHpXYnctSXJNZEE0ZlNhZ082UWJpZTVsQXVCSlhLWldBdERUSGF5NHNKcTRXRW90bUdfZzZCYUhPaFJsaGxsdVRDMGx4N3dnZDRldEtwQW44V0FKSFFFR29PNG80ekVJ?oc=5",
-     "quando": "21/12"
+     "titulo": "Açúcar cai mais de 1% em Nova York, mas acumula alta de 5,16% no Brasil e exportações atingem 1,8 milhão de toneladas",
+     "fonte": "CONEXÃO MT",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdENuai05T3hRQ0haa29yZmllbnFvTHhkaHRJMVdwSXNWZjRKZDdTTU5aZ25SV0tLWXp3bm9HNElqNnZVczR0Sjc0d0RYMUxnaUNfZGlJdjQzTE92LVE5VUVJS2UwSkxjQ1c4WmlOQlZlY2xYdHJGNEJVeW8wUDdwN3Z6ZVFSanNpUlNoMzUxSjlyY3ZlclBpUURLeWJSbDJfNlRZc000QUlqRVNQVVdIeUdaY1ZVdzZ3T29fSmZaSS05UVlNd1FiTDhDV2hZMXRQV0hidUpfWlpWN09vQVJsQg?oc=5",
+     "quando": "22/12"
     },
     {
-     "titulo": "Cacau em Londres atinge maior cotação em três meses e meio; açúcar recua",
-     "fonte": "Portal do Holanda",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNakZ4ZmVYVTJCdVkwTUFfQ09vZEpQLWZmRy1RYUZqSUZFRTkwVlFpRnltZlJzdlVySzRvSjVKSldXb19BajVJRUtnb3VGdmJWVmZWLXgtZHNPaGxOQXJwNXNMYVh2aTJYOGlQTE5SNGFmU0JzRGV6cUVZNHJ3QXFVc3ZuOXhwcjdtRnhuN3NjQWtzNTNvZWRlUmdSeURIQXF1by1PcDFMVExBTEE1eHVLMjVwOVpPS0h4?oc=5",
-     "quando": "21/12"
+     "titulo": "Mercado de açúcar deve se ‘dividir’ entre ambiente macro e fundamentos",
+     "fonte": "Visão Agro",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd1dNOS0xTGhvU0c4b3B1aHJPRjVFYVNRcXpOSU83OU1lNzBRdVdfRWxLYTN3Y21IR3EyTVZkZGZzU3lSZzRBb1FMOU12Y1hoanF6cUF4dk9vZ1VIdUwtX3lVWGd3enhJblZ6T04tWDBXaHZUQlNWWHVIMmg0SHZvS1Z4Wk1Jd1IwNDhyQktpUVJacWpGOUQ3VklR?oc=5",
+     "quando": "22/12"
     },
     {
      "titulo": "Açúcar sobe 5,60% em dezembro no Brasil, e quebra de safra na Índia abre espaço para exportações brasileiras",
@@ -655,9 +655,9 @@
      "quando": "21/12"
     },
     {
-     "titulo": "Açúcar fecha misto em Nova Iorque e Londres com dólar valorizado limitando ganhos",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONDRZbVgwWk0xbmowT3IyaTVJaTRwYlBIamhGNUg2QS1wZXZ1VXVPV3Q1VHRoeThkanBJa29OeUFEeHM5SEpBbTlROWtRYjlIaUhPX1FRV2UtWFpVOEhuczlQMTBMNEpadkZxNXFNUEZvOUw5dVQ2bzBRblNjbjNkMmlyc2FyMXRzejlFMDN4U3l6VlAzclM4LTZLS1NNTXZ0dENCaXdCaTktbEpQbUZPZEhBVERQRUNXTTJVaHlhNEl1dlNwM2xEZWhQbElLTjBRaEd2Y2htQkxlcWRSM1c1NTVfZE1DQks40gHuAUFVX3lxTFBXeURHOUo0SGtxR05paVc1SFlXNlV5SmxXaF9qU1BGYlpNM3gyRks1VExnR3loNk9JYWFCOUoxRndBRUxKek1jRW1EdDV2SW44b0M0T1JqY0V3UTk2RHFFQlMzR3hZc1dzLWIyNnV5QXM4NXBRakZvMlRnTWlwQnZWdEE0UURKcklUR0RxN1VNWDBjMFhlaGI4UUlwUjdERFhZT1lFUUpnejBMSU91Skx3QzhOVU90MUxUMTM2bS1aQk52LXdGUE9XUzJPYzZscmhoMHRFWUZLUkpkS2lrWnFqazF5c0IyV0o4RWxSYXc?oc=5",
+     "titulo": "Açúcar dispara em Nova York e Londres, e preço do cristal acumula alta de 4,03% em dezembro no Brasil",
+     "fonte": "Portal do Agronegócio",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTEtaTVIzUnJKejI2R2owWU4wVVFEUzBKblFKc0k1QTVubnlLd2NnSk1SamxJUDlNUGRpeTZXZzJsMkUweW9GNVY0TVVxbmlHOHZnWTBmYzRPQVJta2ljRnlzdTRMUmhMcEV3RVU5X0FPQVNpaXFWYUdESWdRNWZEVVVHcnNVaXBPU0IyUzVkem9zbjI3ZHQ5NVJ2S3IwZDRsc0IteTNXTWhvOGlBRGVvd3BpNU1YbmFPeVgxUVlscEJtSUpBdnA3THdYOWFFMXUtTHcwQ08tSi1nNGl0V1czRlo4LW42YkFIQkdiV05sNzZZTWxWRjdxcHBfeG9QUFRVVXZSXzhGSks3cV9vN1V2bQ?oc=5",
      "quando": "18/12"
     }
    ]
@@ -673,28 +673,28 @@
     "unidade": ""
    },
    "int": {
-    "valor": 5756.0,
-    "data": "21/12",
+    "valor": 5761.0,
+    "data": "22/12",
     "unidade": "US$/tonelada",
     "fonte": "Bolsa de Nova York (ICE)",
     "ok": true,
     "serie": [
-     5756.0
+     5761.0
     ],
     "datas": [
-     "21/12"
+     "22/12"
     ],
     "var30": null,
     "var1": null
    },
-   "paridade": 32.6704804,
+   "paridade": 32.6274235,
    "prev": {
-    "pct": -3.237419184077872,
-    "curva": -1.0423905489923557,
-    "dolar": -2.218150425483193,
+    "pct": -2.701480550555879,
+    "curva": -0.7116819996528381,
+    "dolar": -2.0040610929637177,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
-    "direcao": "cai"
+    "direcao": "estavel"
    },
    "noticias": [
     {
@@ -745,6 +745,12 @@
    },
    "noticias": [
     {
+     "titulo": "Gadolando defende contratos com preço fixo para produtores de leite no RS",
+     "fonte": "Studio TV",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDhxczV6RnpnaklxQmF3UGlwM25qLUxZel9CdlFrb3huYUJxaV9VekhrazIwV2RITXhRRndkM1k2QnNSeHhzSDczYzVaWW1fRFo2SjFOd01sOEtkakFSSWhaVW1vaUs0TE9fd1BxbWVnTTFPWlJtN19wRmcyOFpITGdPcmZuZkxzbUZjUkZzVGlrN2pnZFNPMkM1S0F2TUVfRVdCX0poVm9OclU?oc=5",
+     "quando": "22/12"
+    },
+    {
      "titulo": "Produtores de leite enfrentam desafios com preços em queda em 2027",
      "fonte": "boca.com.br",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWFVpWEFWWkU5cHd0VnVHQmI4ME5DLWJuUWRMMURwOHlfd2VJX2ZiQ0NkVWNXYk8yajd5M2NPNWNHWU1UQktOZi1xSDFnTHhyQTQwNFQtRGU1Mnd3VUFzNlVYSVN0ZXpWU2Jxam5KRTJnUXVDdHFZYjEzX0E5SzZWX0NmNmpOT2RJcjdCbXZocUttVV9CcERvdUIwVWpuNFk?oc=5",
@@ -761,12 +767,6 @@
      "fonte": "Jornal de Beltrão",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vcVlnMGx2RDBqdEdtNHFTNDhQOFJVSmZ1eWt5bER3bHZ4WHhZQjNEcVAtS3RxdVZVcU5Fa1B0aWkwTXVZeC1sMUtmOExwWmhEV195bDIyYk5keENidDNFQ2FQWDNqd19nQS15emJJSUlwcXM4TXhTamM2ZmwwQQ?oc=5",
      "quando": "21/12"
-    },
-    {
-     "titulo": "Queda no preço do leite e alta de insumos desafiam produtores do Paraná",
-     "fonte": "Agora Litoral",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnNkODdUS3Z1dUR5aWNNMzZ2dG9vUVJDdGR4U0pPb18wZHdvc1BmU2RfaDRraG54dVZzSzJnNWk4NlFxSVFsSDlCX2NzZ3NCRk52ZXFsc3lEazNtSUt0X3B3TklDX0xZWDBjVWtFb0Excl9fYzl0cWtKRURTZ0kyUHRPcm1TZUpXZ01LOFpBNGw5R0I0bW1DM192LWRnVm1vb3N6UDZCcDU0bVpmLWg2TVlR?oc=5",
-     "quando": "21/12"
     }
    ]
   }
@@ -782,6 +782,11 @@
   "insumo": 3.0
  },
  "historico": [
+  {
+   "quando": "22/12 13:57",
+   "titulo": "📊 Cacau: estimativa mudou",
+   "texto": "Cacau deve ficar estável (-2,7%). Antes: cai. Estimativa, não é certeza."
+  },
   {
    "quando": "22/12 04:38",
    "titulo": "📊 Cacau: estimativa mudou",
