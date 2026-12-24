@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12/2026 04:30",
+ "atualizado": "24/12/2026 13:37",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -9,38 +9,38 @@
     "dias": [
      {
       "dia": "24/12",
-      "max": 38,
-      "chuva": 73
+      "max": 36,
+      "chuva": 75
      },
      {
       "dia": "25/12",
-      "max": 38,
-      "chuva": 53
+      "max": 35,
+      "chuva": 45
      },
      {
       "dia": "26/12",
-      "max": 39,
-      "chuva": 33
+      "max": 38,
+      "chuva": 31
      },
      {
       "dia": "27/12",
-      "max": 40,
-      "chuva": 61
+      "max": 39,
+      "chuva": 55
      },
      {
       "dia": "28/12",
       "max": 40,
-      "chuva": 20
+      "chuva": 16
      },
      {
       "dia": "29/12",
       "max": 41,
-      "chuva": 33
+      "chuva": 18
      },
      {
       "dia": "30/12",
-      "max": 42,
-      "chuva": 19
+      "max": 41,
+      "chuva": 2
      }
     ],
     "quentes": 7,
@@ -52,17 +52,17 @@
      {
       "dia": "24/12",
       "max": 37,
-      "chuva": 59
+      "chuva": 77
      },
      {
       "dia": "25/12",
-      "max": 38,
-      "chuva": 43
+      "max": 37,
+      "chuva": 45
      },
      {
       "dia": "26/12",
-      "max": 39,
-      "chuva": 12
+      "max": 38,
+      "chuva": 10
      },
      {
       "dia": "27/12",
@@ -71,18 +71,18 @@
      },
      {
       "dia": "28/12",
-      "max": 40,
-      "chuva": 35
+      "max": 41,
+      "chuva": 24
      },
      {
       "dia": "29/12",
-      "max": 41,
+      "max": 40,
       "chuva": 22
      },
      {
       "dia": "30/12",
-      "max": 41,
-      "chuva": 13
+      "max": 40,
+      "chuva": 2
      }
     ],
     "quentes": 7,
@@ -116,10 +116,9 @@
    ]
   },
   "dolar": {
-   "valor": 5.6568,
-   "data": "23/12/2026",
+   "valor": 5.6779,
+   "data": "24/12/2026",
    "serie": [
-    5.8573,
     5.8825,
     5.7446,
     5.543,
@@ -140,10 +139,10 @@
     5.6807,
     5.6759,
     5.6635,
-    5.6568
+    5.6568,
+    5.6779
    ],
    "datas": [
-    "24/11",
     "25/11",
     "26/11",
     "27/11",
@@ -164,7 +163,8 @@
     "18/12",
     "21/12",
     "22/12",
-    "23/12"
+    "23/12",
+    "24/12"
    ]
   },
   "focus": {
@@ -176,14 +176,13 @@
   }
  },
  "tesouro": {
-  "data": "22/12/2026",
+  "data": "23/12/2026",
   "titulos": [
    {
     "id": "IPCA+ 2050",
-    "taxa": 7.17,
-    "pu": 943.23,
+    "taxa": 7.16,
+    "pu": 947.01,
     "serie": [
-     7.55,
      7.53,
      7.57,
      7.39,
@@ -204,15 +203,15 @@
      7.09,
      7.11,
      7.18,
-     7.17
+     7.17,
+     7.16
     ]
    },
    {
     "id": "Prefixado 2032",
-    "taxa": 13.91,
-    "pu": 521.96,
+    "taxa": 13.79,
+    "pu": 525.25,
     "serie": [
-     15.64,
      15.42,
      15.27,
      14.92,
@@ -233,15 +232,15 @@
      14.09,
      14.01,
      13.98,
-     13.91
+     13.91,
+     13.79
     ]
    },
    {
     "id": "Selic 2027",
     "taxa": 0.07,
-    "pu": 20571.38,
+    "pu": 20592.42,
     "serie": [
-     0.03,
      0.03,
      0.03,
      0.03,
@@ -261,6 +260,7 @@
      0.06,
      0.06,
      0.06,
+     0.07,
      0.07,
      0.07
     ]
@@ -297,7 +297,7 @@
     "ok": true
    },
    "int": {
-    "valor": 1283.75,
+    "valor": 1282.0,
     "data": "24/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
@@ -362,7 +362,7 @@
      1295.25,
      1267.5,
      1284.75,
-     1283.75
+     1282.0
     ],
     "datas": [
      "01/10",
@@ -426,14 +426,14 @@
      "23/12",
      "24/12"
     ],
-    "var30": 4.03160453808752,
-    "var1": -0.07783615489394824
+    "var30": 3.889789303079417,
+    "var1": -0.21404942595835766
    },
-   "paridade": 2.6682969967289996,
+   "paridade": 2.6745988352286,
    "prev": {
-    "pct": -5.269848168190294,
-    "curva": -3.4469328140214217,
-    "dolar": -1.8879932117097968,
+    "pct": -5.607418576318257,
+    "curva": -3.43213728549142,
+    "dolar": -2.252593388400647,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
     "direcao": "cai"
@@ -494,13 +494,12 @@
     "ok": true
    },
    "int": {
-    "valor": 17.670000076293945,
-    "data": "23/12",
+    "valor": 17.610000610351562,
+    "data": "24/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
     "ok": true,
     "serie": [
-     17.6299991607666,
      18.940000534057617,
      19.93000030517578,
      20.729999542236328,
@@ -559,10 +558,10 @@
      17.75,
      17.559999465942383,
      17.420000076293945,
-     17.670000076293945
+     17.670000076293945,
+     17.610000610351562
     ],
     "datas": [
-     "30/09",
      "01/10",
      "02/10",
      "05/10",
@@ -621,27 +620,22 @@
      "18/12",
      "21/12",
      "22/12",
-     "23/12"
+     "23/12",
+     "24/12"
     ],
-    "var30": 0.3407124580513288,
-    "var1": 1.4351320258615452
+    "var30": -0.28312139010507265,
+    "var1": -0.3395555499905064
    },
-   "paridade": 2.20364239282189,
+   "paridade": 2.2043515316392397,
    "prev": {
-    "pct": -2.110096781534998,
-    "curva": -0.22637756284454655,
-    "dolar": -1.8879932117097968,
+    "pct": -2.530133537418955,
+    "curva": -0.2839360742542386,
+    "dolar": -2.252593388400647,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
     "direcao": "estavel"
    },
    "noticias": [
-    {
-     "titulo": "Açúcar cai nas bolsas após dados da produção brasileira",
-     "fonte": "Portal Rondon",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT0VTZUw4Tlh5MXJOeDAwQWNLTGFXaV9zOFZqbHJ1OTNUNGhNaHM3Rzd3RjB2QW5WaDhtVklsX0dGQkJkcFVDa3ByQlBSRlJaMldGV3hrYjZtanYtQXhERmM5VlFyUl85dDRxNTNKM3FQOHloTThTdlZSWk5Qb1ZQc2Fn?oc=5",
-     "quando": "23/12"
-    },
     {
      "titulo": "Açúcar dispara em Nova Iorque e Londres com real valorizado e corte na produção da Conab",
      "fonte": "Notícias Agrícolas",
@@ -659,6 +653,12 @@
      "fonte": "boca.com.br",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNjVWNlZ2YVhZSUVWTVhuZkdVRFI3MVVjY3drZEtBYmFsRUNyRGhzUkJ2MmtXT0hrYllzdWgwdndySUlJVm1jZnBZSnJUcGpkZEx4RF9UOHVLa2dETEZYY0ZhSE9iWHgzclR2NEt2SUZiVERqdi01YktiUWdiSHNOYkFDbWFYTEZoRHJxQWYzRkhhS1N2TXVEV3RSRFlTb0Uz?oc=5",
      "quando": "22/12"
+    },
+    {
+     "titulo": "Açúcar perde força em Nova Iorque e Londres após dados de produção do Brasil",
+     "fonte": "Notícias Agrícolas",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWkc5M09qMTZZN05XdlhoRmxyLVdzR1JTNnF2SFl5Rk42aXVZSHNFYlJuVjNpWU44UlI3M25LTkstM2xHVjU1OXM2MlNlWDVBM0NhbHlocHB6bnZ6RzJzVG55dlozY1dvYlJGRTZvSDYxNHEwbERiUUc1Yng2U2xKVlgyS28yQkNpcm1jRUdsN0xzTEl6NlhNcFk1ajNsOHE2TXBCdExjcWVrU0ZMcDZXdThKWjkwb0liT1FvYnV1WHR1SWhYZ05ZQ1QzOEFjck56dE5JRDNhaGR2Tk5uSlFBeW41STTSAeoBQVVfeXFMT01uZTVlQnJxWWlLNFluTU14RzB4NmF1T0FQZERQR193alJ4Q3Frd01XS2RyT1hnbjh1czhIZklvbWhYUEp6b0RjcVJkaG0wY3NyaVBvdWxBejFId2ZxcDQ2X0oxN2VlMTE2dmZ3aG1FNmdxZ21rVmtQUDdFcmx2QVc2YW1leUM0VV9kYkRrY05GQnNCOEpxUDh4bV8yQTJTaHR4aEl0UHpxTE5pV0I1OVdxRnIyNzBfTVEyWGxRNGRBYWhEVk5UeWlUa0QtV1VQMEVCOWllelQ4R2lZcmloYUpYdWpVMDF0VWxB?oc=5",
+     "quando": "22/12"
     }
    ]
   },
@@ -673,30 +673,36 @@
     "unidade": ""
    },
    "int": {
-    "valor": 5743.0,
-    "data": "23/12",
+    "valor": 5720.0,
+    "data": "24/12",
     "unidade": "US$/tonelada",
     "fonte": "Bolsa de Nova York (ICE)",
     "ok": true,
     "serie": [
-     5743.0
+     5720.0
     ],
     "datas": [
-     "23/12"
+     "24/12"
     ],
     "var30": null,
     "var1": null
    },
-   "paridade": 32.487002399999994,
+   "paridade": 32.477588,
    "prev": {
-    "pct": -2.2638358286943716,
-    "curva": -0.383075047884381,
-    "dolar": -1.8879932117097968,
+    "pct": -2.5089240001443525,
+    "curva": -0.26223776223776224,
+    "dolar": -2.252593388400647,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
     "direcao": "estavel"
    },
    "noticias": [
+    {
+     "titulo": "Cacau abre o dia em queda na bolsa de Nova York",
+     "fonte": "Globo Rural",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHJRcmUtRWlWbkdSUUxFNmVneDkyZ0lQVUEwR0dJV2N6ZjFlTk1rcmdrdDNmR0xHdW4yVlVsLVZuMHF5Qkw1SUpvZS0wemNLWWZfOUJ6WmlZelBYX2hvSW52WlFDUlFzdTRpVHBtX1ZBclB6cDN3bm9pNFd6U0FxX1NfZTZpTXJPanBneTdkMmc4SjQxbVlIeHdndnFmXzFVRnNWVUNYcVlwRmfSAboBQVVfeXFMT1lpWFdZalNlY05zZF9ZNlVBcERSVzk3QUpPTXBmTS1lV1hlVjFzemlDbEg3VGM2Yl9iMW43NlRnaG10MUFXTGJfQUxBN2tiVjhQa002ak83eENZZlJ4X0ZVVElKcGlRb0t5OTJrc013bGJnX25MVFo4cEtQUGpOMDJlcW1pam5uaERyLVc5M1JCVGVWZkV3ZXFaQXQ5bmFLbVVBSmtDMUEzakI5c3FTU2NTT0Y5TWh0akp3?oc=5",
+     "quando": "24/12"
+    },
     {
      "titulo": "O cacau caiu de máximos históricos, mas os bombons não estão mais baratos. Porquê?",
      "fonte": "ECO",
@@ -713,12 +719,6 @@
      "titulo": "Cacau atinge a maior cotação em 3 meses e meio em Londres por problemas na safra",
      "fonte": "CNN Brasil",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zUE1Mdk1nX0RVMVZKSzZxZE52Mk5DeVlCVmt0NHY3dDc2VVRfSVJCZkh1Q0NYM2tSeUFUdkQ0WUpYaVNyYWlHb0prb1R2NGxJSDdXTFVucFZCdXVCQ0xzVTdXd0pFZ05u?oc=5",
-     "quando": "22/12"
-    },
-    {
-     "titulo": "Cacau avança 13% em Nova York sob pressão climática e risco de inadimplência física",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUp6YmtDTUpzVjl5T2NzNVdYQmZ0SEVuN0N4NGduNnFkbXpoQjBfaTVPdmR2c2Q2aEJHeG5qYnFXay1JQ1diNkRqLWwzNXF5RFdfbjV3WExoRE9RUjFUdWZ3TV9ORGxvNVo1TkRmV3c1aDdkOGJrZmd4cVZGTUFoQzVTcWfSAYQBQVVfeXFMTTVKemJrQ01Kc1Y5eU9jczVXWEJmdEhFbjdDeDRnbjZxZG16aEIwX2k1T3ZkdnNkNmhCR3huamJxV2stSUNXYjZEai1sMzVxeURXX241d1hMaERPUVIxVHVmd01fTkRsbzVaNU5EZld3NWg3ZDhia2ZneHFWRk1BaEM1U3Fn?oc=5",
      "quando": "22/12"
     }
    ]
@@ -743,7 +743,32 @@
     "metodo": "só a variação do último mês (o leite não tem bolsa)",
     "direcao": "cai"
    },
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Preços do agro em Rondônia: boi, café, cacau, leite e peixes",
+     "fonte": "Portal P1",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSVpRWTNmZjR0RXlaRDdxVGZsTnJ4WDJtWXhOXzhUM1pNVl9vSWlLRW1ORUhuckVYQV9wVm41c0RkV29XLWFTaFFmcFRtT0llTnFTM0JkZEE3d1pmanBPRUZyZUV1ZTg4NExNQWlzeFpZVVBoejE0YTQwYlVndE82MUNDZTY0Qmw3RkQ1Y1kxUHgwcUh4YzRYVVJXZy1xNEVvbmxWQ2x5MTlmcWtlVGo4YUl5TzdMSXB0QkE?oc=5",
+     "quando": "24/12"
+    },
+    {
+     "titulo": "Gadolando defende contratos com preço fixo para produtores de leite no RS",
+     "fonte": "Studio TV",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDhxczV6RnpnaklxQmF3UGlwM25qLUxZel9CdlFrb3huYUJxaV9VekhrazIwV2RITXhRRndkM1k2QnNSeHhzSDczYzVaWW1fRFo2SjFOd01sOEtkakFSSWhaVW1vaUs0TE9fd1BxbWVnTTFPWlJtN19wRmcyOFpITGdPcmZuZkxzbUZjUkZzVGlrN2pnZFNPMkM1S0F2TUVfRVdCX0poVm9OclU?oc=5",
+     "quando": "22/12"
+    },
+    {
+     "titulo": "Sistema de produção de leite da Epagri reduz em 43% o custo por litro",
+     "fonte": "Rádio Educadora",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFRaSTNiTDE1V2ppS2JuOUxnZWxGMTM3OE9uTjJyanRSWUhrbnRzd00ycExZd0d2ZlBEb2I4d2NPWXE2TXhNQmMzUXk5MFNSNWFUOW5OUEo2SkJ5NnRKSWdVeExvZTN5bEh1WVRzeUszZHJ2a3lLZWpVamJmWlZHcHEtelgzYmMyNWtHa0pIX0k4M2N6ckF0VGQ5dV9DajNMaFlsbWtZb1JGNGpvREE?oc=5",
+     "quando": "22/12"
+    },
+    {
+     "titulo": "Gadolando defende preço prefixado em contratos de leite",
+     "fonte": "SpaceMoney",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjbnFzRU5qNGJaaVJLWmxwR2dHY3U3a2JhZkplMWJyRzNwZDVjRHB3RlVPZEZOZi1ybHlaeG9rWlJ5b0F5VjVZTVNIUG83SGtCZmVtNWsxQ2ZSVGlBSGcyS3R4SGpLWFZKMzF3ZkM3d2RibklLdXVKOGxUVWhPMEk?oc=5",
+     "quando": "21/12"
+    }
+   ]
   }
  ],
  "concorrentes": [],
@@ -757,6 +782,11 @@
   "insumo": 3.0
  },
  "historico": [
+  {
+   "quando": "24/12 13:37",
+   "titulo": "💰 Tesouro Prefixado 2032",
+   "texto": "Taxa 13,79% (antes 14,01%)."
+  },
   {
    "quando": "22/12 13:57",
    "titulo": "📊 Cacau: estimativa mudou",
