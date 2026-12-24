@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12/2026 13:37",
+ "atualizado": "24/12/2026 19:03",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -9,22 +9,22 @@
     "dias": [
      {
       "dia": "24/12",
-      "max": 36,
+      "max": 37,
       "chuva": 75
      },
      {
       "dia": "25/12",
-      "max": 35,
+      "max": 37,
       "chuva": 45
      },
      {
       "dia": "26/12",
-      "max": 38,
+      "max": 39,
       "chuva": 31
      },
      {
       "dia": "27/12",
-      "max": 39,
+      "max": 40,
       "chuva": 55
      },
      {
@@ -51,17 +51,17 @@
     "dias": [
      {
       "dia": "24/12",
-      "max": 37,
+      "max": 38,
       "chuva": 77
      },
      {
       "dia": "25/12",
-      "max": 37,
+      "max": 38,
       "chuva": 45
      },
      {
       "dia": "26/12",
-      "max": 38,
+      "max": 39,
       "chuva": 10
      },
      {
@@ -71,17 +71,17 @@
      },
      {
       "dia": "28/12",
-      "max": 41,
+      "max": 40,
       "chuva": 24
      },
      {
       "dia": "29/12",
-      "max": 40,
+      "max": 41,
       "chuva": 22
      },
      {
       "dia": "30/12",
-      "max": 40,
+      "max": 41,
       "chuva": 2
      }
     ],
@@ -297,7 +297,7 @@
     "ok": true
    },
    "int": {
-    "valor": 1282.0,
+    "valor": 1276.5,
     "data": "24/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
@@ -362,7 +362,7 @@
      1295.25,
      1267.5,
      1284.75,
-     1282.0
+     1276.5
     ],
     "datas": [
      "01/10",
@@ -426,19 +426,25 @@
      "23/12",
      "24/12"
     ],
-    "var30": 3.889789303079417,
-    "var1": -0.21404942595835766
+    "var30": 3.4440842787682335,
+    "var1": -0.642148277875073
    },
-   "paridade": 2.6745988352286,
+   "paridade": 2.66312434724595,
    "prev": {
-    "pct": -5.607418576318257,
-    "curva": -3.43213728549142,
+    "pct": -5.526155184441284,
+    "curva": -3.3490011750881314,
     "dolar": -2.252593388400647,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
     "direcao": "cai"
    },
    "noticias": [
+    {
+     "titulo": "Contratos de soja e milho caem na bolsa de Chicago",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DaGhlVTBPVGJKU1JJV0E4TVA3UDF1Z0wyVnRWMHdPbGdadlZzSlNranZraVctdTU5TTd5U1ZKcDZQekZuVHQxYVluM2RnN3NJUDkwRmRQREV6cGJHTlR6Y2RIT1lfNkNiYndRVGlHbFhVRE4zeXdGM3J3MA?oc=5",
+     "quando": "24/12"
+    },
     {
      "titulo": "Soja avança em Chicago com calor previsto no Brasil",
      "fonte": "SpaceMoney",
@@ -455,12 +461,6 @@
      "titulo": "Soja sobe mais de 17 pontos em Chicago, recupera parte das fortes perdas e mantém clima no Brasil no radar",
      "fonte": "Notícias Agrícolas",
      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeVVoS29CTFBsRnBBZVNBN3FQdTliOWhJN1gwQ1p0czJQQ0F6alpsRnVWX2xnRHk0YWNjSHBXYTZ5VWFVQU5QSS0tZ1BuZkd4eHpvN3ZoWVBtWmo2NTdPUVVhdS1lMm1qcXkxQU00SEVHaFoxWUkzXzdiWml5dWJhZW9Rbm5sM1pxTFZBbDdLWDZEUy1zdWZhZWg1Rkk4Q3EzZmxQWUc5TWd1QmlybjVUSzBEcUpTZkVOQnI4dG9LNVpmeXd6bzRBdl9GUjdLWXpRbDJONUxhZHRUSGFKaHBPeXlfVHlseEdnSjBlRkRvc2xsZGlwcHJTWnA1aULSAYICQVVfeXFMUGxvNmwwV19tNFN4eVVkWnI0QXRZcHBZSzBhWlliM0M1QlE3XzVXNk91MXQwQmJoTmNNdm5PR0g2aVJEZVgwOFU1UzNtdHdScVktRWlKQmgwNXlhOHVPU3BnYWtfQWtzdUpteEM3TVVxaERFV0YzcWJ5QjA0RjhGRG92YVJZUGhFX1NPNjd1X29sS2VJbUxNdWc4N0o2aGtVeEd1UmZxaWdXVnNNeUZDVWtjZk5sVXFHRXdhQXVON3lFSU1BZkF4dnkxakY3VUNvd1VKejFrMXNaQkg3VEZtSEJHUTVndk5rbFE5MS1QNXJ5dUFZQ0ZWVjA3WnRPUm4yVlRn?oc=5",
-     "quando": "23/12"
-    },
-    {
-     "titulo": "Preço da soja tem alta na bolsa de Chicago com aproximação da safra",
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IeFFmYXM2VXdCSE1xWDBQR3M3c1VwcVdNVTRLeGN0MUU1NHBfWkxRT20wNGIxa3hPd2oxeEI2OTNaVnd4M2p0R05QMHpfVG5DVjRpZFFQUmp0Z1Y1QUp5SmhLTVp6VHdBTmJLWGZicmI0QQ?oc=5",
      "quando": "23/12"
     }
    ]
@@ -494,7 +494,7 @@
     "ok": true
    },
    "int": {
-    "valor": 17.610000610351562,
+    "valor": 17.5,
     "data": "24/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
@@ -559,7 +559,7 @@
      17.559999465942383,
      17.420000076293945,
      17.670000076293945,
-     17.610000610351562
+     17.5
     ],
     "datas": [
      "01/10",
@@ -623,13 +623,13 @@
      "23/12",
      "24/12"
     ],
-    "var30": -0.28312139010507265,
-    "var1": -0.3395555499905064
+    "var30": -0.9060014088027056,
+    "var1": -0.9620830535366961
    },
-   "paridade": 2.2043515316392397,
+   "paridade": 2.19058208215,
    "prev": {
-    "pct": -2.530133537418955,
-    "curva": -0.2839360742542386,
+    "pct": -2.140879509689586,
+    "curva": 0.11428833007812501,
     "dolar": -2.252593388400647,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
@@ -673,13 +673,13 @@
     "unidade": ""
    },
    "int": {
-    "valor": 5720.0,
+    "valor": 5692.0,
     "data": "24/12",
     "unidade": "US$/tonelada",
     "fonte": "Bolsa de Nova York (ICE)",
     "ok": true,
     "serie": [
-     5720.0
+     5692.0
     ],
     "datas": [
      "24/12"
@@ -687,10 +687,10 @@
     "var30": null,
     "var1": null
    },
-   "paridade": 32.477588,
+   "paridade": 32.318606800000005,
    "prev": {
-    "pct": -2.5089240001443525,
-    "curva": -0.26223776223776224,
+    "pct": -2.012174608962425,
+    "curva": 0.2459592410400562,
     "dolar": -2.252593388400647,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
@@ -745,6 +745,12 @@
    },
    "noticias": [
     {
+     "titulo": "Preço do leite pago à produção desce na ilha de São Jorge",
+     "fonte": "RTP Açores",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3BUWXNXb2tvaG9FTEdEY0ppa0I5dFZLR0pGbVJhWHUyNWpOQm92M2xnN1MzdUVIcmhPdVp6cjNIa2RYQ09rck0tR043OTM2SkpOZG45ZEVEMklUWDNnVnB3YVZTLXplX0lVOVQyb3hKWVM4bUxTTEdIV05MN1ppRWRWNHBpdHZ0bWMxdjhIVQ?oc=5",
+     "quando": "24/12"
+    },
+    {
      "titulo": "Preços do agro em Rondônia: boi, café, cacau, leite e peixes",
      "fonte": "Portal P1",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSVpRWTNmZjR0RXlaRDdxVGZsTnJ4WDJtWXhOXzhUM1pNVl9vSWlLRW1ORUhuckVYQV9wVm41c0RkV29XLWFTaFFmcFRtT0llTnFTM0JkZEE3d1pmanBPRUZyZUV1ZTg4NExNQWlzeFpZVVBoejE0YTQwYlVndE82MUNDZTY0Qmw3RkQ1Y1kxUHgwcUh4YzRYVVJXZy1xNEVvbmxWQ2x5MTlmcWtlVGo4YUl5TzdMSXB0QkE?oc=5",
@@ -761,12 +767,6 @@
      "fonte": "Rádio Educadora",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFRaSTNiTDE1V2ppS2JuOUxnZWxGMTM3OE9uTjJyanRSWUhrbnRzd00ycExZd0d2ZlBEb2I4d2NPWXE2TXhNQmMzUXk5MFNSNWFUOW5OUEo2SkJ5NnRKSWdVeExvZTN5bEh1WVRzeUszZHJ2a3lLZWpVamJmWlZHcHEtelgzYmMyNWtHa0pIX0k4M2N6ckF0VGQ5dV9DajNMaFlsbWtZb1JGNGpvREE?oc=5",
      "quando": "22/12"
-    },
-    {
-     "titulo": "Gadolando defende preço prefixado em contratos de leite",
-     "fonte": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjbnFzRU5qNGJaaVJLWmxwR2dHY3U3a2JhZkplMWJyRzNwZDVjRHB3RlVPZEZOZi1ybHlaeG9rWlJ5b0F5VjVZTVNIUG83SGtCZmVtNWsxQ2ZSVGlBSGcyS3R4SGpLWFZKMzF3ZkM3d2RibklLdXVKOGxUVWhPMEk?oc=5",
-     "quando": "21/12"
     }
    ]
   }
