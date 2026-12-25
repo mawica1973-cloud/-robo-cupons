@@ -1,5 +1,5 @@
 {
- "atualizado": "25/12/2026 04:45",
+ "atualizado": "25/12/2026 13:41",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -9,38 +9,38 @@
     "dias": [
      {
       "dia": "25/12",
-      "max": 38,
-      "chuva": 54
+      "max": 37,
+      "chuva": 51
      },
      {
       "dia": "26/12",
-      "max": 40,
-      "chuva": 14
+      "max": 39,
+      "chuva": 6
      },
      {
       "dia": "27/12",
-      "max": 41,
-      "chuva": 47
+      "max": 40,
+      "chuva": 31
      },
      {
       "dia": "28/12",
       "max": 41,
-      "chuva": 25
+      "chuva": 6
      },
      {
       "dia": "29/12",
-      "max": 41,
-      "chuva": 43
+      "max": 40,
+      "chuva": 16
      },
      {
       "dia": "30/12",
-      "max": 41,
-      "chuva": 16
+      "max": 42,
+      "chuva": 18
      },
      {
       "dia": "31/12",
       "max": 42,
-      "chuva": 25
+      "chuva": 10
      }
     ],
     "quentes": 7,
@@ -51,38 +51,38 @@
     "dias": [
      {
       "dia": "25/12",
-      "max": 38,
-      "chuva": 38
+      "max": 36,
+      "chuva": 31
      },
      {
       "dia": "26/12",
-      "max": 39,
+      "max": 38,
       "chuva": 2
      },
      {
       "dia": "27/12",
-      "max": 40,
-      "chuva": 45
+      "max": 39,
+      "chuva": 37
      },
      {
       "dia": "28/12",
-      "max": 41,
-      "chuva": 18
+      "max": 40,
+      "chuva": 4
      },
      {
       "dia": "29/12",
       "max": 40,
-      "chuva": 20
+      "chuva": 24
      },
      {
       "dia": "30/12",
-      "max": 42,
-      "chuva": 11
+      "max": 40,
+      "chuva": 16
      },
      {
       "dia": "31/12",
-      "max": 41,
-      "chuva": 22
+      "max": 42,
+      "chuva": 8
      }
     ],
     "quentes": 7,
@@ -440,28 +440,28 @@
    },
    "noticias": [
     {
+     "titulo": "Soja acumula recuo semanal em Chicago e no mercado do Paraná",
+     "fonte": "SpaceMoney",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFlSZ1RWM05fMEgwNVYxdnZiTXhIRm95OXZQUENZaTltajNaWlFJTXhSUmlQSGNVMFlLVmhYT05WU3NoUk5ieGEyeXd4bGRJLXRXUHZpQ3ZHcU81ZWVLSnE3T1Vvc19MRHBESmlNN3luZWJjVDl2T0Z3c1Npdl9OOHE1NA?oc=5",
+     "quando": "25/12"
+    },
+    {
+     "titulo": "Preço da soja cai em Chicago e em Paranaguá na semana do Natal",
+     "fonte": "MT HOJE",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTG5uYUR0NnBNZkZEbVdkeWZqSFJXVm9YblBVZkUxc3FtLU5CRjN0VzIwXzZhWHhPcThWMUdOS1YzN0RqbUM5NExVS1p5Q3Z4ZVUwNmZsY2U1TXJIR2pOSy10NDdncWI2Sm56VS1VeWRKbFNnVXdTbUUzS05HSWhuMDRVRWdFU18zcDdCT1JaNHpzdWpyZEZmVm9ieC1tcmJjVkNBbXJQdw?oc=5",
+     "quando": "25/12"
+    },
+    {
+     "titulo": "Soja cai em Chicago e em Paranaguá na semana do Natal",
+     "fonte": "Canal Rural",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalNZWXprX0RKUHpiZkFfTW9MQU9NQWN6eGVVN2EzSERTc2VTRmVuenI2WllwdGFPb3ZDOHlXb1lTbHctT3RYUzdqbXk3NnNxekFmd3REMnNTX3BuV3ROM0F2OFhfWV96M1oxanVySnRycF82X2hNSG8wTFVnVm84NTg1Y090VVNNVVJSRHlDLVl0ZjBreVY2WEhOaEpBTlB5UDcw?oc=5",
+     "quando": "25/12"
+    },
+    {
      "titulo": "Soja, milho e trigo fecham em queda na Bolsa de Chicago",
      "fonte": "Globo Rural",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3JzMDdISjFWWGhPdXhNNmxpQ2dqQURVemdtMWJKaUhpQWlmSjRhdzlNbWJkakdPX0F2d3M4NXJCTjA1LXlSa2NyWkpiNjBxS3N4SnFteFdDb2o3VGpJM3pIWW1QNXQ1NE5jc3N3RTRNT1NxdEd3X2thbzhZbm1WeHJjT2xqV3hBQVRuYUQ3RnB1SmJ3X2VYUjJIeW1JdHY0NC1tODdIQUZBWkRLSWhyYnJKRnDSAcMBQVVfeXFMTnJ5UmRsR25DbkJ3d2tjRUs0bmVudE9xbEY4S2g1V0JSWTZtZkN5SGNScFVqOGJJaDZmNkhYU0lRQ19oMl95YVBxQ1YtU3JEdGtnS1lPMTJrVURDeDRWV1hubFJzMnVTNlp5eUNNRHRJMFktUklVNHRpanVqMHFhekgtUExEeF8wNGFQaWtpWVk3RGN6OWViTzE4TWY1VllIRGJUZ1l2Tk94VjN5eERvNXF5dDZFTlNpbTF2LVVmaFRnT2NR?oc=5",
      "quando": "24/12"
-    },
-    {
-     "titulo": "Contratos de soja e milho caem na bolsa de Chicago",
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DaGhlVTBPVGJKU1JJV0E4TVA3UDF1Z0wyVnRWMHdPbGdadlZzSlNranZraVctdTU5TTd5U1ZKcDZQekZuVHQxYVluM2RnN3NJUDkwRmRQREV6cGJHTlR6Y2RIT1lfNkNiYndRVGlHbFhVRE4zeXdGM3J3MA?oc=5",
-     "quando": "24/12"
-    },
-    {
-     "titulo": "Soja avança em Chicago com calor previsto no Brasil",
-     "fonte": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oQ2FzZUROU0RQZ3lfWVRTSEo0dmw0YUhoSFdmMFRmcU9ERGFIeHVMUlV6cXlQbkl6clF3ZzNoNWgxU1JQQjcwVVY1X1o2aEJldWUzczFSN1AtODU1ODNBY2JUcEFuRVFhN2JlRVFXbzVMOGVBTXBTY3l6QzJVdw?oc=5",
-     "quando": "23/12"
-    },
-    {
-     "titulo": "Onda de calor no Brasil impulsiona preços da soja em Chicago; veja cotações",
-     "fonte": "Canal Rural",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWDVfVlVSYnpWdkVMLXFOZUl4T25tQ0hsZW0xR0s2VEhYR2dpMHItb0VaNzJ5MThDMWZyVHhDaE9MTlJxVWpTc29fRXJNU0xJdVRnX2pqeU16azlsdGVQREUxeTY0RTVPN1BtZlVyS1NBVmlRODZUQUxRcEFrUm93OV9OWE1qNzMtaVh3OEg3dEZ2YmNpeTctdFVXMDVMa0taYnV1bUtaeGlMVU51T0lxODYxeGxWX0otMUNJM3JOQlhjSVp2b1Z4d2FoWFBEaWdjXzFZ?oc=5",
-     "quando": "23/12"
     }
    ]
   },
@@ -751,21 +751,21 @@
      "quando": "24/12"
     },
     {
-     "titulo": "Gadolando defende contratos com preço fixo para produtores de leite no RS",
-     "fonte": "Studio TV",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDhxczV6RnpnaklxQmF3UGlwM25qLUxZel9CdlFrb3huYUJxaV9VekhrazIwV2RITXhRRndkM1k2QnNSeHhzSDczYzVaWW1fRFo2SjFOd01sOEtkakFSSWhaVW1vaUs0TE9fd1BxbWVnTTFPWlJtN19wRmcyOFpITGdPcmZuZkxzbUZjUkZzVGlrN2pnZFNPMkM1S0F2TUVfRVdCX0poVm9OclU?oc=5",
-     "quando": "22/12"
-    },
-    {
-     "titulo": "Sistema de produção de leite da Epagri reduz em 43% o custo por litro",
-     "fonte": "Rádio Educadora",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFRaSTNiTDE1V2ppS2JuOUxnZWxGMTM3OE9uTjJyanRSWUhrbnRzd00ycExZd0d2ZlBEb2I4d2NPWXE2TXhNQmMzUXk5MFNSNWFUOW5OUEo2SkJ5NnRKSWdVeExvZTN5bEh1WVRzeUszZHJ2a3lLZWpVamJmWlZHcHEtelgzYmMyNWtHa0pIX0k4M2N6ckF0VGQ5dV9DajNMaFlsbWtZb1JGNGpvREE?oc=5",
-     "quando": "22/12"
-    },
-    {
      "titulo": "Gadolando defende preço prefixado em contratos de leite",
      "fonte": "SpaceMoney",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjbnFzRU5qNGJaaVJLWmxwR2dHY3U3a2JhZkplMWJyRzNwZDVjRHB3RlVPZEZOZi1ybHlaeG9rWlJ5b0F5VjVZTVNIUG83SGtCZmVtNWsxQ2ZSVGlBSGcyS3R4SGpLWFZKMzF3ZkM3d2RibklLdXVKOGxUVWhPMEk?oc=5",
+     "quando": "21/12"
+    },
+    {
+     "titulo": "Importações brasileiras de leite e queijo já superam em dezembro todo o volume adquirido no mesmo mês de 2025",
+     "fonte": "Notícias Agrícolas",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYTl2cm0wQnY0clEzX25HdDh3UnJwQWozQWh4eFlHa2VaNWV1bDlsLWVVaWFXZ2hyWjRIYWZWdWxWTDhWQUgxZndQajZ6bkgwbDlNeG1EQ0NJVlpVbnpoZ2NCWFk3RTFBUWR4MXVqR3U0NjZlRWJDak5DVjFjV3lxVkNpWGZPbUN5U2RyM1JFaFltMzNFeTRFRVVCODVyT1lCMVVndnEyNVVnb2ZHNlR3MVRjNU9iWTQ5eHQ0SWtyWUFCVGw0RlZTVFZybnFLYTdJem1RcnZ3UlJSZU1LczR6anhrcFNSb1dLRVlmQUx4UFBkZXJrbGN4SFVUVjU1dksyX2Jv0gGIAkFVX3lxTFBCNDZMMUl3a1NWRHZKZGNKZHg0VjUwT0tVaXJZSjlTcUV6dWl3T3FfNXJpVWxVcmFBSmsyQUdFcHBDMG9xWEhsVUlnV1QzY3FPRmVEelc1dVg0ZlR4VG5lQmp4VzFDT3Y5OE5ZbzZKejVqUTRvZWlOSmFTdzJ6WmpMTDFBSUdjSk9wbTNNQ1I1S2xDTlZCa2VkSGItOGRveDZoOUZZM1NaT2hFRFY3QmloNnpScHlINVJlckhhZFFHdjlDVU1mVUtULWowNDA4MjNuMWNkMHBhUXBqWEZ0ZDVDQXpMOWdLVWRtZzlROFplUnVYS0h5ZzVENVplTnN3RmVpdlhiZlgwMQ?oc=5",
+     "quando": "21/12"
+    },
+    {
+     "titulo": "Produtora recebe R$ 2,71 pelo litro de leite vendido a R$ 7 no mercado e revela os bastidores da produção",
+     "fonte": "CompreRural",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZmVzcDVLRFlkOGt0S3RTLWQ2UW1ON3FuYnNoQ0k3MnM1WjBZcmVuVUstdVZjRDVxY05KNzRfUjloQWxOY3FjNFJkeUVOMlA1NTNPbjVqSEU1LXdPN1pYeXYzWnNaZS1BbE1Qd05EWUt6RVhSLWhxZjhMTmdENlpaX1FVSWNBOU14VTRzWXhrdXo3dC1Cc2JIeEt1aEVOb2ZmX1RNaUdETXlpU1RpUFZiOW0xMEpncU5tVExEVEhWbWZGQ2R1M3ltWHFscw?oc=5",
      "quando": "21/12"
     }
    ]
