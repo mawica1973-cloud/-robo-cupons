@@ -1,5 +1,5 @@
 {
- "atualizado": "26/12/2026 04:23",
+ "atualizado": "26/12/2026 12:45",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -9,38 +9,38 @@
     "dias": [
      {
       "dia": "26/12",
-      "max": 38,
-      "chuva": 14
+      "max": 37,
+      "chuva": 10
      },
      {
       "dia": "27/12",
-      "max": 40,
-      "chuva": 25
+      "max": 39,
+      "chuva": 41
      },
      {
       "dia": "28/12",
-      "max": 41,
-      "chuva": 17
+      "max": 40,
+      "chuva": 7
      },
      {
       "dia": "29/12",
-      "max": 41,
-      "chuva": 20
+      "max": 40,
+      "chuva": 12
      },
      {
       "dia": "30/12",
-      "max": 40,
-      "chuva": 14
+      "max": 39,
+      "chuva": 16
      },
      {
       "dia": "31/12",
-      "max": 41,
+      "max": 40,
       "chuva": 8
      },
      {
       "dia": "01/01",
       "max": 41,
-      "chuva": 20
+      "chuva": 18
      }
     ],
     "quentes": 7,
@@ -51,38 +51,38 @@
     "dias": [
      {
       "dia": "26/12",
-      "max": 38,
-      "chuva": 0
-     },
-     {
-      "dia": "27/12",
-      "max": 40,
-      "chuva": 26
-     },
-     {
-      "dia": "28/12",
-      "max": 40,
+      "max": 37,
       "chuva": 8
      },
      {
+      "dia": "27/12",
+      "max": 39,
+      "chuva": 57
+     },
+     {
+      "dia": "28/12",
+      "max": 39,
+      "chuva": 6
+     },
+     {
       "dia": "29/12",
-      "max": 41,
+      "max": 40,
       "chuva": 12
      },
      {
       "dia": "30/12",
-      "max": 40,
-      "chuva": 6
+      "max": 39,
+      "chuva": 8
      },
      {
       "dia": "31/12",
       "max": 40,
-      "chuva": 4
+      "chuva": 10
      },
      {
       "dia": "01/01",
-      "max": 41,
-      "chuva": 8
+      "max": 40,
+      "chuva": 12
      }
     ],
     "quentes": 7,
@@ -439,6 +439,12 @@
    },
    "noticias": [
     {
+     "titulo": "Como o calor de fim de ano no Brasil mexe com os preços da soja nos EUA",
+     "fonte": "Exame",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1FmSURQTC1aMjhKY0h1OVEwRWRGX01hNV82T0llR01IYTlYQUFWOXZNVnE1cU1xUmFfYlZsR2p2MFNhT2xVc3RzLW9IUEhKZEMtaXd6X2RqMmJJb1I4RDJfbEdUMVNBV0xGT3VjN2dSUUtMQnc1VEtaMG5kYXJmMFlURUxHLW9zdjJwaHVYUVdpMFYtUE9Wc0ExNA?oc=5",
+     "quando": "26/12"
+    },
+    {
      "titulo": "Soja acumula recuo semanal em Chicago e no mercado do Paraná",
      "fonte": "SpaceMoney",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFlSZ1RWM05fMEgwNVYxdnZiTXhIRm95OXZQUENZaTltajNaWlFJTXhSUmlQSGNVMFlLVmhYT05WU3NoUk5ieGEyeXd4bGRJLXRXUHZpQ3ZHcU81ZWVLSnE3T1Vvc19MRHBESmlNN3luZWJjVDl2T0Z3c1Npdl9OOHE1NA?oc=5",
@@ -454,12 +460,6 @@
      "titulo": "Queda nos preços da soja afeta mercado em Chicago e no Brasil",
      "fonte": "boca.com.br",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUUzg1NXhMUW45NEtkbmNIeTJoUkZWOTluN3Vob203Y3E0UmVfVVp3ay1aaGxpVG1udzYzeXVhZDl3UTAzU01uUGhfbkl6cjdOTmlEM2htT21Mejl3Y3R1U051LUFOTlRnV1J6Q1V3U3lLZw?oc=5",
-     "quando": "25/12"
-    },
-    {
-     "titulo": "Soja cai em Chicago e em Paranaguá na semana do Natal",
-     "fonte": "Canal Rural",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalNZWXprX0RKUHpiZkFfTW9MQU9NQWN6eGVVN2EzSERTc2VTRmVuenI2WllwdGFPb3ZDOHlXb1lTbHctT3RYUzdqbXk3NnNxekFmd3REMnNTX3BuV3ROM0F2OFhfWV96M1oxanVySnRycF82X2hNSG8wTFVnVm84NTg1Y090VVNNVVJSRHlDLVl0ZjBreVY2WEhOaEpBTlB5UDcw?oc=5",
      "quando": "25/12"
     }
    ]
@@ -695,32 +695,7 @@
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
     "direcao": "estavel"
    },
-   "noticias": [
-    {
-     "titulo": "Cacau abre o dia em queda na bolsa de Nova York",
-     "fonte": "Globo Rural",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHJRcmUtRWlWbkdSUUxFNmVneDkyZ0lQVUEwR0dJV2N6ZjFlTk1rcmdrdDNmR0xHdW4yVlVsLVZuMHF5Qkw1SUpvZS0wemNLWWZfOUJ6WmlZelBYX2hvSW52WlFDUlFzdTRpVHBtX1ZBclB6cDN3bm9pNFd6U0FxX1NfZTZpTXJPanBneTdkMmc4SjQxbVlIeHdndnFmXzFVRnNWVUNYcVlwRmfSAboBQVVfeXFMT1lpWFdZalNlY05zZF9ZNlVBcERSVzk3QUpPTXBmTS1lV1hlVjFzemlDbEg3VGM2Yl9iMW43NlRnaG10MUFXTGJfQUxBN2tiVjhQa002ak83eENZZlJ4X0ZVVElKcGlRb0t5OTJrc013bGJnX25MVFo4cEtQUGpOMDJlcW1pam5uaERyLVc5M1JCVGVWZkV3ZXFaQXQ5bmFLbVVBSmtDMUEzakI5c3FTU2NTT0Y5TWh0akp3?oc=5",
-     "quando": "24/12"
-    },
-    {
-     "titulo": "O cacau caiu de máximos históricos, mas os bombons não estão mais baratos. Porquê?",
-     "fonte": "ECO",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt0ZHZGR21QLTZwY3BsQ3lTck5BZkhrSTNUbUoyWFM5cEQ5NVotYnB6UncxZzdUSHM0cUlQMkFvMnpnZzNFXzNhUUtpZUhkNE12WVNjdHk5SGZaYnhHeFQ4OWtHTFFCZUZnMHFIR25WaFg2MlA4NFR1R09FTW9vNGF2QWR5Uzk5SlludmdQLVRWbTlHa1poZE5pWDNjR2lveXJjR3labHRBYWpjbXYyeg?oc=5",
-     "quando": "24/12"
-    },
-    {
-     "titulo": "Clima seco em Minas Gerais eleva preços do café e cacau",
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUFIUkY5SzNib3dtbFZKNHlRdVhUSjk4OUpCUzF4VVEwa0Y5dVFoWHp5dHVLT1FGYU91NGFaalRtaENCZGs2eXdkbGtNcVlHRFdzTVMtUTA5UzFlNnZzUFVnN05HYUJrbEZaNDUtQmdBeHFHSnctOHNGWW1qVnRYLTdlUzRjZw?oc=5",
-     "quando": "23/12"
-    },
-    {
-     "titulo": "Cacau atinge a maior cotação em 3 meses e meio em Londres por problemas na safra",
-     "fonte": "CNN Brasil",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zUE1Mdk1nX0RVMVZKSzZxZE52Mk5DeVlCVmt0NHY3dDc2VVRfSVJCZkh1Q0NYM2tSeUFUdkQ0WUpYaVNyYWlHb0prb1R2NGxJSDdXTFVucFZCdXVCQ0xzVTdXd0pFZ05u?oc=5",
-     "quando": "22/12"
-    }
-   ]
+   "noticias": []
   },
   {
    "id": "leite",
