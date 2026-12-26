@@ -1,5 +1,5 @@
 {
- "atualizado": "25/12/2026 18:59",
+ "atualizado": "26/12/2026 04:23",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -8,39 +8,39 @@
     "nome": "Bebedouro",
     "dias": [
      {
-      "dia": "25/12",
-      "max": 38,
-      "chuva": 51
-     },
-     {
       "dia": "26/12",
-      "max": 39,
-      "chuva": 6
+      "max": 38,
+      "chuva": 14
      },
      {
       "dia": "27/12",
       "max": 40,
-      "chuva": 31
+      "chuva": 25
      },
      {
       "dia": "28/12",
       "max": 41,
-      "chuva": 6
+      "chuva": 17
      },
      {
       "dia": "29/12",
       "max": 41,
-      "chuva": 16
+      "chuva": 20
      },
      {
       "dia": "30/12",
-      "max": 41,
-      "chuva": 18
+      "max": 40,
+      "chuva": 14
      },
      {
       "dia": "31/12",
       "max": 41,
-      "chuva": 10
+      "chuva": 8
+     },
+     {
+      "dia": "01/01",
+      "max": 41,
+      "chuva": 20
      }
     ],
     "quentes": 7,
@@ -50,38 +50,38 @@
     "nome": "Ribeirão Preto",
     "dias": [
      {
-      "dia": "25/12",
-      "max": 37,
-      "chuva": 31
-     },
-     {
       "dia": "26/12",
       "max": 38,
-      "chuva": 2
+      "chuva": 0
      },
      {
       "dia": "27/12",
       "max": 40,
-      "chuva": 37
+      "chuva": 26
      },
      {
       "dia": "28/12",
       "max": 40,
-      "chuva": 4
+      "chuva": 8
      },
      {
       "dia": "29/12",
       "max": 41,
-      "chuva": 24
+      "chuva": 12
      },
      {
       "dia": "30/12",
-      "max": 41,
-      "chuva": 16
+      "max": 40,
+      "chuva": 6
      },
      {
       "dia": "31/12",
       "max": 40,
+      "chuva": 4
+     },
+     {
+      "dia": "01/01",
+      "max": 41,
       "chuva": 8
      }
     ],
@@ -99,7 +99,6 @@
    "valor": 4.82,
    "mes": "11/2026",
    "serie": [
-    4.68,
     4.46,
     4.26,
     4.44,
@@ -751,6 +750,12 @@
      "quando": "24/12"
     },
     {
+     "titulo": "Gadolando defende contratos com preço fixo para produtores de leite no RS",
+     "fonte": "Studio TV",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDhxczV6RnpnaklxQmF3UGlwM25qLUxZel9CdlFrb3huYUJxaV9VekhrazIwV2RITXhRRndkM1k2QnNSeHhzSDczYzVaWW1fRFo2SjFOd01sOEtkakFSSWhaVW1vaUs0TE9fd1BxbWVnTTFPWlJtN19wRmcyOFpITGdPcmZuZkxzbUZjUkZzVGlrN2pnZFNPMkM1S0F2TUVfRVdCX0poVm9OclU?oc=5",
+     "quando": "22/12"
+    },
+    {
      "titulo": "Sistema de produção de leite da Epagri reduz em 43% o custo por litro",
      "fonte": "Rádio Educadora",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFRaSTNiTDE1V2ppS2JuOUxnZWxGMTM3OE9uTjJyanRSWUhrbnRzd00ycExZd0d2ZlBEb2I4d2NPWXE2TXhNQmMzUXk5MFNSNWFUOW5OUEo2SkJ5NnRKSWdVeExvZTN5bEh1WVRzeUszZHJ2a3lLZWpVamJmWlZHcHEtelgzYmMyNWtHa0pIX0k4M2N6ckF0VGQ5dV9DajNMaFlsbWtZb1JGNGpvREE?oc=5",
@@ -760,12 +765,6 @@
      "titulo": "Gadolando defende preço prefixado em contratos de leite",
      "fonte": "SpaceMoney",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjbnFzRU5qNGJaaVJLWmxwR2dHY3U3a2JhZkplMWJyRzNwZDVjRHB3RlVPZEZOZi1ybHlaeG9rWlJ5b0F5VjVZTVNIUG83SGtCZmVtNWsxQ2ZSVGlBSGcyS3R4SGpLWFZKMzF3ZkM3d2RibklLdXVKOGxUVWhPMEk?oc=5",
-     "quando": "21/12"
-    },
-    {
-     "titulo": "Importações brasileiras de leite e queijo já superam em dezembro todo o volume adquirido no mesmo mês de 2025",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYTl2cm0wQnY0clEzX25HdDh3UnJwQWozQWh4eFlHa2VaNWV1bDlsLWVVaWFXZ2hyWjRIYWZWdWxWTDhWQUgxZndQajZ6bkgwbDlNeG1EQ0NJVlpVbnpoZ2NCWFk3RTFBUWR4MXVqR3U0NjZlRWJDak5DVjFjV3lxVkNpWGZPbUN5U2RyM1JFaFltMzNFeTRFRVVCODVyT1lCMVVndnEyNVVnb2ZHNlR3MVRjNU9iWTQ5eHQ0SWtyWUFCVGw0RlZTVFZybnFLYTdJem1RcnZ3UlJSZU1LczR6anhrcFNSb1dLRVlmQUx4UFBkZXJrbGN4SFVUVjU1dksyX2Jv0gGIAkFVX3lxTFBCNDZMMUl3a1NWRHZKZGNKZHg0VjUwT0tVaXJZSjlTcUV6dWl3T3FfNXJpVWxVcmFBSmsyQUdFcHBDMG9xWEhsVUlnV1QzY3FPRmVEelc1dVg0ZlR4VG5lQmp4VzFDT3Y5OE5ZbzZKejVqUTRvZWlOSmFTdzJ6WmpMTDFBSUdjSk9wbTNNQ1I1S2xDTlZCa2VkSGItOGRveDZoOUZZM1NaT2hFRFY3QmloNnpScHlINVJlckhhZFFHdjlDVU1mVUtULWowNDA4MjNuMWNkMHBhUXBqWEZ0ZDVDQXpMOWdLVWRtZzlROFplUnVYS0h5ZzVENVplTnN3RmVpdlhiZlgwMQ?oc=5",
      "quando": "21/12"
     }
    ]
