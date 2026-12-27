@@ -1,5 +1,5 @@
 {
- "atualizado": "27/12/2026 04:24",
+ "atualizado": "27/12/2026 13:22",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -9,38 +9,38 @@
     "dias": [
      {
       "dia": "27/12",
-      "max": 39,
-      "chuva": 35
+      "max": 37,
+      "chuva": 63
      },
      {
       "dia": "28/12",
-      "max": 40,
-      "chuva": 10
+      "max": 38,
+      "chuva": 4
      },
      {
       "dia": "29/12",
-      "max": 40,
-      "chuva": 19
+      "max": 39,
+      "chuva": 6
      },
      {
       "dia": "30/12",
       "max": 39,
-      "chuva": 22
+      "chuva": 6
      },
      {
       "dia": "31/12",
-      "max": 40,
-      "chuva": 2
+      "max": 39,
+      "chuva": 0
      },
      {
       "dia": "01/01",
-      "max": 41,
-      "chuva": 12
+      "max": 40,
+      "chuva": 4
      },
      {
       "dia": "02/01",
       "max": 40,
-      "chuva": 45
+      "chuva": 35
      }
     ],
     "quentes": 7,
@@ -51,38 +51,38 @@
     "dias": [
      {
       "dia": "27/12",
-      "max": 39,
-      "chuva": 31
+      "max": 37,
+      "chuva": 67
      },
      {
       "dia": "28/12",
-      "max": 39,
-      "chuva": 10
+      "max": 38,
+      "chuva": 12
      },
      {
       "dia": "29/12",
-      "max": 40,
-      "chuva": 25
+      "max": 39,
+      "chuva": 16
      },
      {
       "dia": "30/12",
       "max": 39,
-      "chuva": 10
+      "chuva": 2
      },
      {
       "dia": "31/12",
-      "max": 40,
-      "chuva": 6
+      "max": 38,
+      "chuva": 8
      },
      {
       "dia": "01/01",
-      "max": 40,
-      "chuva": 16
+      "max": 39,
+      "chuva": 4
      },
      {
       "dia": "02/01",
-      "max": 40,
-      "chuva": 29
+      "max": 39,
+      "chuva": 33
      }
     ],
     "quentes": 7,
@@ -439,6 +439,12 @@
    },
    "noticias": [
     {
+     "titulo": "Calor no Brasil faz preço da soja disparar na bolsa de Chicago",
+     "fonte": "TV Sim Brasil",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0swSUNxY2hsXzhTaHBoQWZ1MVcyRXlwbDlUNHZ6UHFVS1FjQ25uTWlFY3dZQWlsa21FRktCVW56X0hJUFZlUWE1NUYwb1BUZXk5ckJobEVUQl9oYUFFVlRUbXFHaWN0WHh4bnNGREhSZC0yRDl5OW1lWmF5WVUzb2t6UU1QRWt6MWhrSVpfMkxYQmJsSkNrazFUVzlJc3BHVjFqdmh3?oc=5",
+     "quando": "27/12"
+    },
+    {
      "titulo": "Como o calor de fim de ano no Brasil mexe com os preços da soja nos EUA",
      "fonte": "Exame",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1FmSURQTC1aMjhKY0h1OVEwRWRGX01hNV82T0llR01IYTlYQUFWOXZNVnE1cU1xUmFfYlZsR2p2MFNhT2xVc3RzLW9IUEhKZEMtaXd6X2RqMmJJb1I4RDJfbEdUMVNBV0xGT3VjN2dSUUtMQnc1VEtaMG5kYXJmMFlURUxHLW9zdjJwaHVYUVdpMFYtUE9Wc0ExNA?oc=5",
@@ -454,12 +460,6 @@
      "titulo": "Preço da soja cai em Chicago e em Paranaguá na semana do Natal",
      "fonte": "MT HOJE",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTG5uYUR0NnBNZkZEbVdkeWZqSFJXVm9YblBVZkUxc3FtLU5CRjN0VzIwXzZhWHhPcThWMUdOS1YzN0RqbUM5NExVS1p5Q3Z4ZVUwNmZsY2U1TXJIR2pOSy10NDdncWI2Sm56VS1VeWRKbFNnVXdTbUUzS05HSWhuMDRVRWdFU18zcDdCT1JaNHpzdWpyZEZmVm9ieC1tcmJjVkNBbXJQdw?oc=5",
-     "quando": "25/12"
-    },
-    {
-     "titulo": "Queda nos preços da soja afeta mercado em Chicago e no Brasil",
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUUzg1NXhMUW45NEtkbmNIeTJoUkZWOTluN3Vob203Y3E0UmVfVVp3ay1aaGxpVG1udzYzeXVhZDl3UTAzU01uUGhfbkl6cjdOTmlEM2htT21Mejl3Y3R1U051LUFOTlRnV1J6Q1V3U3lLZw?oc=5",
      "quando": "25/12"
     }
    ]
@@ -744,10 +744,10 @@
    },
    "noticias": [
     {
-     "titulo": "Preço do leite pago à produção desce na ilha de São Jorge",
-     "fonte": "RTP Açores",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3BUWXNXb2tvaG9FTEdEY0ppa0I5dFZLR0pGbVJhWHUyNWpOQm92M2xnN1MzdUVIcmhPdVp6cjNIa2RYQ09rck0tR043OTM2SkpOZG45ZEVEMklUWDNnVnB3YVZTLXplX0lVOVQyb3hKWVM4bUxTTEdIV05MN1ppRWRWNHBpdHZ0bWMxdjhIVQ?oc=5",
-     "quando": "24/12"
+     "titulo": "Sistema de produção de leite a base de pasto reduz em 43% o custo de produção em Santa Catarina",
+     "fonte": "Rádio Itatiaia",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkE2Q2llZW9KVFUtaFpUZTZTMkJlSVVIQ2wwZVJCc2dxV3puSEJlM1BHY2RpZm95MzJ6SFFtbHZ3aGxjTW5ZZTBrMHhObm5QVTZfOXNVRjZwMURnZFJVVUdLb0Vta2Z1ZmV2R01QWi15STVwYjVYb1FGVUFtNDZ1SnRGZUU3RFYzRl8tTjhuR2NKX3lvZG1LZFlORGllX0FpMW5fYlNMb3hMR0Q4UkhJR1Z3WW9RRXJLRVhPZl8zLW42Y3lmU1pz?oc=5",
+     "quando": "27/12"
     },
     {
      "titulo": "Gadolando defende contratos com preço fixo para produtores de leite no RS",
