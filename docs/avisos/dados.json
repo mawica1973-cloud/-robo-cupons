@@ -1,5 +1,5 @@
 {
- "atualizado": "26/12/2026 17:58",
+ "atualizado": "27/12/2026 04:24",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -8,39 +8,39 @@
     "nome": "Bebedouro",
     "dias": [
      {
-      "dia": "26/12",
-      "max": 37,
-      "chuva": 10
-     },
-     {
       "dia": "27/12",
       "max": 39,
-      "chuva": 41
+      "chuva": 35
      },
      {
       "dia": "28/12",
       "max": 40,
-      "chuva": 7
+      "chuva": 10
      },
      {
       "dia": "29/12",
-      "max": 41,
-      "chuva": 12
+      "max": 40,
+      "chuva": 19
      },
      {
       "dia": "30/12",
       "max": 39,
-      "chuva": 16
+      "chuva": 22
      },
      {
       "dia": "31/12",
       "max": 40,
-      "chuva": 8
+      "chuva": 2
      },
      {
       "dia": "01/01",
+      "max": 41,
+      "chuva": 12
+     },
+     {
+      "dia": "02/01",
       "max": 40,
-      "chuva": 18
+      "chuva": 45
      }
     ],
     "quentes": 7,
@@ -50,39 +50,39 @@
     "nome": "Ribeirão Preto",
     "dias": [
      {
-      "dia": "26/12",
-      "max": 37,
-      "chuva": 8
-     },
-     {
       "dia": "27/12",
       "max": 39,
-      "chuva": 57
+      "chuva": 31
      },
      {
       "dia": "28/12",
       "max": 39,
-      "chuva": 6
+      "chuva": 10
      },
      {
       "dia": "29/12",
       "max": 40,
-      "chuva": 12
+      "chuva": 25
      },
      {
       "dia": "30/12",
       "max": 39,
-      "chuva": 8
+      "chuva": 10
      },
      {
       "dia": "31/12",
       "max": 40,
-      "chuva": 10
+      "chuva": 6
      },
      {
       "dia": "01/01",
       "max": 40,
-      "chuva": 12
+      "chuva": 16
+     },
+     {
+      "dia": "02/01",
+      "max": 40,
+      "chuva": 29
      }
     ],
     "quentes": 7,
@@ -296,7 +296,7 @@
     "ok": true
    },
    "int": {
-    "valor": 1279.0,
+    "valor": 1276.0,
     "data": "24/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
@@ -361,7 +361,7 @@
      1295.25,
      1267.5,
      1284.75,
-     1279.0
+     1276.0
     ],
     "datas": [
      "01/10",
@@ -425,13 +425,13 @@
      "23/12",
      "24/12"
     ],
-    "var30": 3.6466774716369525,
-    "var1": -0.44755789064020235
+    "var30": 3.403565640194489,
+    "var1": -0.6810663553220471
    },
-   "paridade": 2.6683400236016994,
+   "paridade": 2.6620812119747996,
    "prev": {
-    "pct": -5.710818680953322,
-    "curva": -3.537920250195465,
+    "pct": -5.508286790432759,
+    "curva": -3.3307210031347965,
     "dolar": -2.252593388400647,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
@@ -493,7 +493,7 @@
     "ok": true
    },
    "int": {
-    "valor": 17.5,
+    "valor": 17.479999542236328,
     "data": "24/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
@@ -558,7 +558,7 @@
      17.559999465942383,
      17.420000076293945,
      17.670000076293945,
-     17.5
+     17.479999542236328
     ],
     "datas": [
      "01/10",
@@ -622,13 +622,13 @@
      "23/12",
      "24/12"
     ],
-    "var30": -0.9060014088027056,
-    "var1": -0.9620830535366961
+    "var30": -1.0192542850002257,
+    "var1": -1.0752718349589694
    },
-   "paridade": 2.19058208215,
+   "paridade": 2.18807850246932,
    "prev": {
-    "pct": -2.140879509689586,
-    "curva": 0.11428833007812501,
+    "pct": -1.9170682862311605,
+    "curva": 0.34325729326271637,
     "dolar": -2.252593388400647,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
@@ -672,13 +672,13 @@
     "unidade": ""
    },
    "int": {
-    "valor": 5692.0,
+    "valor": 5776.0,
     "data": "24/12",
     "unidade": "US$/tonelada",
     "fonte": "Bolsa de Nova York (ICE)",
     "ok": true,
     "serie": [
-     5692.0
+     5776.0
     ],
     "datas": [
      "24/12"
@@ -686,22 +686,16 @@
     "var30": null,
     "var1": null
    },
-   "paridade": 32.318606800000005,
+   "paridade": 32.7955504,
    "prev": {
-    "pct": -2.012174608962425,
-    "curva": 0.2459592410400562,
+    "pct": -3.3018210909489865,
+    "curva": -1.0734072022160666,
     "dolar": -2.252593388400647,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
-    "direcao": "estavel"
+    "direcao": "cai"
    },
    "noticias": [
-    {
-     "titulo": "Cacau abre o dia em queda na bolsa de Nova York",
-     "fonte": "Globo Rural",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHJRcmUtRWlWbkdSUUxFNmVneDkyZ0lQVUEwR0dJV2N6ZjFlTk1rcmdrdDNmR0xHdW4yVlVsLVZuMHF5Qkw1SUpvZS0wemNLWWZfOUJ6WmlZelBYX2hvSW52WlFDUlFzdTRpVHBtX1ZBclB6cDN3bm9pNFd6U0FxX1NfZTZpTXJPanBneTdkMmc4SjQxbVlIeHdndnFmXzFVRnNWVUNYcVlwRmfSAboBQVVfeXFMT1lpWFdZalNlY05zZF9ZNlVBcERSVzk3QUpPTXBmTS1lV1hlVjFzemlDbEg3VGM2Yl9iMW43NlRnaG10MUFXTGJfQUxBN2tiVjhQa002ak83eENZZlJ4X0ZVVElKcGlRb0t5OTJrc013bGJnX25MVFo4cEtQUGpOMDJlcW1pam5uaERyLVc5M1JCVGVWZkV3ZXFaQXQ5bmFLbVVBSmtDMUEzakI5c3FTU2NTT0Y5TWh0akp3?oc=5",
-     "quando": "24/12"
-    },
     {
      "titulo": "O cacau caiu de máximos históricos, mas os bombons não estão mais baratos. Porquê?",
      "fonte": "ECO",
@@ -719,6 +713,12 @@
      "fonte": "CNN Brasil",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zUE1Mdk1nX0RVMVZKSzZxZE52Mk5DeVlCVmt0NHY3dDc2VVRfSVJCZkh1Q0NYM2tSeUFUdkQ0WUpYaVNyYWlHb0prb1R2NGxJSDdXTFVucFZCdXVCQ0xzVTdXd0pFZ05u?oc=5",
      "quando": "22/12"
+    },
+    {
+     "titulo": "Cacau atinge maior preço em dois meses em Nova York com temor sobre safra africana",
+     "fonte": "WebTV Paracatu",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RaMjBySzJmX0YwaXk1X29tZkFsa2d4MmE2WUhXZW5HbGlhZG5kN2MzZ3l2M2hnX3RzMFhfY2ItRHVuUUsxdEoxMTNEbnNuYnZBckdMQjRGbkw0RlpGQkRPUFNHRl9vMHlhRjRJSHo0UFV5RmVsYmJhNzBHOUI3N3FNU0dMc1NYSlVnVjhzWW9qM3lsSnRWNngwRmNIQUZ4aktjbl83RTZNc1pxU0w5ZmtyamVkWTBFVFlKVFdUMm1vQQ?oc=5",
+     "quando": "21/12"
     }
    ]
   },
@@ -771,9 +771,7 @@
   }
  ],
  "concorrentes": [],
- "falhas": [
-  "Tesouro"
- ],
+ "falhas": [],
  "gatilhos": {
   "quente": 32.0,
   "frio": 22.0,
@@ -783,6 +781,11 @@
   "insumo": 3.0
  },
  "historico": [
+  {
+   "quando": "27/12 04:24",
+   "titulo": "📊 Cacau: estimativa mudou",
+   "texto": "Cacau deve cair (-3,3%). Antes: estavel. Estimativa, não é certeza."
+  },
   {
    "quando": "24/12 13:37",
    "titulo": "💰 Tesouro Prefixado 2032",
