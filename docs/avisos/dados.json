@@ -1,5 +1,5 @@
 {
- "atualizado": "27/12/2026 13:22",
+ "atualizado": "27/12/2026 18:29",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -24,12 +24,12 @@
      },
      {
       "dia": "30/12",
-      "max": 39,
+      "max": 40,
       "chuva": 6
      },
      {
       "dia": "31/12",
-      "max": 39,
+      "max": 40,
       "chuva": 0
      },
      {
@@ -71,7 +71,7 @@
      },
      {
       "dia": "31/12",
-      "max": 38,
+      "max": 39,
       "chuva": 8
      },
      {
@@ -439,6 +439,12 @@
    },
    "noticias": [
     {
+     "titulo": "Preço da soja em 2027 depende de três números que podem anular uma alta em Chicago",
+     "fonte": "CompreRural",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43X2VRR083V2NPUFFBNjNrZ2RBb291dlhvSDZoN3BmY1M3TXhDN3dEWjF4WTVoSWxxeGtPeDgyTzVsbno4UWpwWFlPTHVZUVk2MWQtSUZuQ0V1TXpGekp4Tk9WN1M4dF9zRVhVZ0Rn?oc=5",
+     "quando": "27/12"
+    },
+    {
      "titulo": "Calor no Brasil faz preço da soja disparar na bolsa de Chicago",
      "fonte": "TV Sim Brasil",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0swSUNxY2hsXzhTaHBoQWZ1MVcyRXlwbDlUNHZ6UHFVS1FjQ25uTWlFY3dZQWlsa21FRktCVW56X0hJUFZlUWE1NUYwb1BUZXk5ckJobEVUQl9oYUFFVlRUbXFHaWN0WHh4bnNGREhSZC0yRDl5OW1lWmF5WVUzb2t6UU1QRWt6MWhrSVpfMkxYQmJsSkNrazFUVzlJc3BHVjFqdmh3?oc=5",
@@ -454,12 +460,6 @@
      "titulo": "Soja acumula recuo semanal em Chicago e no mercado do Paraná",
      "fonte": "SpaceMoney",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFlSZ1RWM05fMEgwNVYxdnZiTXhIRm95OXZQUENZaTltajNaWlFJTXhSUmlQSGNVMFlLVmhYT05WU3NoUk5ieGEyeXd4bGRJLXRXUHZpQ3ZHcU81ZWVLSnE3T1Vvc19MRHBESmlNN3luZWJjVDl2T0Z3c1Npdl9OOHE1NA?oc=5",
-     "quando": "25/12"
-    },
-    {
-     "titulo": "Preço da soja cai em Chicago e em Paranaguá na semana do Natal",
-     "fonte": "MT HOJE",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTG5uYUR0NnBNZkZEbVdkeWZqSFJXVm9YblBVZkUxc3FtLU5CRjN0VzIwXzZhWHhPcThWMUdOS1YzN0RqbUM5NExVS1p5Q3Z4ZVUwNmZsY2U1TXJIR2pOSy10NDdncWI2Sm56VS1VeWRKbFNnVXdTbUUzS05HSWhuMDRVRWdFU18zcDdCT1JaNHpzdWpyZEZmVm9ieC1tcmJjVkNBbXJQdw?oc=5",
      "quando": "25/12"
     }
    ]
