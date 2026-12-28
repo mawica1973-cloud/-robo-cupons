@@ -1,5 +1,5 @@
 {
- "atualizado": "27/12/2026 18:29",
+ "atualizado": "28/12/2026 05:20",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -8,39 +8,39 @@
     "nome": "Bebedouro",
     "dias": [
      {
-      "dia": "27/12",
-      "max": 37,
-      "chuva": 63
-     },
-     {
       "dia": "28/12",
-      "max": 38,
+      "max": 37,
       "chuva": 4
      },
      {
       "dia": "29/12",
-      "max": 39,
-      "chuva": 6
+      "max": 38,
+      "chuva": 8
      },
      {
       "dia": "30/12",
-      "max": 40,
-      "chuva": 6
+      "max": 39,
+      "chuva": 4
      },
      {
       "dia": "31/12",
       "max": 40,
-      "chuva": 0
+      "chuva": 4
      },
      {
       "dia": "01/01",
       "max": 40,
-      "chuva": 4
+      "chuva": 3
      },
      {
       "dia": "02/01",
       "max": 40,
-      "chuva": 35
+      "chuva": 20
+     },
+     {
+      "dia": "03/01",
+      "max": 39,
+      "chuva": 67
      }
     ],
     "quentes": 7,
@@ -50,24 +50,19 @@
     "nome": "Ribeirão Preto",
     "dias": [
      {
-      "dia": "27/12",
-      "max": 37,
-      "chuva": 67
-     },
-     {
       "dia": "28/12",
       "max": 38,
-      "chuva": 12
+      "chuva": 2
      },
      {
       "dia": "29/12",
-      "max": 39,
-      "chuva": 16
+      "max": 38,
+      "chuva": 9
      },
      {
       "dia": "30/12",
       "max": 39,
-      "chuva": 2
+      "chuva": 0
      },
      {
       "dia": "31/12",
@@ -76,13 +71,18 @@
      },
      {
       "dia": "01/01",
-      "max": 39,
-      "chuva": 4
+      "max": 38,
+      "chuva": 2
      },
      {
       "dia": "02/01",
-      "max": 39,
-      "chuva": 33
+      "max": 40,
+      "chuva": 18
+     },
+     {
+      "dia": "03/01",
+      "max": 38,
+      "chuva": 46
      }
     ],
     "quentes": 7,
@@ -296,13 +296,12 @@
     "ok": true
    },
    "int": {
-    "valor": 1276.0,
-    "data": "24/12",
+    "valor": 1250.25,
+    "data": "28/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
     "ok": true,
     "serie": [
-     1284.0,
      1278.25,
      1280.75,
      1303.0,
@@ -361,10 +360,10 @@
      1295.25,
      1267.5,
      1284.75,
-     1276.0
+     1279.0,
+     1250.25
     ],
     "datas": [
-     "01/10",
      "02/10",
      "05/10",
      "06/10",
@@ -423,15 +422,16 @@
      "21/12",
      "22/12",
      "23/12",
-     "24/12"
+     "24/12",
+     "28/12"
     ],
-    "var30": 3.403565640194489,
-    "var1": -0.6810663553220471
+    "var30": 0.502411575562701,
+    "var1": -2.2478498827208755
    },
-   "paridade": 2.6620812119747996,
+   "paridade": 2.6083597455105747,
    "prev": {
-    "pct": -5.508286790432759,
-    "curva": -3.3307210031347965,
+    "pct": -5.1062469307508795,
+    "curva": -2.919416116776645,
     "dolar": -2.252593388400647,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
@@ -493,7 +493,7 @@
     "ok": true
    },
    "int": {
-    "valor": 17.479999542236328,
+    "valor": 17.5,
     "data": "24/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
@@ -558,7 +558,7 @@
      17.559999465942383,
      17.420000076293945,
      17.670000076293945,
-     17.479999542236328
+     17.5
     ],
     "datas": [
      "01/10",
@@ -622,44 +622,19 @@
      "23/12",
      "24/12"
     ],
-    "var30": -1.0192542850002257,
-    "var1": -1.0752718349589694
+    "var30": -0.9060014088027056,
+    "var1": -0.9620830535366961
    },
-   "paridade": 2.18807850246932,
+   "paridade": 2.19058208215,
    "prev": {
-    "pct": -1.9170682862311605,
-    "curva": 0.34325729326271637,
+    "pct": -2.140879509689586,
+    "curva": 0.11428833007812501,
     "dolar": -2.252593388400647,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
     "direcao": "estavel"
    },
-   "noticias": [
-    {
-     "titulo": "Açúcar dispara em Nova Iorque e Londres com real valorizado e corte na produção da Conab",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdlplTGpRb2pCMi1qSmUzVF9nQlFsM0s1VjlEbHg2aHBER2xDajF0d0J0WWRwNjU0MW5xeEtFeEFhVVo1TXkzWWwzdTAxdl9qM0RrWTMwNWVtZElBV2NJdmRzRXc1RmNTa0JEc20yMHQ2QUVIQWZzVXpqV2pCLU5Ed1hoYktaYVQ1VGdfNmU0alk3cDAzaUQ2dC1yZTFSZmhUTFFEa3BmbTRvNWZsQkRZSV84VVU4NFNBM0t4bHpmdkhLeFhOSGI1b284LTlyaFdXZ09Ka1ZDZGtUTGpna093dmtPYXNoLXkzX2l3MmRhVFM5bUJr0gH6AUFVX3lxTE9xaFRjY0Zfam9QRW9aWlZrM2h5Yk9aU0ZYcld3XzlsR2FjSDdFeWZBc3RRWEhHcFVKTnhfVGVBT3hLejZzNzdYY0ZlLUREcVF2LW9yS3RWaGlVckdQWHFhSXVRVjNjNHBueTdwaUZEbFo5OUY2TTBaamtvYXhHTTVnd0k0Nmtna0ptRFpKel82OEY5Vjc5TDZVaS1ucUhjREdRZG9PajdNckpXazBMMUpSVGs1bkt4NURNNUtjS3JfdjJGaXBBeklnYjg1ZHJUZTRVaXBGaThsUU9sOGxpOTBPc0hCR1pfcDVWVlhUcmJ2TnJsWE5xelZxbFE?oc=5",
-     "quando": "23/12"
-    },
-    {
-     "titulo": "Preços do açúcar dispararam em 2026 diante de queda da produção da Índia, mas real fraco conteve ganhos",
-     "fonte": "SAFRAS & Mercado",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVkNfQ3JFVE1xRkFyemx0TWF3OHlRVEVTdVplVm5EREZFelZxX3hhMDJPRWNRb0d0Um42Si1IODZVMVRXQjlJbXlTLUlJVkUyVjJ1NmQxOTY2UWlDREc3U1pnbmU5NUZPbXl5VklGQm1iVU9IelJYZF9RR1FtaHNGSTNZN2tOci14QnJnamhvUUVidDdQR0w3V3ZKUC1LQzZDYkNmZzBJM1FSRHk2TXM3bE5fMGNQQjVEYTNURUNtSUR1NEE?oc=5",
-     "quando": "23/12"
-    },
-    {
-     "titulo": "Cotações de cacau e açúcar flutuam em meio a incertezas na produção",
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNjVWNlZ2YVhZSUVWTVhuZkdVRFI3MVVjY3drZEtBYmFsRUNyRGhzUkJ2MmtXT0hrYllzdWgwdndySUlJVm1jZnBZSnJUcGpkZEx4RF9UOHVLa2dETEZYY0ZhSE9iWHgzclR2NEt2SUZiVERqdi01YktiUWdiSHNOYkFDbWFYTEZoRHJxQWYzRkhhS1N2TXVEV3RSRFlTb0Uz?oc=5",
-     "quando": "22/12"
-    },
-    {
-     "titulo": "Açúcar perde força em Nova Iorque e Londres após dados de produção do Brasil",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWkc5M09qMTZZN05XdlhoRmxyLVdzR1JTNnF2SFl5Rk42aXVZSHNFYlJuVjNpWU44UlI3M25LTkstM2xHVjU1OXM2MlNlWDVBM0NhbHlocHB6bnZ6RzJzVG55dlozY1dvYlJGRTZvSDYxNHEwbERiUUc1Yng2U2xKVlgyS28yQkNpcm1jRUdsN0xzTEl6NlhNcFk1ajNsOHE2TXBCdExjcWVrU0ZMcDZXdThKWjkwb0liT1FvYnV1WHR1SWhYZ05ZQ1QzOEFjck56dE5JRDNhaGR2Tk5uSlFBeW41STTSAeoBQVVfeXFMT01uZTVlQnJxWWlLNFluTU14RzB4NmF1T0FQZERQR193alJ4Q3Frd01XS2RyT1hnbjh1czhIZklvbWhYUEp6b0RjcVJkaG0wY3NyaVBvdWxBejFId2ZxcDQ2X0oxN2VlMTE2dmZ3aG1FNmdxZ21rVmtQUDdFcmx2QVc2YW1leUM0VV9kYkRrY05GQnNCOEpxUDh4bV8yQTJTaHR4aEl0UHpxTE5pV0I1OVdxRnIyNzBfTVEyWGxRNGRBYWhEVk5UeWlUa0QtV1VQMEVCOWllelQ4R2lZcmloYUpYdWpVMDF0VWxB?oc=5",
-     "quando": "22/12"
-    }
-   ]
+   "noticias": []
   },
   {
    "id": "cacau",
@@ -688,8 +663,8 @@
    },
    "paridade": 32.7955504,
    "prev": {
-    "pct": -3.3018210909489865,
-    "curva": -1.0734072022160666,
+    "pct": -3.4372053106326406,
+    "curva": -1.2119113573407203,
     "dolar": -2.252593388400647,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
@@ -750,6 +725,12 @@
      "quando": "27/12"
     },
     {
+     "titulo": "Preço do leite pago à produção desce na ilha de São Jorge",
+     "fonte": "RTP Açores",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3BUWXNXb2tvaG9FTEdEY0ppa0I5dFZLR0pGbVJhWHUyNWpOQm92M2xnN1MzdUVIcmhPdVp6cjNIa2RYQ09rck0tR043OTM2SkpOZG45ZEVEMklUWDNnVnB3YVZTLXplX0lVOVQyb3hKWVM4bUxTTEdIV05MN1ppRWRWNHBpdHZ0bWMxdjhIVQ?oc=5",
+     "quando": "24/12"
+    },
+    {
      "titulo": "Gadolando defende contratos com preço fixo para produtores de leite no RS",
      "fonte": "Studio TV",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDhxczV6RnpnaklxQmF3UGlwM25qLUxZel9CdlFrb3huYUJxaV9VekhrazIwV2RITXhRRndkM1k2QnNSeHhzSDczYzVaWW1fRFo2SjFOd01sOEtkakFSSWhaVW1vaUs0TE9fd1BxbWVnTTFPWlJtN19wRmcyOFpITGdPcmZuZkxzbUZjUkZzVGlrN2pnZFNPMkM1S0F2TUVfRVdCX0poVm9OclU?oc=5",
@@ -760,12 +741,6 @@
      "fonte": "Rádio Educadora",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFRaSTNiTDE1V2ppS2JuOUxnZWxGMTM3OE9uTjJyanRSWUhrbnRzd00ycExZd0d2ZlBEb2I4d2NPWXE2TXhNQmMzUXk5MFNSNWFUOW5OUEo2SkJ5NnRKSWdVeExvZTN5bEh1WVRzeUszZHJ2a3lLZWpVamJmWlZHcHEtelgzYmMyNWtHa0pIX0k4M2N6ckF0VGQ5dV9DajNMaFlsbWtZb1JGNGpvREE?oc=5",
      "quando": "22/12"
-    },
-    {
-     "titulo": "Gadolando defende preço prefixado em contratos de leite",
-     "fonte": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjbnFzRU5qNGJaaVJLWmxwR2dHY3U3a2JhZkplMWJyRzNwZDVjRHB3RlVPZEZOZi1ybHlaeG9rWlJ5b0F5VjVZTVNIUG83SGtCZmVtNWsxQ2ZSVGlBSGcyS3R4SGpLWFZKMzF3ZkM3d2RibklLdXVKOGxUVWhPMEk?oc=5",
-     "quando": "21/12"
     }
    ]
   }
