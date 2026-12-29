@@ -1,17 +1,54 @@
 {
- "atualizado": "28/12/2026 17:10",
+ "atualizado": "29/12/2026 05:27",
  "clima": {
   "status": "quente",
-  "frase": "Semana quente: 7 dias com máxima de 32 °C ou mais. Reforçar estoque.",
+  "frase": "Semana quente: 6 dias com máxima de 32 °C ou mais. Reforçar estoque.",
   "cidades": [
    {
     "nome": "Bebedouro",
     "dias": [
      {
-      "dia": "28/12",
-      "max": 36,
-      "chuva": 8
+      "dia": "29/12",
+      "max": 38,
+      "chuva": 24
      },
+     {
+      "dia": "30/12",
+      "max": 38,
+      "chuva": 0
+     },
+     {
+      "dia": "31/12",
+      "max": 38,
+      "chuva": 14
+     },
+     {
+      "dia": "01/01",
+      "max": 39,
+      "chuva": 10
+     },
+     {
+      "dia": "02/01",
+      "max": 40,
+      "chuva": 43
+     },
+     {
+      "dia": "03/01",
+      "max": 39,
+      "chuva": 82
+     },
+     {
+      "dia": "04/01",
+      "max": 31,
+      "chuva": 84
+     }
+    ],
+    "quentes": 6,
+    "frios": 0
+   },
+   {
+    "nome": "Ribeirão Preto",
+    "dias": [
      {
       "dia": "29/12",
       "max": 38,
@@ -24,68 +61,31 @@
      },
      {
       "dia": "31/12",
-      "max": 39,
-      "chuva": 12
-     },
-     {
-      "dia": "01/01",
-      "max": 39,
-      "chuva": 12
-     },
-     {
-      "dia": "02/01",
-      "max": 40,
-      "chuva": 41
-     },
-     {
-      "dia": "03/01",
-      "max": 40,
-      "chuva": 84
-     }
-    ],
-    "quentes": 7,
-    "frios": 0
-   },
-   {
-    "nome": "Ribeirão Preto",
-    "dias": [
-     {
-      "dia": "28/12",
-      "max": 37,
-      "chuva": 25
-     },
-     {
-      "dia": "29/12",
-      "max": 38,
-      "chuva": 17
-     },
-     {
-      "dia": "30/12",
-      "max": 38,
-      "chuva": 2
-     },
-     {
-      "dia": "31/12",
       "max": 38,
       "chuva": 16
      },
      {
       "dia": "01/01",
       "max": 38,
-      "chuva": 2
+      "chuva": 6
      },
      {
       "dia": "02/01",
-      "max": 40,
-      "chuva": 27
+      "max": 39,
+      "chuva": 39
      },
      {
       "dia": "03/01",
-      "max": 39,
-      "chuva": 70
+      "max": 38,
+      "chuva": 79
+     },
+     {
+      "dia": "04/01",
+      "max": 31,
+      "chuva": 81
      }
     ],
-    "quentes": 7,
+    "quentes": 6,
     "frios": 0
    }
   ]
@@ -272,12 +272,11 @@
    "nome": "Soja",
    "icone": "ti-plant-2",
    "nac": {
-    "valor": 160.64,
-    "data": "23/12/2026",
+    "valor": 159.44,
+    "data": "28/12/2026",
     "unidade": "R$/saca 60 kg, Paranaguá",
     "fonte": "CEPEA",
     "serie": [
-     165.91,
      165.44,
      164.97,
      166.91,
@@ -291,18 +290,18 @@
      165.59,
      165.56,
      163.05,
-     160.64
+     160.64,
+     159.44
     ],
     "ok": true
    },
    "int": {
-    "valor": 1254.5,
-    "data": "28/12",
+    "valor": 1256.0,
+    "data": "29/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
     "ok": true,
     "serie": [
-     1278.25,
      1280.75,
      1303.0,
      1297.5,
@@ -361,10 +360,10 @@
      1267.5,
      1284.75,
      1279.0,
-     1254.5
+     1256.75,
+     1256.0
     ],
     "datas": [
-     "02/10",
      "05/10",
      "06/10",
      "07/10",
@@ -423,15 +422,16 @@
      "22/12",
      "23/12",
      "24/12",
-     "28/12"
+     "28/12",
+     "29/12"
     ],
-    "var30": 0.8440514469453377,
-    "var1": -1.9155590304925725
+    "var30": -0.809476801579467,
+    "var1": -0.05967774020290431
    },
-   "paridade": 2.61317003781015,
+   "paridade": 2.6162945934552,
    "prev": {
-    "pct": -5.04681110641264,
-    "curva": -3.0091669988043046,
+    "pct": -5.08226544232917,
+    "curva": -3.0453821656050954,
     "dolar": -2.100862570778438,
     "venc": "01/2028",
     "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
@@ -439,27 +439,27 @@
    },
    "noticias": [
     {
-     "titulo": "Soja mantém perdas acima de 20 pontos em Chicago com pressão do farelo e temores sobre demanda chinesa",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNckpZdmhpMHBDQ1EwTDFhMVZGS0FhSVAyd05FcUVEeW9FaDNveXZvVWVYUzNaNDNfSFdpMTJmbl9RQjNoZTJPWmFlOFNYMkdNRW41dTN1TjNhVGs3azh4WHp2X1RPRS1teHF5YUxiVURld3VmNldHYTRVcGU3aUdOOHRyY1N0WklHWUVFQklqSTE5V1lFZU53QnJsRHJvX3RTakw1d0JwREhxdjBrSk4xN3JkWFBPNUZTdlBWSzRLTHFfSnVLMXdXbUUwZHhvXzBZQmJORW9vVEdnR3JKZGg4d0Rac1Q5V2kzbVFHVVhqNmxjM2x1UGhKQ9IB_gFBVV95cUxQNEJnMWxJcTNLaVE2X1B4eDRQcGlSRTNDeG1LQXZMeWJvYTVmN01YWlFsRmFQaGc0VGtHbndxdy1rN2hMZ2JOa3psTzdOVW02MHVMMnl4anJQTXNiLVFvTWVXbjhWN01WV1hMRk5GRHR5aEFwOS1ydHdqeGYwSFJsSmI0QnR6LWkzclNpdFRnbUVtYzZ5b3diMFpUM05qSVlMZWI4S0VmM3AwazlYdnRkWnFURTRuR1Z6NnN6aF84d2hfSWcxLXhIM0p5WGlJd0I1UWFGdHRWc21fbU8zUjR1WURhcVdGb1Q3MEV2LXFuSmF0ZVFCdEJhWEFhQ0Zkdw?oc=5",
+     "titulo": "Soja despenca em Chicago após ameaça de Trump sobre compras da China e derruba preços no Brasil",
+     "fonte": "Canal Rural",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMmJ4UWdEN3JCNVRzbXRVS3daTDE5amNSOEh1YW1MMXB6eU9rc195RTB3QkxGbEpvZEg3a1hJNXR0b1dDdWVWaGVTc01UZURBd1UtUVB1VEh4ZEpFMER0eldTazBENDJySXdvOFNhcERhZDFsY1ZiWkpwTC1iN3FncFFDMldFZ0dSZFN2UG5BODA1OUx4SUVZSndsbWlTcFMyQkZkNnJncDZlMG5Rck9iYmxQam5iZGtuRUVOdFk1OTRMRFFjWlF4UC1ZcGhYQjJZVUhQRWVaY0hzaFZwZ2daUF9wTDU1bUhWY3lOeDRQSQ?oc=5",
      "quando": "28/12"
     },
     {
-     "titulo": "Soja cai mais de 20 pontos em Chicago com tensão entre EUA e China, enquanto plantio no Brasil atinge 95,4%",
-     "fonte": "Portal do Agronegócio",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZHRMZWJUSjM0eUUxdkJMb0JvXy03MHF4ZDdpdjh6QXAxRVpmOVRxU0FGMG4tN0V1OW50QWo4RnpRZ0F3NGFzOWNJVkFXVzN6bUtrcUZDWEpOS2lxdDI0SV82bi1RWmcyMS1vRERqY281NUp0OUZtYWVQSTFsZFBTNU16Y0RtRE1YR0tTUFh3QkVRczJueG5EYlNmVUFlTVMyUzI2TFhRUDVFQTlOQ1ZZcXZ5ZTFrUkVqWENaSThXeWE0MTNLSnlSZnctZGdqYlpSUk9TOWhJOUZPc0N1ZVhiSi1pX1VKVmRTRld0SDBRRVBUeXVjbGIzak9jckZ5UTg?oc=5",
+     "titulo": "Soja, milho e trigo caem em Chicago após tensão entre EUA e China; veja o impacto nas exportações de Mato Grosso",
+     "fonte": "CenárioMT",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaXBIMDNWYWFjeHhaTmNfT3pfb1l2alB5eDZySDNsTzE1WGExSkxBLUNaTndxOTBPSHl5cFlrMDQydzJ2OUNxcVNuaEVKMXJjSU5KY3NSaFdpZzhFTll1YWRTZzlNN2ExUEZKaEdxQmJGUTdnZkNjOW8yNHpyaWx4RDlGQnpCdTNTaElVT2kyblBtejU5WXpTczhhRjA2M1g5aWN2M0xuU0Z5SEdELWpFZU1JREl5OU9SS2lPVTB2VnJyRWJnYkRVUkN1TFItblRNMFh4WVdOWWI?oc=5",
      "quando": "28/12"
     },
     {
-     "titulo": "Soja em Chicago cai mais de 22 pontos com nova tensão entre China e EUA",
-     "fonte": "CompreRural",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PRWJhVUFxUzlQbDdxSVZFXzNxT3FMTHJWYXlWbWVpUW1aa19SME1ydjhSeldLZDVPQXZsY0lFc2h4QWdNTHVkUzUtQlA2SXdhVUExdWRtdFh4N2ZPY2czcVEtVXBibWZkM3pGcA?oc=5",
+     "titulo": "Temor de nova guerra comercial derruba preço da soja em Chicago",
+     "fonte": "The AgriBiz",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOV8zUHpHVUZ4VFNkdnl3VVNWZlFqTHBrMzg4eHZ1dUVEejF3cFQ2bGFDYnhqZmx5ekl2SVNBWmxDSzg5VTVsY1ZfbmFGbkRVUTRHTi1tUTJhWkZNcmxGSldoWWNLUFZPY3JzTW5JM0UyS21MUlptM3BHZnZLQWk5emxTYlpYb2N3cnExVV9RZWg5SGhYRG9Ec2ZmaFk5ZGZIbm9VWUU5ZzJWYU96QjVv?oc=5",
      "quando": "28/12"
     },
     {
-     "titulo": "Soja/Cepea: Demanda firme sustenta preços, apesar de safra recorde",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTlptTU1POGJmX2VrRkZ2X1lFbHJyNUphSEVlY1BvcWZCSzJpdEhYZno1Y0RpU3JnLUpzWDNHVmtVODJoT3JSWXpWS0M0aVBlWWQ0LTdUbnZkVzdvd3gxRHk0dV9ZNVRqMm0zVDJVXzhJMk4yNU1PMnJNSDRKOWZOVmZMMXQwcjVxaFJFSTBHdWhDR2tqWjJ5NXZ1aTlTNFE3VVBQUXpGenJCOGs2c01sYnI3UncxNjdDWDJleXRiS0VRcnk0REHSAcsBQVVfeXFMTWZXMkFCNDVkTHkyOTBCNGhkTVphRmJmTUxsOWNhNWtlSGJZY2UyajNqZjNlaTdxNmdfa3F5VGNVQ3pVUUMwQXN4T1Z5ZDFHb056cnFwXzNMV1JoWUc4M2h4WmxCSHBkRWdIU0NRRkY2QU1QTjRkbHM3WTA2a1JjWVJRdS11azd6ZDNVNzhHZ19vUUJ4d2FhYjRSZkpyQXAzYnd2ZFBuQXlZcWdJTmJxU25PUjNCR0FLNjlZRWZWdHRmR2Y1WmhqMThWclE?oc=5",
+     "titulo": "Soja, milho e trigo caem na bolsa de Chicago",
+     "fonte": "Globo Rural",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUxSSk9KN1dNSnJldnY3dGFrSkh1LXdQdGJzZW1ianB2Um1waW5vdENwVVlYR0h4ZmJ3bWY3WG56WXBJaUZkVFdIWWlSY0VxQzF3WHZhVFB0c19DQ0FSQldrMFkwYUpJVGsydzRoOUpsMzFadE9fekw4VVhHdHY3dnhla21jWG0yMVNWc2FaT1JTSDhsbXJmVkZLeFVxTTFDWWhrM0NqRjFlZ9IBuAFBVV95cUxNbFdXUm9MUDM1Y0F1bFlTYzFBSWNhd2VaWmhNY2VkeFRqdmJPenhJUkRmQUh2bEhKdHVya0lYcm5tcDg5alJja05pMmxWcWgzaV9HcDBxTl9uSkQ4ZlVEOEd1bUpVamNmZHBza3pNUHpYeXBhN2ZjelpydjRsUml0QklmRThDN25UVzNyTkxzUnpMYjJRcjNYeXZGNHJsc0lkTk9KQmo3ZHJXUEVVNkd4bWM5cUF6YzJP?oc=5",
      "quando": "28/12"
     }
    ]
@@ -469,12 +469,11 @@
    "nome": "Açúcar",
    "icone": "ti-cube",
    "nac": {
-    "valor": 139.59,
-    "data": "23/12/2026",
+    "valor": 139.45,
+    "data": "28/12/2026",
     "unidade": "R$/saca 50 kg, cristal SP",
     "fonte": "CEPEA",
     "serie": [
-     134.29,
      134.13,
      134.16,
      134.4,
@@ -488,7 +487,8 @@
      139.78,
      139.2,
      139.18,
-     139.59
+     139.59,
+     139.45
     ],
     "ok": true
    },
@@ -627,14 +627,20 @@
    },
    "paridade": 2.135944320328557,
    "prev": {
-    "pct": -1.5853015860982533,
-    "curva": 0.5266246447298139,
+    "pct": -1.5280158182290005,
+    "curva": 0.5851397342122538,
     "dolar": -2.100862570778438,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
     "direcao": "estavel"
    },
    "noticias": [
+    {
+     "titulo": "Café arábica se afasta da máxima de oito semanas; açúcar também cai Por Reuters",
+     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZVk1OURaTlJ1Sk1ZdXhYSnVsRWxibzJOempqX3pDdGFuUkZBTmRwakQ4dVlWNElFMWh6NzN1bXI2QXVySXppVVpJX1JSUklwU2p3RHBuNVFCU1kzZkVMOHJDSmljX1pabXJLNlllQk1oal82dlZnTVJCcE9GNGxtY01GWHBUSHZTMWY5bHpoMVk4enBDbG45cnBxSU8xb2s3M3pQV3VlMmR4RmNob2pHa00xX3RQVGVtdnlXRA?oc=5",
+     "quando": "28/12"
+    },
     {
      "titulo": "Café e açúcar sobem em dezembro, enquanto milho acumula queda no mês",
      "fonte": "Rádio Grande FM",
@@ -651,12 +657,6 @@
      "titulo": "Preços do açúcar dispararam em 2026 diante de queda da produção da Índia, mas real fraco conteve ganhos",
      "fonte": "SAFRAS & Mercado",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVkNfQ3JFVE1xRkFyemx0TWF3OHlRVEVTdVplVm5EREZFelZxX3hhMDJPRWNRb0d0Um42Si1IODZVMVRXQjlJbXlTLUlJVkUyVjJ1NmQxOTY2UWlDREc3U1pnbmU5NUZPbXl5VklGQm1iVU9IelJYZF9RR1FtaHNGSTNZN2tOci14QnJnamhvUUVidDdQR0w3V3ZKUC1LQzZDYkNmZzBJM1FSRHk2TXM3bE5fMGNQQjVEYTNURUNtSUR1NEE?oc=5",
-     "quando": "23/12"
-    },
-    {
-     "titulo": "Açúcar cristal se recupera no segundo semestre de 2026 e atinge maior preço desde maio de 2025",
-     "fonte": "CONEXÃO MT",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUkczQTZEWThKQWlhVFJydXdRclVJOEdtTER4RGN6QkFiemdDN2xLOTlUd0RtSGpmSmVBbTk0bFhRQUhlc0dnZlR5ejYxN2pYUXc1X2xqUDJLUlY4UEZGZXJIcW5zY2drU0VYTnJSQWIwMmdMQ2FYUWQtWGZBRmVVNU1nZEl5Z2llV1FjeWFIR2NpMmtvYm9NdEwwcG9hTDlNVWluME14MHlmN21rbXI3LWpabjdvM1FCUWUwUVUzcTVGOTFveVJFcg?oc=5",
      "quando": "23/12"
     }
    ]
@@ -688,8 +688,8 @@
    },
    "paridade": 32.0134077,
    "prev": {
-    "pct": -1.8754882505057524,
-    "curva": 0.23021073136178502,
+    "pct": -1.8234787919812812,
+    "curva": 0.2833362847529662,
     "dolar": -2.100862570778438,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
@@ -715,10 +715,10 @@
      "quando": "22/12"
     },
     {
-     "titulo": "Cacau sobe 2,42% e alcança maior cotação em dois meses em Nova York",
-     "fonte": "Juruá 24 horas",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXhxTjVxaWdiNl82eFBFT1lBajFxME1KUnAxRWdrWlpQbzZrUHRDX0xXTFU0Y0NRT1NNRW85OUI0bmQxUmU0LTk5VEJUUF9HY3ctQVlMVkJLZzVKZHUyVUhzUlFVUWVmZG9wTFdMNU5jMW5Ram9mVWwzZER6aTdIWTdzbHNQdkJPN0laeWNfRGI1czNHRlJtTVhoT3hKYkE?oc=5",
-     "quando": "21/12"
+     "titulo": "Crise do cacau pode avançar até meados de 2027 com mais de 70 mil toneladas estocadas no Brasil",
+     "fonte": "Mercado do Cacau",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbmtrU19BTGJqNEppMjQ3RnJNVE05dVAzbkR1VkJNZ0tNMkJOTTRnTGVHQ3NzM0R6TDVSWktJQmFsODNxTVgydmp2VDdxODNLYzIyNHBMeTJwalM0MGgwcjhZWWNHR1pTNERiWHR1TktiQlRsczFNNHVwTFNBWER6NTY2ZENLa1ozN1dxYnVSODZQdVJqRmQ4Vy1NVlZBaXpCZE5paTNsYjItdVpCU2VMdk5qRmc1SXZ2MmxLeVZyMmxKdW82?oc=5",
+     "quando": "28/12"
     }
    ]
   },
