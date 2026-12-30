@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 05:01",
+ "atualizado": "30/12/2026 14:08",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 6 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -9,33 +9,33 @@
     "dias": [
      {
       "dia": "30/12",
-      "max": 38,
+      "max": 36,
       "chuva": 0
      },
      {
       "dia": "31/12",
       "max": 38,
-      "chuva": 41
+      "chuva": 32
      },
      {
       "dia": "01/01",
-      "max": 39,
-      "chuva": 4
+      "max": 38,
+      "chuva": 6
      },
      {
       "dia": "02/01",
-      "max": 40,
-      "chuva": 49
+      "max": 38,
+      "chuva": 53
      },
      {
       "dia": "03/01",
-      "max": 38,
-      "chuva": 76
+      "max": 37,
+      "chuva": 90
      },
      {
       "dia": "04/01",
-      "max": 34,
-      "chuva": 82
+      "max": 35,
+      "chuva": 75
      },
      {
       "dia": "05/01",
@@ -52,37 +52,37 @@
      {
       "dia": "30/12",
       "max": 38,
-      "chuva": 2
+      "chuva": 0
      },
      {
       "dia": "31/12",
-      "max": 37,
-      "chuva": 41
+      "max": 36,
+      "chuva": 27
      },
      {
       "dia": "01/01",
       "max": 38,
-      "chuva": 0
+      "chuva": 4
      },
      {
       "dia": "02/01",
-      "max": 38,
+      "max": 37,
       "chuva": 45
      },
      {
       "dia": "03/01",
-      "max": 37,
-      "chuva": 77
+      "max": 35,
+      "chuva": 80
      },
      {
       "dia": "04/01",
-      "max": 36,
-      "chuva": 88
+      "max": 35,
+      "chuva": 86
      },
      {
       "dia": "05/01",
       "max": 31,
-      "chuva": 96
+      "chuva": 100
      }
     ],
     "quentes": 6,
@@ -115,10 +115,9 @@
    ]
   },
   "dolar": {
-   "valor": 5.6797,
-   "data": "29/12/2026",
+   "valor": 5.6768,
+   "data": "30/12/2026",
    "serie": [
-    5.543,
     5.5501,
     5.5686,
     5.5912,
@@ -139,10 +138,10 @@
     5.6568,
     5.6779,
     5.6691,
-    5.6797
+    5.6797,
+    5.6768
    ],
    "datas": [
-    "27/11",
     "30/11",
     "01/12",
     "02/12",
@@ -163,7 +162,8 @@
     "23/12",
     "24/12",
     "28/12",
-    "29/12"
+    "29/12",
+    "30/12"
    ]
   },
   "focus": {
@@ -175,14 +175,13 @@
   }
  },
  "tesouro": {
-  "data": "28/12/2026",
+  "data": "29/12/2026",
   "titulos": [
    {
     "id": "IPCA+ 2050",
-    "taxa": 7.21,
-    "pu": 936.93,
+    "taxa": 7.25,
+    "pu": 929.23,
     "serie": [
-     7.57,
      7.39,
      6.98,
      7.19,
@@ -203,15 +202,15 @@
      7.18,
      7.17,
      7.16,
-     7.21
+     7.21,
+     7.25
     ]
    },
    {
     "id": "Prefixado 2032",
-    "taxa": 13.85,
-    "pu": 524.14,
+    "taxa": 13.92,
+    "pu": 522.81,
     "serie": [
-     15.27,
      14.92,
      13.96,
      14.09,
@@ -232,15 +231,15 @@
      13.98,
      13.91,
      13.79,
-     13.85
+     13.85,
+     13.92
     ]
    },
    {
     "id": "Selic 2027",
     "taxa": 0.07,
-    "pu": 20602.8,
+    "pu": 20613.27,
     "serie": [
-     0.03,
      0.03,
      0.03,
      0.03,
@@ -258,6 +257,7 @@
      0.06,
      0.06,
      0.06,
+     0.07,
      0.07,
      0.07,
      0.07,
@@ -296,7 +296,7 @@
     "ok": true
    },
    "int": {
-    "valor": 1257.25,
+    "valor": 1258.5,
     "data": "30/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
@@ -361,7 +361,7 @@
      1279.0,
      1256.75,
      1265.75,
-     1257.25
+     1258.5
     ],
     "datas": [
      "06/10",
@@ -425,19 +425,28 @@
      "29/12",
      "30/12"
     ],
-    "var30": -0.2973830293417922,
-    "var1": -0.6715386134702745
+    "var30": -0.19825535289452814,
+    "var1": -0.5727829350187637
    },
-   "paridade": 2.623795167609525,
+   "paridade": 2.6250628160736,
    "prev": {
-    "pct": -5.489618388951955,
-    "curva": -3.2809703718433085,
-    "dolar": -2.283571315386386,
-    "venc": "01/2028",
-    "metodo": "contrato futuro de 01/2028 × dólar esperado no Focus",
-    "direcao": "cai"
+    "pct": -0.19825535289452814,
+    "metodo": "só a tendência dos últimos 30 dias (sem contrato futuro)",
+    "direcao": "estavel"
    },
    "noticias": [
+    {
+     "titulo": "Soja volta a cair em Chicago nesta 4ª feira, com pressão mais intensa sobre o óleo e petróleo em forte baixa",
+     "fonte": "Notícias Agrícolas",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWG55dXU5XzVMb1ZyQmJfbHFva1R2LXlyS0I3VEhSaHZnUFFKcHR0SnJ1YnRvZTg5bnYxMWIyMXBCWGZITXFKSEZfU251Si0zR1dOaC0tdmhwdXpJUXpkM0JsV3Jyall1M19PZWFQdWNCZGdpRGMwT3ZSb3JsbG5lc1QxRENha2xlVEs2bW9aYVlVT25tcVE1U1RTTTVWYjRaY3lCTTJ5aFlzQ2dsRVlkU09GSTlNclY3NFl1eUNnVXE0dlJSdGo1NHowNGJlcXVDRWthMWVTZXBWMUwzckdkUjBwUlhzOVljQjBTRjRKelF3SWJQbXAyeFZXcy1EUQ?oc=5",
+     "quando": "30/12"
+    },
+    {
+     "titulo": "Soja enfrenta calor de 40°C e temporais no Brasil, enquanto Chicago recua e safra pode cair para 176,7 milhões de toneladas",
+     "fonte": "CONEXÃO MT",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR09iT2NGWFlqTVlnQVBaY2hrS2VMUm84VWFGWmdhM2dBZnV5Ym9meUs1Mk1wQ2VzNnEtMmVDZXFsUTFHYl9OY0dyUGZDcTRoWmpnaU50RFlzV3AyNER4MzBfLXpDV25TMjMyMHJUWkkxUnRrVW1TRjZ1SFlkcTFIUEg4LVUwcmtaTGprMlc4U2M5ZXBuSFBNcXhneU5xVkplMDFyWHFvTjRsbklpdmVkQ0YxcjNHc1BURnJzV3puNGNVYkxleFFxRUtXRTlSbDMtZUd4eEVIVmVOVzlRWFFUVDVfMS02a2gxUWkw?oc=5",
+     "quando": "30/12"
+    },
     {
      "titulo": "Grãos têm alta na bolsa de Chicago; milho e soja se destacam",
      "fonte": "boca.com.br",
@@ -448,18 +457,6 @@
      "titulo": "Soja sobe em Chicago com compras da China, mas mercado brasileiro tem pouca movimentação",
      "fonte": "Canal Rural",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX3RQU2g5X0gzWGs3ejlfNVVrc0MwSmRldERWWGNDTkFnRGhmbjM4MElseE8zZTZaUnl2ckc0T2RZR3BMS3N6czJodm9RaDF2VUpkcVExQUxBWHZYTFB6NmpGWU9pMThOWDdJQnd4dGwzUFdPdDY4WFZaaEh2NTVNVUtSejdMUDVNNXRBamZLT2E4NlJIbV9xanpZbXl2V1g3cTF4VGJpM3l1TUdPdjc5TGpPUFpzUFkxanBCV1Jwam1zdGx0eUkxa1FXQnpGWE9oMUpYVURaSGRiTlQzZ2dMNDV0QUg?oc=5",
-     "quando": "29/12"
-    },
-    {
-     "titulo": "Soja intensifica ganhos em Chicago, acompanhando altas do milho e do trigo",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMnJ0ekp6VXpHTndOMi1lRGQ3Y29RYXpleWZKU3pFdVd0aHlQd0NwYlJZMG9NVWNZbW51RldjeU5ER1pyZHJXLXd4NGp2c2FtU090T0hGRVluekZkV1JmUzRpSWp1cTYwendyNXJULXJyZFVUanhRakxLcFJESGM3QVJEc25rMG00UDZicHU4SFVXd3hndzJTSlN1QnllSUw3YU44ZGgyT05YYXVqQXNoaUNndHRMLUhPM0tsUnZrM0dEX2psTmVOZTFNLUdJXzhOYUHSAdcBQVVfeXFMTkdib0UxaTZCdFB5ckt2NjI1ZFZIZjlUd0tRQ0oxemtKOTJPQk5SNVRrSFA0dEtQTXllQUJpeHhVeDJZT0lYQ0t5NXZ1bHp1b1ptV0hqYUxqNXI4ZHI5QjlJa0JxaVhuUVF4Y0dRY1FKdmwxRlkzUkd1Sml1SWVGZVpwalhuSGRFVWc5dEFtNHV2dGZnakN6QWx4aXdXM1dfb3BYN3dKOGV2ZDBHWmsxSWRWZFBOMUV1Y3hPalVtZUYyQjduRkY4UW9yY3RUMndDQmY1OGp2LXM?oc=5",
-     "quando": "29/12"
-    },
-    {
-     "titulo": "Soja cai até 2,43% no Brasil após tombo em Chicago, mas ensaia recuperação com China, dólar e clima no radar",
-     "fonte": "Portal do Agronegócio",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPN3NRaUZZbHZad2dCZmtxS2FmUzd4SmdlelRiUWlHSmF3Q3F5MVFYLWZFcEg5Um1kSlJrbEFKSF9OckthY3RUdk1DRzE1WGlXSDhSUjJ1UFg5eXpnNk1WcnVNcFkyN2JYOHE4RTkwOEoxSDA2T3A1WUVYMllacE1zdWc0OEQ1RjBCcEdtNHF1TUt6S2hoQk1JcFB5T0Z0TjJHaTMtZlE0d2E5a2tGRGMtVGdGSkVLMU1YT21aczRDNEFwYU9ZVVNaTXZ0bWxKZUVTM2pxSERrUFhoeVc2YjJqZGpMbjBnU0FkR09YeS02SGNJRkp1d1hTTjBfazBaZEk?oc=5",
      "quando": "29/12"
     }
    ]
@@ -493,13 +490,12 @@
     "ok": true
    },
    "int": {
-    "valor": 17.170000076293945,
-    "data": "29/12",
+    "valor": 17.030000686645508,
+    "data": "30/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
     "ok": true,
     "serie": [
-     20.729999542236328,
      20.81999969482422,
      20.829999923706055,
      20.149999618530273,
@@ -558,10 +554,10 @@
      17.670000076293945,
      17.5,
      17.09000015258789,
-     17.170000076293945
+     17.170000076293945,
+     17.030000686645508
     ],
     "datas": [
-     "05/10",
      "06/10",
      "07/10",
      "08/10",
@@ -620,16 +616,17 @@
      "23/12",
      "24/12",
      "28/12",
-     "29/12"
+     "29/12",
+     "30/12"
     ],
-    "var30": -8.524242634250616,
-    "var1": 0.46810955524737385
+    "var30": -8.832974258962393,
+    "var1": -0.8153720968337679
    },
-   "paridade": 2.1499553322970075,
+   "paridade": 2.131336400699768,
    "prev": {
-    "pct": -2.112833986087659,
-    "curva": 0.1747273530122389,
-    "dolar": -2.283571315386386,
+    "pct": -1.6021688537287138,
+    "curva": 0.6459113245320528,
+    "dolar": -2.233652762119508,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
     "direcao": "estavel"
@@ -672,30 +669,36 @@
     "unidade": ""
    },
    "int": {
-    "valor": 5488.0,
-    "data": "29/12",
+    "valor": 5322.0,
+    "data": "30/12",
     "unidade": "US$/tonelada",
     "fonte": "Bolsa de Nova York (ICE)",
     "ok": true,
     "serie": [
-     5488.0
+     5322.0
     ],
     "datas": [
-     "29/12"
+     "30/12"
     ],
     "var30": null,
     "var1": null
    },
-   "paridade": 31.1701936,
+   "paridade": 30.211929599999998,
    "prev": {
-    "pct": -1.3932977304318084,
-    "curva": 0.9110787172011662,
-    "dolar": -2.283571315386386,
+    "pct": -2.068320720567296,
+    "curva": 0.16910935738444194,
+    "dolar": -2.233652762119508,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
     "direcao": "estavel"
    },
    "noticias": [
+    {
+     "titulo": "Cacau cai cerca de 4% com entregas na Costa do Marfim",
+     "fonte": "XTB.com",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOckJTX1RIMkhPdUhLbnJkMEpJSW9JRjdobm8zcWwzQnVGZVFROFloM3JXTGtzQ3owOTBSXzFCV0U5RGdEbmwwQUJEZGVtOWNXam5MakVDdnpCSzlMS0hCV3JBVmR6MHhiZnZUSkF3QmVaRVhBSEUzeEktbTZrbHpFN0ZlQ1NUbHJQdU9FVi0xd0V3Mk8xd3VqSVNmWU9GZFJxX2tCYk9TUTVhdEpFdTBiNFVhSHZXb2luOTZkODJRZklSY1ZTekEtWlJxcjQxbEhma2IzaE5vSXRIQkFyVVNna3NHdXJiQWVS?oc=5",
+     "quando": "30/12"
+    },
     {
      "titulo": "Cotações de cacau convencional caem 2,26% na Bahia e 2,16% no Espírito Santo, refletindo o peso doméstico antes da virada do ano",
      "fonte": "Notícias Agrícolas",
@@ -712,12 +715,6 @@
      "titulo": "Cacau abre o dia em queda na bolsa de Nova York",
      "fonte": "Globo Rural",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHJRcmUtRWlWbkdSUUxFNmVneDkyZ0lQVUEwR0dJV2N6ZjFlTk1rcmdrdDNmR0xHdW4yVlVsLVZuMHF5Qkw1SUpvZS0wemNLWWZfOUJ6WmlZelBYX2hvSW52WlFDUlFzdTRpVHBtX1ZBclB6cDN3bm9pNFd6U0FxX1NfZTZpTXJPanBneTdkMmc4SjQxbVlIeHdndnFmXzFVRnNWVUNYcVlwRmfSAboBQVVfeXFMT1lpWFdZalNlY05zZF9ZNlVBcERSVzk3QUpPTXBmTS1lV1hlVjFzemlDbEg3VGM2Yl9iMW43NlRnaG10MUFXTGJfQUxBN2tiVjhQa002ak83eENZZlJ4X0ZVVElKcGlRb0t5OTJrc013bGJnX25MVFo4cEtQUGpOMDJlcW1pam5uaERyLVc5M1JCVGVWZkV3ZXFaQXQ5bmFLbVVBSmtDMUEzakI5c3FTU2NTT0Y5TWh0akp3?oc=5",
-     "quando": "24/12"
-    },
-    {
-     "titulo": "O cacau caiu de máximos históricos, mas os bombons não estão mais baratos. Porquê?",
-     "fonte": "ECO",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt0ZHZGR21QLTZwY3BsQ3lTck5BZkhrSTNUbUoyWFM5cEQ5NVotYnB6UncxZzdUSHM0cUlQMkFvMnpnZzNFXzNhUUtpZUhkNE12WVNjdHk5SGZaYnhHeFQ4OWtHTFFCZUZnMHFIR25WaFg2MlA4NFR1R09FTW9vNGF2QWR5Uzk5SlludmdQLVRWbTlHa1poZE5pWDNjR2lveXJjR3labHRBYWpjbXYyeg?oc=5",
      "quando": "24/12"
     }
    ]
@@ -744,28 +741,28 @@
    },
    "noticias": [
     {
-     "titulo": "Retrospectiva: Leite vive um 2026 de altos e baixos devido concorrência com importação e altos custos de produção",
-     "fonte": "SBA1",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN2xXSFFVTXEtTENUZ2ZRWVJaMTdNUXpJTFBQNlVNdm1VWkJDOHNWM1hONHpUNlpIVlpEbHhHVEFQOFEybktRdmIxeWtaQWtncVpCbExjUkl4Mk5wMmVONUNMU09pTWJxaS0tUkpfcVh0RDRpdGthWFl6eUdTMzBLc1dwaGxOMVRGVWhLQ05fNmxTTmEwcHhILWNsTVpKLTBpNjVnMjVvMm5uWHU0Vy0tTzBDNGhPMkVleGNpbGdlNkw2YVJlZnhxdEVCYldlaEU0cnZjdTBQVDNYZHJGcUFtd29kMVA4TUE?oc=5",
-     "quando": "29/12"
+     "titulo": "Produção de leite deve crescer apenas 1% em 2027, e recuperação dos preços dependerá da demanda, aponta Cepea",
+     "fonte": "CONEXÃO MT",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RuTDhjNDZTTENiVjJweE1wUWtLTElVcVhqeXRreFBUUk9wSTM1WDdBLXBnYlVpTExkX18xQjRISy1fbkhvUlROMmFFNVQ1V1JYaGxKa1R0ZGRoSFZqWnI0NU1LNUtnT2VQU2JadE9ITFUtTlhoQ3lXZWpTRVZkMkxmWTVLMGFmQVdISHdfa1k4SlJHRzNXR2JDTmNrclVibVVRU0F2V21FNDF2Ry0wMDZUWDc4WnRMWTY1eHlPdTBYQnNXU2JGYXR2MndQMkxEUThBSlJnaVE?oc=5",
+     "quando": "30/12"
     },
     {
-     "titulo": "Custo de produção do leite sobe 7,59% em 2026 e pressiona margem dos produtores",
-     "fonte": "O Presente Rural",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURWbjIxaWc3SlVOWGpoUFpkeTJhLXRHUkxER2s4UE9qRmVQNUVoY1AtYTlPOWVNczVTSll0cFU4UDNzRnhvRWh2ZUt1aVhBWkpOTWpvQjZiZm9FSlRqeWh2TkZIUzNpOURrRWtGYmJtTXpucV9Cd0JLNWtrUmZuZDlkNHg3Zm9jOVh1czhiU29EdW9sdkVXYnJsUzZpdTROcTU2b3NkTHNRVjhQ?oc=5",
-     "quando": "28/12"
+     "titulo": "Mercado de leite deve crescer apenas 1% em 2027, e recuperação dos preços ainda é incerta",
+     "fonte": "CenárioMT",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWxxUmtNNi12bjQtV0ZUek0xWEw4bmt6em1ZY24yaTFCdHI1MEpmS2VLS2ZfREJBWnd4VFN6aXlrTkpyM0p4WVZIMm96aWdYeUFHaXlva3NJQUxtbjZEUFpiNDhOSXBhQ1A5bUxtVFl4MEU2UzlJdmdKTjI1bno0NG52X1h0Mm5QYklLcWNudzJMaHVaUVlvT3JyX0JGWmpEUk1VOFNMMzQxSTRUWnRRclZnUFRpR0hlMkE?oc=5",
+     "quando": "30/12"
     },
     {
-     "titulo": "Preço do leite ao produtor cai 5,28% e deve seguir pressionado no início de 2027",
-     "fonte": "Portal do Agronegócio",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY29KM3k4X0RGeUpZTHpYTllTdHl3d0JjNGlKU1RFX1p1aE9sQk02eERKdDVCVGNSRWI5cHlmelFCV05LMmxEaXJ5UHVWWGR0ZTRYSkhnX3VRbVhleHRPTXpNNC1VMVNuS2hZTmxJZWJYaUc3dFBrMS1TTDZ1VVoxRlg4aEFBTDltWEdFX3VPNEMxQ1JlRi1Uelo4aHZvZ0V1cjlGZXJLRTdxRlo2SzN4TFFjdXIwak1vRmp5UDA0a0hDWG9xcVJ3RHU0LW8tbGtQeW1Qd0lTQUZkbS1SaExDR2MzVWE?oc=5",
-     "quando": "28/12"
+     "titulo": "Leite/Cepea: Produção deve crescer menos; recuperação do preço depende da demanda",
+     "fonte": "Notícias Agrícolas",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVhWekJuQ3NNenFTa2Ftd0lwZ1JWNHBMUXdkOHNSRkotLUszUXVIMi14ZHNwZzhJemtSUUViYjlRUE1FV2daM0pGalFnVEUteHJKYU5nbkhWQTB0a3dZR19jQ3pHWjhhdElZc2lEOUxONGlOeGpGU2dKRXZqck5aRHNlWUVNX043RkVUb2xwZng4eDZrbFpzVGxNQ1YybVJ3QnJyZ3JhU2xtdE1hXzBfS1laSzVWMHFKb0g4T2hlbWxRM0VacklEM2FnTEhCLTVZMlVsTTBRaHc0ZkHSAeABQVVfeXFMTjQ4WDhGQTBFeHpiY25Ua25jUkdxa2s5TlhNd0JwcXNaS2hJV1YxS1F3MEFmcjZ0Wl92aGMwbF9aT2ZzajJxb0hUemUxWFFlRXVfNDlkZUJsWmY3alRiSnFHa1Y2LVVQX0R4XzRXVFJSbVlncU1XMmtOSmFFQ3ZYcnJONUo5SUFuLTFGM29yaGhaZHVhaHNWRW15YkI3VF9xWnFmdktzRFN4M3hTX2FYNjlGeTRhZ1pqd3g4RXdfSFlSVW9vc1NvdlFEYVVuU284alVUOEVhdG51QTFSSFJWN0M?oc=5",
+     "quando": "30/12"
     },
     {
-     "titulo": "Jaru produz mais de 93 mil litros de leite por dia; preço pago ao produtor sobe 31,7% em um ano",
-     "fonte": "Portal P1",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LVFEtYzRRakdBeUdzbVpRY1JBOXRUVmlod2tqdFBvQlRtSk91RmRjc3lBenBmT0xtdWJleEdKMnBnNEN1bGJUS0FqSm8yVHF0VWV3THRqbFhPS04yOUtobkYyNDlOQnotWnBMZUwwSjRiRUdZVWMwYU5QaU1Fdw?oc=5",
-     "quando": "28/12"
+     "titulo": "LEITE/CEPEA: Preço do leite ao produtor cai em novembro pelo 3º mês consecutivo",
+     "fonte": "CEPEA-Esalq/USP",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlQyZUtNWkFEMFJ2bWRMRzN2aFJUNUtkdjByNEdYREUwYXZSNDRYUXBtenltdHc5TG05X3R0SHlabWxxYVo4TzdnclFFZE9oTUt6cEp6WnJQSWtRUnJXaGNxblFCUUJqR1VMb2QxcGc0ZnctZ05qUTFUQnZQZlItcWNPVnJSRGF4bmdHc3BwUGZ0dFEzUlpnRDllNi1OdlMxS0ptaXo1c25FQlN4Vzlvekt6bXd6cXlkM1M4OQ?oc=5",
+     "quando": "30/12"
     }
    ]
   }
@@ -781,6 +778,16 @@
   "insumo": 3.0
  },
  "historico": [
+  {
+   "quando": "30/12 14:08",
+   "titulo": "📊 Soja: estimativa mudou",
+   "texto": "Soja deve ficar estável (-0,2%). Antes: cai. Estimativa, não é certeza."
+  },
+  {
+   "quando": "30/12 14:08",
+   "titulo": "💰 Tesouro Prefixado 2032",
+   "texto": "Taxa 13,92% (antes 13,79%)."
+  },
   {
    "quando": "30/12 05:01",
    "titulo": "🥛 Soja caiu",
