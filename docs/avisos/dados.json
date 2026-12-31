@@ -1,59 +1,12 @@
 {
- "atualizado": "30/12/2026 19:49",
+ "atualizado": "31/12/2026 05:01",
  "clima": {
   "status": "quente",
-  "frase": "Semana quente: 6 dias com máxima de 32 °C ou mais. Reforçar estoque.",
+  "frase": "Semana quente: 5 dias com máxima de 32 °C ou mais. Reforçar estoque.",
   "cidades": [
    {
     "nome": "Bebedouro",
     "dias": [
-     {
-      "dia": "30/12",
-      "max": 37,
-      "chuva": 0
-     },
-     {
-      "dia": "31/12",
-      "max": 39,
-      "chuva": 32
-     },
-     {
-      "dia": "01/01",
-      "max": 38,
-      "chuva": 6
-     },
-     {
-      "dia": "02/01",
-      "max": 39,
-      "chuva": 53
-     },
-     {
-      "dia": "03/01",
-      "max": 38,
-      "chuva": 90
-     },
-     {
-      "dia": "04/01",
-      "max": 33,
-      "chuva": 75
-     },
-     {
-      "dia": "05/01",
-      "max": 30,
-      "chuva": 93
-     }
-    ],
-    "quentes": 6,
-    "frios": 0
-   },
-   {
-    "nome": "Ribeirão Preto",
-    "dias": [
-     {
-      "dia": "30/12",
-      "max": 38,
-      "chuva": 0
-     },
      {
       "dia": "31/12",
       "max": 38,
@@ -62,30 +15,77 @@
      {
       "dia": "01/01",
       "max": 38,
-      "chuva": 4
+      "chuva": 2
      },
      {
       "dia": "02/01",
-      "max": 36,
-      "chuva": 45
+      "max": 38,
+      "chuva": 22
      },
      {
       "dia": "03/01",
-      "max": 37,
-      "chuva": 80
+      "max": 38,
+      "chuva": 71
      },
      {
       "dia": "04/01",
       "max": 35,
-      "chuva": 86
+      "chuva": 69
+     },
+     {
+      "dia": "05/01",
+      "max": 29,
+      "chuva": 90
+     },
+     {
+      "dia": "06/01",
+      "max": 28,
+      "chuva": 100
+     }
+    ],
+    "quentes": 5,
+    "frios": 0
+   },
+   {
+    "nome": "Ribeirão Preto",
+    "dias": [
+     {
+      "dia": "31/12",
+      "max": 37,
+      "chuva": 20
+     },
+     {
+      "dia": "01/01",
+      "max": 37,
+      "chuva": 0
+     },
+     {
+      "dia": "02/01",
+      "max": 37,
+      "chuva": 22
+     },
+     {
+      "dia": "03/01",
+      "max": 37,
+      "chuva": 65
+     },
+     {
+      "dia": "04/01",
+      "max": 35,
+      "chuva": 76
      },
      {
       "dia": "05/01",
       "max": 30,
+      "chuva": 92
+     },
+     {
+      "dia": "06/01",
+      "max": 28,
       "chuva": 100
      }
     ],
-    "quentes": 6,
+    "quentes": 5,
     "frios": 0
    }
   ]
@@ -296,13 +296,12 @@
     "ok": true
    },
    "int": {
-    "valor": 1260.0,
-    "data": "30/12",
+    "valor": 1268.5,
+    "data": "31/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
     "ok": true,
     "serie": [
-     1303.0,
      1297.5,
      1287.5,
      1292.0,
@@ -361,10 +360,10 @@
      1279.0,
      1256.75,
      1265.75,
-     1260.0
+     1266.25,
+     1268.5
     ],
     "datas": [
-     "06/10",
      "07/10",
      "08/10",
      "09/10",
@@ -423,18 +422,25 @@
      "24/12",
      "28/12",
      "29/12",
-     "30/12"
+     "30/12",
+     "31/12"
     ],
-    "var30": -0.07930214115781126,
-    "var1": -0.45427612087695046
+    "var30": -0.1966955153422502,
+    "var1": 0.17769002961500494
    },
-   "paridade": 2.6281916156159997,
+   "paridade": 2.6459214796896,
    "prev": {
-    "pct": -0.07930214115781126,
+    "pct": -0.1966955153422502,
     "metodo": "só a tendência dos últimos 30 dias (sem contrato futuro)",
     "direcao": "estavel"
    },
    "noticias": [
+    {
+     "titulo": "Soja e milho fecham em queda na bolsa de Chicago; trigo sobe",
+     "fonte": "Globo Rural",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ0dUV1BsNVMxQ3ZNWktxSzl4M3liRTZWMTJZTnpSYzRVY01JdWtBbW9SNlR3TGpWSW95MXdDcTJRSU1HUXRiODg5TFp5MzJOclZBMlFRZW1VcVVXY0FudWhOcUlHY0ZHWFN1Mzh2bS1JWWN0dEZ5YUpXYnMwc1FGY0x5ZGVFM3NQT0h1aHNObUxjY1ZCSjlzdjZYb1pna05tOXJvUmtQUExWZ2FMb1B1cXV3anZXNWloVjhJ0gHKAUFVX3lxTE5NQnZoR1pFLUNSTkxPOEt4cVg4RFJid04xWHlyRi1wR2pydkxWTWp4eUt6QXhxVlhFRTh0NDVVOEpSbW95TXBXSmYxZ1RpNE5VZ2xSNF9MRU1BN3ZwYjNKMXVWekhIZElWdlB0T1NOVmhhR2FsVV9XbzZWcUU5LTJFZVpqX2wya01KTjZONFRXTEVtMzlpT1RNWXQtMXdwMXM2OS1VSTE5anNTbHVpYnBVQmRxS1hObzk0N2tqNnl4b0FLamo4M1ZMQXc?oc=5",
+     "quando": "30/12"
+    },
     {
      "titulo": "Soja recua em Chicago com pressão do petróleo e do dólar, enquanto produtividade em MT preocupa",
      "fonte": "Notícias Agrícolas",
@@ -451,12 +457,6 @@
      "titulo": "Soja enfrenta calor de 40°C e temporais no Brasil, enquanto Chicago recua e safra pode cair para 176,7 milhões de toneladas",
      "fonte": "RADAR DIGITAL BRASÍLIA",
      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONmpmUmVTalFINWdpRXVXR0hrR1pzNHJmSUstSU1rSmxBSFBQY2o5bjdwb0lrdVFHUXZnN1JWVXBGVEZQeXFLNUhIaS1GR0pLbVpOWDgyemFWdmNwV2VtRFhLWldBWjZxNlJ2RC1HZlJkendqT0FDck1Qb01tMHI2Nlhac3VJbjVET0hjUDN3SEducHM1TDdUZk5zdEhRUkpwSDIxT2NPbTJXNndwLWM3blF0amp2aFY3RXlVM2xDbEF0V0RKMlhSQ0ZTbk5iMkJvdG5OWWpudzlySmZHN2o1VjBNeGo5RlFwNktMeWJ2cTVIMXR6WjAyMVo3QW00dw?oc=5",
-     "quando": "30/12"
-    },
-    {
-     "titulo": "Soja opera estável em Chicago com baixo volume de negociações",
-     "fonte": "Globo Rural",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3NjZUVFbHUxLUluY3RmUEdtVm9zXzE4Q29iWEZ2bzU1MW1GcTNfRDJNdWFydEY2aDJ1aDM3cnQ1UXk1a3YwaTJKV25DbVBwTl9lS1pUbkdGaG5zb1VCd1ZrM0NWMUJCVVJybkhmWXlzekw4Y1MzVm0xckM3SVR5SlFONXJtQ3QtYk83NC1mbGVpMHY3M3lldmdBQkN4MVd2M2pEUDNlU1JYTFRxVlRBWnNDOWp0d2xNYlRoTHlB0gHMAUFVX3lxTE1pekVrOVJFS1hmb0owWmNfVUNjaVM3NTIxdkZiSjkxQ3FmZkxFNk1tZmJmakFPSDhpODgyYmNoWmtnREl4c0NITk1JcEtDcVYwdXAtUkdNQTFJWUQ5b0ZNZVVXTlZIOEpSZVNsamVXN3h1TjBvUnN0S1ZWX1JtQ25jdzBCeUV6eVB5N0M0OW1jUXJ2SWZBYUhqLVRwZFBqdmdlMzNJbF9zcWVZY3RoazNDYW02eGRUZUlOM3Q2VkRwYUFGWG9YVlhKaURnVw?oc=5",
      "quando": "30/12"
     }
    ]
@@ -490,7 +490,7 @@
     "ok": true
    },
    "int": {
-    "valor": 16.950000762939453,
+    "valor": 16.969999313354492,
     "data": "30/12",
     "unidade": "US$ cents/libra-peso",
     "fonte": "Bolsa de Nova York (ICE nº 11)",
@@ -555,7 +555,7 @@
      17.5,
      17.09000015258789,
      17.170000076293945,
-     16.950000762939453
+     16.969999313354492
     ],
     "datas": [
      "06/10",
@@ -619,19 +619,25 @@
      "29/12",
      "30/12"
     ],
-    "var30": -9.26123936816525,
-    "var1": -1.2813005962547315
+    "var30": -9.15418074884875,
+    "var1": -1.1648268028582458
    },
-   "paridade": 2.121324260795298,
+   "paridade": 2.1238271167402316,
    "prev": {
-    "pct": -1.5415078231958423,
-    "curva": 0.7079582683390719,
+    "pct": -1.5999251072488119,
+    "curva": 0.6482063335441495,
     "dolar": -2.233652762119508,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
     "direcao": "estavel"
    },
    "noticias": [
+    {
+     "titulo": "Café e algodão avançam, enquanto cacau e açúcar recuam na bolsa de Nova York",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbnV3enV0VTl0SmVfOFhMY2M1dG1LWDJFeHFUSURnZWg5ajZMQUZ2UVRudXFsYXhGbDZBblI5by1LeXFDa0ZEcWNGSkpHbnRzT1Uta1RjUmZMVjhBRXlVeEYyV3loLXVid2MwS3hwVXZHMG1Pb29qSnhBQXdsbmh4ckN3?oc=5",
+     "quando": "30/12"
+    },
     {
      "titulo": "Açúcar recua em Nova Iorque e Londres com dólar mais forte e queda do petróleo",
      "fonte": "Notícias Agrícolas",
@@ -648,12 +654,6 @@
      "titulo": "Preços das Commodities de Café e Açúcar Sobem em Nova York",
      "fonte": "boca.com.br",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0dzUnBETjVJQ2dpNTRTcEZyLWRrOHh3ZnM0QzBkcGMtd2l6Zmoyd3hXcHNoWUNNS1F2UHhnbFhPQzR4cG84eXZWMlRDT1VKSVZJSktoWE9kbjBuZU9DaXBUQm1qYnl0SGg5Z3haNFJ1SWhIR2o4dTV0MWlkWEVlRno3U0pGZVpnTWZfZlVYYlE?oc=5",
-     "quando": "29/12"
-    },
-    {
-     "titulo": "Projeções para safra 2027/28 de cana-de-açúcar preveem recordes na produção",
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Da0lBVUxFRjhwQTBQdGt0V3FJeV9oQUZIOEg2dGY0YUF6NXJ3bk1PNnVibkFRa1FrOG9MT19zaWNnOUlmNUlLREE3bUNkMnJ4WFlWWXRYNHNkUWh0SFh1Ymptc0tzZ20zRmRHQUtseC1idHdCVnJOcFhR?oc=5",
      "quando": "29/12"
     }
    ]
@@ -685,39 +685,14 @@
    },
    "paridade": 29.8088768,
    "prev": {
-    "pct": -2.140559687240551,
-    "curva": 0.09521995810321843,
+    "pct": -0.7441635640561994,
+    "curva": 1.5235193296514948,
     "dolar": -2.233652762119508,
     "venc": "12/2027",
     "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
     "direcao": "estavel"
    },
-   "noticias": [
-    {
-     "titulo": "Cacau cai cerca de 4% com entregas na Costa do Marfim",
-     "fonte": "XTB.com",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOckJTX1RIMkhPdUhLbnJkMEpJSW9JRjdobm8zcWwzQnVGZVFROFloM3JXTGtzQ3owOTBSXzFCV0U5RGdEbmwwQUJEZGVtOWNXam5MakVDdnpCSzlMS0hCV3JBVmR6MHhiZnZUSkF3QmVaRVhBSEUzeEktbTZrbHpFN0ZlQ1NUbHJQdU9FVi0xd0V3Mk8xd3VqSVNmWU9GZFJxX2tCYk9TUTVhdEpFdTBiNFVhSHZXb2luOTZkODJRZklSY1ZTekEtWlJxcjQxbEhma2IzaE5vSXRIQkFyVVNna3NHdXJiQWVS?oc=5",
-     "quando": "30/12"
-    },
-    {
-     "titulo": "Cotações de cacau convencional caem 2,26% na Bahia e 2,16% no Espírito Santo, refletindo o peso doméstico antes da virada do ano",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWlNvWE56bmNRTnNYWDZfdGlCZ3k1THhMLWlsenZBa2hyV3EtYmk1bFRITENhT05DRTBfQ1BSTWZ3X0RFRDBSZnpzTkI1WnVlLVRXVVQzV0NIUk9qRkJ5REc1bWZtZ3lXa0tHSzNMMHRENlVsbmUwZXpBd3BUUHBBUkFnVVQyWXZ6bGltdktXWl8tQ05RNXpwNlNmVnRiMmlvVTVFcmE3Vm9pSjJDYy1heElCZFgzNjV5MHNCUFJIaVo4M2ZpdmdWTVVNV3M5N19UeEFSQUlPWDkxMHlRS3J1eVR0V05xcDhpcHVLUnVJd2ZyT2J3QU9XZ1RrVF9PMTItdlVvUl9yNWxyOUFuSUhuVFdodzZlZDhwRHUxVWd5RdIBpAJBVV95cUxNNkxESE4wXzhLZnM3X191aWFJbE81TWlrX0ZOQWNtMlExeUtrWEg5eWdueFY3dTVoa2VLT2xJX29fMzRKaDdacFRXY1lROHdxbGhBU2VhYzQ3elM5T0w5Qk55MEo5b1dEUFpUODItSUstQ25aNS0xT1JlcGREZHJFWVo4bjdvaGkwX3BibjlHMEIweGZXbUwzZU8teFl3TmkwMkxyQ2lja2ZGXy1ueUtyMTBjMGRCUEY4c2RENVNWVGVpbURYM1E0SGZ5U2FuQjEtdlNROWlnel9qekwxSXJBLW5WaXVCQXl0LW1id3JWcDRXUzA5TW1OSWNmc0ZqckpFZHlZVF9CVHBYaEdpVUpsU2gwRXpkRkYtRENiSUxmaUUzazNf?oc=5",
-     "quando": "29/12"
-    },
-    {
-     "titulo": "Café e cacau operam em queda na bolsa de NY com alta na oferta",
-     "fonte": "Globo Rural",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3l6aHlDSVRIQlJCNHI5UTZDOUltWnlJYWZ2dlB5OXU5VE1QaHljVWw5cG9SWW9lVDM2LWljRFVLLUNfdFNoY0hoT1JTektIYkVzNnl5dHlrM0FBVW1zNkpKNU9MN1hFTlJwaEl5ZjMtZW4xTjVJd3BrTXhNNGJ6aW5KX1gtR1lkejItaXctVkkydXVBdkJLbEtjZDkyNXdHalRqdjBQSjJHWTNXSkRVQmhWcmw1TmdMR0ZiTjViWdIBzgFBVV95cUxQSG00S3l1blVpemVsNDVSSFdOOWltcUoyYm82RnRjT1VBcFRoVHBLX0cwMTNFcXJvR05KQXVfV21SY0JzNjJVdjJicVZvVC0zOWFTaFd1WmdUNllnTUNRQTVLai1mN1hsXzAyc0QwXzV3UjhBV0ZCM0JKRlY3QmljaW5ldDVleVJiMExKU0JCenI3Ymd2VWJZQXZOV0Q2QjRtdW9KRmY0by1yVU1Dd1M2MEt2VTBfcnJhaGtvbFpfWlhSS19Wd1VuUHdxQmE4QQ?oc=5",
-     "quando": "28/12"
-    },
-    {
-     "titulo": "Cacau abre o dia em queda na bolsa de Nova York",
-     "fonte": "Globo Rural",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHJRcmUtRWlWbkdSUUxFNmVneDkyZ0lQVUEwR0dJV2N6ZjFlTk1rcmdrdDNmR0xHdW4yVlVsLVZuMHF5Qkw1SUpvZS0wemNLWWZfOUJ6WmlZelBYX2hvSW52WlFDUlFzdTRpVHBtX1ZBclB6cDN3bm9pNFd6U0FxX1NfZTZpTXJPanBneTdkMmc4SjQxbVlIeHdndnFmXzFVRnNWVUNYcVlwRmfSAboBQVVfeXFMT1lpWFdZalNlY05zZF9ZNlVBcERSVzk3QUpPTXBmTS1lV1hlVjFzemlDbEg3VGM2Yl9iMW43NlRnaG10MUFXTGJfQUxBN2tiVjhQa002ak83eENZZlJ4X0ZVVElKcGlRb0t5OTJrc013bGJnX25MVFo4cEtQUGpOMDJlcW1pam5uaERyLVc5M1JCVGVWZkV3ZXFaQXQ5bmFLbVVBSmtDMUEzakI5c3FTU2NTT0Y5TWh0akp3?oc=5",
-     "quando": "24/12"
-    }
-   ]
+   "noticias": []
   },
   {
    "id": "leite",
