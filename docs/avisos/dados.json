@@ -1,91 +1,91 @@
 {
- "atualizado": "31/12/2026 19:43",
+ "atualizado": "01/01/2027 05:32",
  "clima": {
   "status": "quente",
-  "frase": "Semana quente: 5 dias com máxima de 32 °C ou mais. Reforçar estoque.",
+  "frase": "Semana quente: 3 dias com máxima de 32 °C ou mais. Reforçar estoque.",
   "cidades": [
    {
     "nome": "Bebedouro",
     "dias": [
      {
-      "dia": "31/12",
-      "max": 36,
-      "chuva": 45
-     },
-     {
       "dia": "01/01",
-      "max": 37,
-      "chuva": 12
+      "max": 36,
+      "chuva": 51
      },
      {
       "dia": "02/01",
       "max": 36,
-      "chuva": 57
+      "chuva": 80
      },
      {
       "dia": "03/01",
-      "max": 35,
+      "max": 30,
       "chuva": 88
      },
      {
       "dia": "04/01",
       "max": 32,
-      "chuva": 90
+      "chuva": 75
      },
      {
       "dia": "05/01",
       "max": 29,
-      "chuva": 96
+      "chuva": 90
      },
      {
       "dia": "06/01",
       "max": 28,
       "chuva": 100
+     },
+     {
+      "dia": "07/01",
+      "max": 29,
+      "chuva": 94
      }
     ],
-    "quentes": 5,
+    "quentes": 3,
     "frios": 0
    },
    {
     "nome": "Ribeirão Preto",
     "dias": [
      {
-      "dia": "31/12",
-      "max": 37,
-      "chuva": 24
-     },
-     {
       "dia": "01/01",
       "max": 37,
-      "chuva": 2
+      "chuva": 16
      },
      {
       "dia": "02/01",
       "max": 37,
-      "chuva": 49
+      "chuva": 84
      },
      {
       "dia": "03/01",
-      "max": 35,
-      "chuva": 76
+      "max": 33,
+      "chuva": 90
      },
      {
       "dia": "04/01",
-      "max": 32,
-      "chuva": 94
+      "max": 31,
+      "chuva": 82
      },
      {
       "dia": "05/01",
       "max": 30,
-      "chuva": 90
+      "chuva": 94
      },
      {
       "dia": "06/01",
       "max": 28,
       "chuva": 100
+     },
+     {
+      "dia": "07/01",
+      "max": 29,
+      "chuva": 96
      }
     ],
-    "quentes": 5,
+    "quentes": 3,
     "frios": 0
    }
   ]
@@ -167,10 +167,10 @@
    ]
   },
   "focus": {
-   "ano": 2027,
-   "ipca": 5.3818,
-   "selic": 12.75,
-   "cambio": 5.55,
+   "ano": 2028,
+   "ipca": 4.0952,
+   "selic": 11.0,
+   "cambio": 5.6,
    "data": "24/12/2026"
   }
  },
@@ -296,7 +296,7 @@
     "ok": true
    },
    "int": {
-    "valor": 1268.75,
+    "valor": 1278.5,
     "data": "31/12",
     "unidade": "US$ cents/bushel",
     "fonte": "Bolsa de Chicago (CBOT)",
@@ -361,7 +361,7 @@
      1256.75,
      1265.75,
      1266.25,
-     1268.75
+     1278.5
     ],
     "datas": [
      "07/10",
@@ -425,16 +425,22 @@
      "30/12",
      "31/12"
     ],
-    "var30": -0.17702596380802518,
-    "var1": 0.19743336623889435
+    "var30": 0.5900865460267506,
+    "var1": 0.9674234945705825
    },
-   "paridade": 2.64644294628,
+   "paridade": 2.6667801433055995,
    "prev": {
-    "pct": -0.17702596380802518,
+    "pct": 0.5900865460267506,
     "metodo": "só a tendência dos últimos 30 dias (sem contrato futuro)",
     "direcao": "estavel"
    },
    "noticias": [
+    {
+     "titulo": "Soja fecha 2026 com alta nos preços na bolsa de Chicago",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZW81ZjA4bTdyTFRidmV6QzJuckdmOWl0THhiX3V1Ri1qaWhXZnJ1eFYxWUNHeFlyS1BNR1FTNHhEUHdjRjZtLUswc1R5UnZxTEVZR19HdnpibmpRU2xGd2s2Y2tTU1JZbzZEbl8zWkRjT0dyYTQ5RDR3VjBqcXpaNkJ6Yw?oc=5",
+     "quando": "31/12"
+    },
     {
      "titulo": "Soja fecha em leve alta em Chicago mesmo com vendas abaixo nos EUA",
      "fonte": "Globo Rural",
@@ -451,12 +457,6 @@
      "titulo": "Soja e milho perdem valor em Chicago enquanto trigo avança no pregão de quarta-feira",
      "fonte": "WebTV Paracatu",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRzlGTHU4X2ZmTFhlOXdWZzBWTDBXTFVPU2UxM1REbmdDalM1UDNDaGFCQ0hoU3FyVDhpMFdGa3ZVQWRBeVJpRElrMXhWUDJVanYwVktQWDVOV0pIVktyRVZTOU9qalBVX1FEOHRHSnktWmIxZnduZHBuNzBRTWQybThNMXY4S1FVTXhPOTlzVmR0RjlMMUZPeUJuT2dJRFprX1JZLTFxLUNuZjQzLTJRelJoaE1Ud3hwV2dFZjJITUJ3XzI0?oc=5",
-     "quando": "31/12"
-    },
-    {
-     "titulo": "Dólar sobe 0,91% e soja fecha sem direção em Chicago",
-     "fonte": "Agrolink",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbm5YSVBhNUk2Z0VnQnNLaGdodHJ4NWNUVXlMcFZ4eVNvNzA3dldkVUFIUnF1Q25NSXJKbG9WaXZuWE81N3BZOFh5Qk5rdFBXR0ZIMVgyQXRUbUwwNUdhZGo5SDhSYW41Q1ZybU5xZmxwMTJCZVdiWWVNcVdobmwxNjNoV2ZFaThkOG9UMDVoWmI4R18taFkxTjU5NU9naUNlbjUw?oc=5",
      "quando": "31/12"
     }
    ]
@@ -624,9 +624,9 @@
    },
    "paridade": 2.12758175872,
    "prev": {
-    "pct": -1.7735762727048132,
-    "curva": 0.47058778650620403,
-    "dolar": -2.233652762119508,
+    "pct": -0.8306244876026159,
+    "curva": 0.5294126622817096,
+    "dolar": -1.3528748590755428,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
     "direcao": "estavel"
@@ -685,11 +685,11 @@
    },
    "paridade": 29.3320256,
    "prev": {
-    "pct": -2.139046271662881,
-    "curva": 0.09676795045480936,
-    "dolar": -2.233652762119508,
-    "venc": "12/2027",
-    "metodo": "contrato futuro de 12/2027 × dólar esperado no Focus",
+    "pct": -2.0210864673457896,
+    "curva": -0.6773756531836655,
+    "dolar": -1.3528748590755428,
+    "venc": "03/2028",
+    "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
     "direcao": "estavel"
    },
    "noticias": [
@@ -741,6 +741,12 @@
    },
    "noticias": [
     {
+     "titulo": "Pecuária Leiteira em Mato Grosso: Preços e Desafios para 2027",
+     "fonte": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVzBHX3dRZ3Mwc09JTDNZa2Z0Y3FpbDNYeGRGd3ZEMDl1VjZVUG1mZ2ZTM0JUenRRUER3MXIxUTBEWU1ySVFOT1VMZVU0aWFnR2hSS2lZc1ZhbEFxcUVFNU9qYTRYM1BDc1g4bGtmMjdUcEF6dllFUUJvY0hWMV9DU2pEUFF1dVcza0E?oc=5",
+     "quando": "31/12"
+    },
+    {
      "titulo": "Preço do leite ao produtor cai pelo terceiro mês seguido e fecha novembro a R$ 2,49",
      "fonte": "Minuto Rural",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnZFRGlPaXFFTHFLNWNBRHJKd18xX3pNYmJwMzdzUXZxdXhuS0d0T3N3dmRpZVJfY0lLV09VcFNZR2t3UnpMT1ktNHVlWVp2RFFvdHBBNHpoZlFZWndQdWJtVnpwdTVla3IzWkhHM0ZDN0VuWVlMZERKR09jLVJ4R2hPbk9GQzdFdFpMR210ZEV6NExTOXRlUFowU2NKbVZoUVM5cWZDZXBhYmxMNHRUai0wYzJFcXo5QUpYOE96ZDVLbFQtS3c?oc=5",
@@ -757,12 +763,6 @@
      "fonte": "CenárioMT",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWxxUmtNNi12bjQtV0ZUek0xWEw4bmt6em1ZY24yaTFCdHI1MEpmS2VLS2ZfREJBWnd4VFN6aXlrTkpyM0p4WVZIMm96aWdYeUFHaXlva3NJQUxtbjZEUFpiNDhOSXBhQ1A5bUxtVFl4MEU2UzlJdmdKTjI1bno0NG52X1h0Mm5QYklLcWNudzJMaHVaUVlvT3JyX0JGWmpEUk1VOFNMMzQxSTRUWnRRclZnUFRpR0hlMkE?oc=5",
      "quando": "30/12"
-    },
-    {
-     "titulo": "Leite/Cepea: Produção deve crescer menos; recuperação do preço depende da demanda",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVhWekJuQ3NNenFTa2Ftd0lwZ1JWNHBMUXdkOHNSRkotLUszUXVIMi14ZHNwZzhJemtSUUViYjlRUE1FV2daM0pGalFnVEUteHJKYU5nbkhWQTB0a3dZR19jQ3pHWjhhdElZc2lEOUxONGlOeGpGU2dKRXZqck5aRHNlWUVNX043RkVUb2xwZng4eDZrbFpzVGxNQ1YybVJ3QnJyZ3JhU2xtdE1hXzBfS1laSzVWMHFKb0g4T2hlbWxRM0VacklEM2FnTEhCLTVZMlVsTTBRaHc0ZkHSAeABQVVfeXFMTjQ4WDhGQTBFeHpiY25Ua25jUkdxa2s5TlhNd0JwcXNaS2hJV1YxS1F3MEFmcjZ0Wl92aGMwbF9aT2ZzajJxb0hUemUxWFFlRXVfNDlkZUJsWmY3alRiSnFHa1Y2LVVQX0R4XzRXVFJSbVlncU1XMmtOSmFFQ3ZYcnJONUo5SUFuLTFGM29yaGhaZHVhaHNWRW15YkI3VF9xWnFmdktzRFN4M3hTX2FYNjlGeTRhZ1pqd3g4RXdfSFlSVW9vc1NvdlFEYVVuU284alVUOEVhdG51QTFSSFJWN0M?oc=5",
-     "quando": "30/12"
     }
    ]
   }
@@ -778,6 +778,11 @@
   "insumo": 3.0
  },
  "historico": [
+  {
+   "quando": "01/01 05:32",
+   "titulo": "📈 Focus mudou",
+   "texto": "IPCA esperado para 2028: 4,10% (antes 5,38%)."
+  },
   {
    "quando": "31/12 14:21",
    "titulo": "💰 Tesouro Prefixado 2032",
