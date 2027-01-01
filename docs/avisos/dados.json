@@ -1,49 +1,49 @@
 {
- "atualizado": "01/01/2027 05:32",
+ "atualizado": "01/01/2027 14:36",
  "clima": {
   "status": "quente",
-  "frase": "Semana quente: 3 dias com máxima de 32 °C ou mais. Reforçar estoque.",
+  "frase": "Semana quente: 4 dias com máxima de 32 °C ou mais. Reforçar estoque.",
   "cidades": [
    {
     "nome": "Bebedouro",
     "dias": [
      {
       "dia": "01/01",
-      "max": 36,
-      "chuva": 51
+      "max": 35,
+      "chuva": 14
      },
      {
       "dia": "02/01",
       "max": 36,
-      "chuva": 80
+      "chuva": 41
      },
      {
       "dia": "03/01",
-      "max": 30,
-      "chuva": 88
+      "max": 33,
+      "chuva": 85
      },
      {
       "dia": "04/01",
-      "max": 32,
-      "chuva": 75
+      "max": 33,
+      "chuva": 88
      },
      {
       "dia": "05/01",
       "max": 29,
-      "chuva": 90
+      "chuva": 94
      },
      {
       "dia": "06/01",
-      "max": 28,
-      "chuva": 100
+      "max": 29,
+      "chuva": 98
      },
      {
       "dia": "07/01",
       "max": 29,
-      "chuva": 94
+      "chuva": 100
      }
     ],
-    "quentes": 3,
+    "quentes": 4,
     "frios": 0
    },
    {
@@ -51,41 +51,41 @@
     "dias": [
      {
       "dia": "01/01",
-      "max": 37,
-      "chuva": 16
+      "max": 36,
+      "chuva": 8
      },
      {
       "dia": "02/01",
       "max": 37,
-      "chuva": 84
+      "chuva": 57
      },
      {
       "dia": "03/01",
       "max": 33,
-      "chuva": 90
+      "chuva": 84
      },
      {
       "dia": "04/01",
-      "max": 31,
-      "chuva": 82
+      "max": 32,
+      "chuva": 90
      },
      {
       "dia": "05/01",
       "max": 30,
-      "chuva": 94
+      "chuva": 96
      },
      {
       "dia": "06/01",
-      "max": 28,
+      "max": 29,
       "chuva": 100
      },
      {
       "dia": "07/01",
       "max": 29,
-      "chuva": 96
+      "chuva": 97
      }
     ],
-    "quentes": 3,
+    "quentes": 4,
     "frios": 0
    }
   ]
@@ -669,13 +669,13 @@
     "unidade": ""
    },
    "int": {
-    "valor": 5167.0,
+    "valor": 5222.0,
     "data": "31/12",
     "unidade": "US$/tonelada",
     "fonte": "Bolsa de Nova York (ICE)",
     "ok": true,
     "serie": [
-     5167.0
+     5222.0
     ],
     "datas": [
      "31/12"
@@ -683,14 +683,14 @@
     "var30": null,
     "var1": null
    },
-   "paridade": 29.3320256,
+   "paridade": 29.6442496,
    "prev": {
-    "pct": -2.0210864673457896,
-    "curva": -0.6773756531836655,
+    "pct": -3.0530359587850886,
+    "curva": -1.7234775947912677,
     "dolar": -1.3528748590755428,
     "venc": "03/2028",
     "metodo": "contrato futuro de 03/2028 × dólar esperado no Focus",
-    "direcao": "estavel"
+    "direcao": "cai"
    },
    "noticias": [
     {
@@ -741,6 +741,18 @@
    },
    "noticias": [
     {
+     "titulo": "Preço do leite em Rondônia sobe 40% em 2026 e fecha a R$ 2,04",
+     "fonte": "Portal P1",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNklId3liNXhMRnRBbURiMGl2aklCYXU4X1lKRUVnMEJZTy1Vejc1eEtpTHZTSXM5cEVMM3J5ZEFnakp5eURjN1c5d0pBTXpTU0o4QjBJZ1l0a1M4eXBhTWFDa3ZuS3FLU0FxdW01VHRwUEZiTFNLLXU3TE81SUZaSUs4bWh6RzNQRURyU0NRXzh4Rk9wSFhnZUtsS2U0aGZ0Q1BTVFlZNnpwb3pTOGdr?oc=5",
+     "quando": "01/01"
+    },
+    {
+     "titulo": "Preços do agro em Rondônia: veja quanto estão valendo boi, vaca, bezerro, café, leite, cacau e grãos",
+     "fonte": "Portal P1",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUg3X1VwdDBpYkk3Z1RvNXZNRjZqNTY0QXlNb1JtNWlxSUhZUnJfYmZURWZvZDRjVmpHMmQtYUwxOE9EOEZhTDJDOVowS0M2dmFBWlU1Y2pXS18yNFNyZHV6VlRicDJaa0lQeWMxOUx0NHo4c0lfYnZ0OGxJSm50blpwckNoNEhSWGp6TDgtNXlxR3NZNlJKWUxzd2cwQ2VJN2hBNWhQTXVacWZ1aG5SREswUDc1eDhZVUdr?oc=5",
+     "quando": "01/01"
+    },
+    {
      "titulo": "Pecuária Leiteira em Mato Grosso: Preços e Desafios para 2027",
      "fonte": "boca.com.br",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVzBHX3dRZ3Mwc09JTDNZa2Z0Y3FpbDNYeGRGd3ZEMDl1VjZVUG1mZ2ZTM0JUenRRUER3MXIxUTBEWU1ySVFOT1VMZVU0aWFnR2hSS2lZc1ZhbEFxcUVFNU9qYTRYM1BDc1g4bGtmMjdUcEF6dllFUUJvY0hWMV9DU2pEUFF1dVcza0E?oc=5",
@@ -750,18 +762,6 @@
      "titulo": "Preço do leite ao produtor cai pelo terceiro mês seguido e fecha novembro a R$ 2,49",
      "fonte": "Minuto Rural",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnZFRGlPaXFFTHFLNWNBRHJKd18xX3pNYmJwMzdzUXZxdXhuS0d0T3N3dmRpZVJfY0lLV09VcFNZR2t3UnpMT1ktNHVlWVp2RFFvdHBBNHpoZlFZWndQdWJtVnpwdTVla3IzWkhHM0ZDN0VuWVlMZERKR09jLVJ4R2hPbk9GQzdFdFpMR210ZEV6NExTOXRlUFowU2NKbVZoUVM5cWZDZXBhYmxMNHRUai0wYzJFcXo5QUpYOE96ZDVLbFQtS3c?oc=5",
-     "quando": "30/12"
-    },
-    {
-     "titulo": "Produção de leite deve crescer apenas 1% em 2027, e recuperação dos preços dependerá da demanda, aponta Cepea",
-     "fonte": "CONEXÃO MT",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RuTDhjNDZTTENiVjJweE1wUWtLTElVcVhqeXRreFBUUk9wSTM1WDdBLXBnYlVpTExkX18xQjRISy1fbkhvUlROMmFFNVQ1V1JYaGxKa1R0ZGRoSFZqWnI0NU1LNUtnT2VQU2JadE9ITFUtTlhoQ3lXZWpTRVZkMkxmWTVLMGFmQVdISHdfa1k4SlJHRzNXR2JDTmNrclVibVVRU0F2V21FNDF2Ry0wMDZUWDc4WnRMWTY1eHlPdTBYQnNXU2JGYXR2MndQMkxEUThBSlJnaVE?oc=5",
-     "quando": "30/12"
-    },
-    {
-     "titulo": "Mercado de leite deve crescer apenas 1% em 2027, e recuperação dos preços ainda é incerta",
-     "fonte": "CenárioMT",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWxxUmtNNi12bjQtV0ZUek0xWEw4bmt6em1ZY24yaTFCdHI1MEpmS2VLS2ZfREJBWnd4VFN6aXlrTkpyM0p4WVZIMm96aWdYeUFHaXlva3NJQUxtbjZEUFpiNDhOSXBhQ1A5bUxtVFl4MEU2UzlJdmdKTjI1bno0NG52X1h0Mm5QYklLcWNudzJMaHVaUVlvT3JyX0JGWmpEUk1VOFNMMzQxSTRUWnRRclZnUFRpR0hlMkE?oc=5",
      "quando": "30/12"
     }
    ]
@@ -778,6 +778,11 @@
   "insumo": 3.0
  },
  "historico": [
+  {
+   "quando": "01/01 14:36",
+   "titulo": "📊 Cacau: estimativa mudou",
+   "texto": "Cacau deve cair (-3,1%). Antes: estavel. Estimativa, não é certeza."
+  },
   {
    "quando": "01/01 05:32",
    "titulo": "📈 Focus mudou",
