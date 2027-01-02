@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01/2027 14:36",
+ "atualizado": "02/01/2027 04:51",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 4 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -8,39 +8,39 @@
     "nome": "Bebedouro",
     "dias": [
      {
-      "dia": "01/01",
-      "max": 35,
-      "chuva": 14
-     },
-     {
       "dia": "02/01",
-      "max": 36,
-      "chuva": 41
+      "max": 37,
+      "chuva": 61
      },
      {
       "dia": "03/01",
-      "max": 33,
-      "chuva": 85
+      "max": 35,
+      "chuva": 86
      },
      {
       "dia": "04/01",
-      "max": 33,
+      "max": 34,
       "chuva": 88
      },
      {
       "dia": "05/01",
-      "max": 29,
-      "chuva": 94
+      "max": 32,
+      "chuva": 92
      },
      {
       "dia": "06/01",
       "max": 29,
-      "chuva": 98
+      "chuva": 95
      },
      {
       "dia": "07/01",
       "max": 29,
-      "chuva": 100
+      "chuva": 98
+     },
+     {
+      "dia": "08/01",
+      "max": 30,
+      "chuva": 90
      }
     ],
     "quentes": 4,
@@ -50,39 +50,39 @@
     "nome": "Ribeirão Preto",
     "dias": [
      {
-      "dia": "01/01",
-      "max": 36,
-      "chuva": 8
-     },
-     {
       "dia": "02/01",
       "max": 37,
-      "chuva": 57
+      "chuva": 43
      },
      {
       "dia": "03/01",
-      "max": 33,
-      "chuva": 84
+      "max": 36,
+      "chuva": 87
      },
      {
       "dia": "04/01",
-      "max": 32,
-      "chuva": 90
+      "max": 34,
+      "chuva": 96
      },
      {
       "dia": "05/01",
+      "max": 32,
+      "chuva": 94
+     },
+     {
+      "dia": "06/01",
       "max": 30,
       "chuva": 96
      },
      {
-      "dia": "06/01",
+      "dia": "07/01",
       "max": 29,
       "chuva": 100
      },
      {
-      "dia": "07/01",
-      "max": 29,
-      "chuva": 97
+      "dia": "08/01",
+      "max": 31,
+      "chuva": 90
      }
     ],
     "quentes": 4,
