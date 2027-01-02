@@ -1,5 +1,5 @@
 {
- "atualizado": "02/01/2027 04:51",
+ "atualizado": "02/01/2027 13:25",
  "clima": {
   "status": "quente",
   "frase": "Semana quente: 4 dias com máxima de 32 °C ou mais. Reforçar estoque.",
@@ -9,18 +9,60 @@
     "dias": [
      {
       "dia": "02/01",
-      "max": 37,
-      "chuva": 61
+      "max": 36,
+      "chuva": 80
      },
      {
       "dia": "03/01",
       "max": 35,
-      "chuva": 86
+      "chuva": 95
      },
      {
       "dia": "04/01",
-      "max": 34,
+      "max": 31,
       "chuva": 88
+     },
+     {
+      "dia": "05/01",
+      "max": 30,
+      "chuva": 90
+     },
+     {
+      "dia": "06/01",
+      "max": 29,
+      "chuva": 96
+     },
+     {
+      "dia": "07/01",
+      "max": 30,
+      "chuva": 96
+     },
+     {
+      "dia": "08/01",
+      "max": 30,
+      "chuva": 90
+     }
+    ],
+    "quentes": 2,
+    "frios": 0
+   },
+   {
+    "nome": "Ribeirão Preto",
+    "dias": [
+     {
+      "dia": "02/01",
+      "max": 35,
+      "chuva": 85
+     },
+     {
+      "dia": "03/01",
+      "max": 32,
+      "chuva": 95
+     },
+     {
+      "dia": "04/01",
+      "max": 32,
+      "chuva": 92
      },
      {
       "dia": "05/01",
@@ -30,59 +72,17 @@
      {
       "dia": "06/01",
       "max": 29,
-      "chuva": 95
-     },
-     {
-      "dia": "07/01",
-      "max": 29,
-      "chuva": 98
-     },
-     {
-      "dia": "08/01",
-      "max": 30,
-      "chuva": 90
-     }
-    ],
-    "quentes": 4,
-    "frios": 0
-   },
-   {
-    "nome": "Ribeirão Preto",
-    "dias": [
-     {
-      "dia": "02/01",
-      "max": 37,
-      "chuva": 43
-     },
-     {
-      "dia": "03/01",
-      "max": 36,
-      "chuva": 87
-     },
-     {
-      "dia": "04/01",
-      "max": 34,
-      "chuva": 96
-     },
-     {
-      "dia": "05/01",
-      "max": 32,
-      "chuva": 94
-     },
-     {
-      "dia": "06/01",
-      "max": 30,
       "chuva": 96
      },
      {
       "dia": "07/01",
-      "max": 29,
-      "chuva": 100
+      "max": 30,
+      "chuva": 92
      },
      {
       "dia": "08/01",
-      "max": 31,
-      "chuva": 90
+      "max": 30,
+      "chuva": 93
      }
     ],
     "quentes": 4,
@@ -694,12 +694,6 @@
    },
    "noticias": [
     {
-     "titulo": "Cacau atinge menor preço em duas semanas com aumento de estoques",
-     "fonte": "boca.com.br",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmOTM2VWxyZ3lwakxGeXNXamcwdHlRSzhaZ21yMk0yN2s1NjR0SFlkRXV0VDRHV1k5cGNkR0R1UzI2X3plOTQwOWhmOTU2bXBtN1JFdXVIYzViLTg5dW5PTlVuUVdfMmtsdlBXSW9KRnFMQ2ZIdzBJWg?oc=5",
-     "quando": "31/12"
-    },
-    {
      "titulo": "Cacau recua mais de 3% em Nova York",
      "fonte": "CNN Brasil",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2tnZzQyYndzTUM5WjRBYlo5cHY3TG1ybnhkRC00TVJhR0tjMmI5YnJwYWI3U1ZwbXNmLVUxd0poVVpEREpudm9hRUpWa2JTaTdlQ3ZXREllVHRabEF4d0VISGVDQ0FJd0ZaM1poVmZhaUVBa0lmM3dxc1Budi1IVnN3Y2RSR0dnRXJqR2xjVi1IVXBZdG9ETHRGT04?oc=5",
@@ -715,6 +709,12 @@
      "titulo": "Cotações de cacau convencional caem 2,26% na Bahia e 2,16% no Espírito Santo, refletindo o peso doméstico antes da virada do ano",
      "fonte": "Notícias Agrícolas",
      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWlNvWE56bmNRTnNYWDZfdGlCZ3k1THhMLWlsenZBa2hyV3EtYmk1bFRITENhT05DRTBfQ1BSTWZ3X0RFRDBSZnpzTkI1WnVlLVRXVVQzV0NIUk9qRkJ5REc1bWZtZ3lXa0tHSzNMMHRENlVsbmUwZXpBd3BUUHBBUkFnVVQyWXZ6bGltdktXWl8tQ05RNXpwNlNmVnRiMmlvVTVFcmE3Vm9pSjJDYy1heElCZFgzNjV5MHNCUFJIaVo4M2ZpdmdWTVVNV3M5N19UeEFSQUlPWDkxMHlRS3J1eVR0V05xcDhpcHVLUnVJd2ZyT2J3QU9XZ1RrVF9PMTItdlVvUl9yNWxyOUFuSUhuVFdodzZlZDhwRHUxVWd5RdIBpAJBVV95cUxNNkxESE4wXzhLZnM3X191aWFJbE81TWlrX0ZOQWNtMlExeUtrWEg5eWdueFY3dTVoa2VLT2xJX29fMzRKaDdacFRXY1lROHdxbGhBU2VhYzQ3elM5T0w5Qk55MEo5b1dEUFpUODItSUstQ25aNS0xT1JlcGREZHJFWVo4bjdvaGkwX3BibjlHMEIweGZXbUwzZU8teFl3TmkwMkxyQ2lja2ZGXy1ueUtyMTBjMGRCUEY4c2RENVNWVGVpbURYM1E0SGZ5U2FuQjEtdlNROWlnel9qekwxSXJBLW5WaXVCQXl0LW1id3JWcDRXUzA5TW1OSWNmc0ZqckpFZHlZVF9CVHBYaEdpVUpsU2gwRXpkRkYtRENiSUxmaUUzazNf?oc=5",
+     "quando": "29/12"
+    },
+    {
+     "titulo": "Instabilidade no mercado do cacau deixa mercado nacional em estado de atenção",
+     "fonte": "Notícias Agrícolas",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR1dvcFUxMElSWkJuODROMG9LN00xR0dYb0tXM3J0U0JtQXZNd2l0dU9mRUZzRjA0SUw5M2tMRjBOVU9Wb1NQTUxVMW9CR1RSMjY5WWluUDh3TzE3Rk8way1vMjA5Qzdwekc2Y2gtaXBtVmRuZk9EZzY1LUlsa3VaVjkxRl9Ick5xVFB0WnktM3JtekZELV9CaXAxY2ZaMngzSS1ZcW45NzBROXM3VzMyNVlKV1QtNEhsUGlGbzktU0tfYTFiNms5Y2JWbExqQ0F1WTU3YXNiUjlUc3ZlZmfSAeMBQVVfeXFMT09EOVNFeUZCVUZYUk8yNWtWNl95WVRJQS1FYXY5T0JQanVJX2RoU1BFOUI1SzRhaExhYnU4ZUpaNmxidnF3eVhIa1liN1RvcTNzaFJ6VENONjBOLUtTZjBLUWlwaFNMWkpReU00dGdwMEVYendLX2pZSWZ3anhaTUdGajhmZ2NMa21JU0FCWDhLallXemxRSFhYZUMwbXE5enNlaGtVWlQ1RjdhaU1ZdGp5ZWhVdTNiUmNFdzF1WWhvbWNjUlROWVFsVDZZNHRHUG9sWTRpUUZCbFd3WkQydEFHMEE?oc=5",
      "quando": "29/12"
     }
    ]
